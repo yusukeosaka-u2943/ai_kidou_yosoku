@@ -1,0 +1,135 @@
+{
+  "schema": "orbit-policy-position-fd-history60x19-v3",
+  "backend": "fortran",
+  "smoke_test": true,
+  "duration_sec": 12,
+  "warmup_sec": 0,
+  "history_points": 60,
+  "update_interval_sec": 1,
+  "output_dir": "../runs/smoke_position_fd_19_h3_mamba_only",
+  "native": {
+    "repo": "../source",
+    "data_dir": "../runtime_data",
+    "template": "../input/template_central_drag.inp",
+    "executable": "../build_position_fd_19_v3/build/my_program",
+    "brief_executable": "../build_position_fd_19_v3/build/brief",
+    "timeout_sec": 180,
+    "sampled_propagation": false,
+    "required_force_flags": {
+      "use_chikyuu_jyuuryoku": false,
+      "use_doutekihosei_CnmSnm": false,
+      "Sun_G_onoff": false,
+      "Moon_G_onoff": false,
+      "Mercury_G_onoff": false,
+      "Venus_G_onoff": false,
+      "Mars_G_onoff": false,
+      "Jupiter_G_onoff": false,
+      "Saturn_G_onoff": false,
+      "use_taiyoufukusya": false,
+      "use_chikyuu_albedo": false,
+      "use_chikyuu_netsuhousya": false,
+      "use_ippansoutairon": false,
+      "use_kuukiteikou": true,
+      "use_dtm_density_scale": true
+    }
+  },
+  "random": {
+    "period_start": "2024-08-10T00:00:00+00:00",
+    "period_end": "2024-08-11T00:00:00+00:00",
+    "case_id_prefix": "start0_smoke_20261110_",
+    "orbit_seed": 20261116,
+    "epoch_seed": 20261117,
+    "split_seed": 20261118,
+    "split_counts": [
+      1,
+      1,
+      1
+    ]
+  },
+  "search": {
+    "bounds": [
+      -1.0,
+      2.0
+    ],
+    "coarse_points": 5,
+    "refine_levels": 0,
+    "refine_points": 3,
+    "horizon_sec": 1,
+    "continuation": "hold_previous",
+    "continuation_id": "hold_previous-v1",
+    "continuation_version": "v1",
+    "change_penalty": 0.0,
+    "propagation": "one_second"
+  },
+  "constant_search": {
+    "bounds": [
+      -1.0,
+      2.0
+    ],
+    "coarse_points": 3,
+    "refine_levels": 0,
+    "refine_points": 3
+  },
+  "sensitivity": {
+    "case_count": 1,
+    "start_times_sec": [
+      0
+    ],
+    "scales": [
+      -1.0,
+      0.0,
+      1.0,
+      2.0
+    ],
+    "horizons_sec": [
+      1
+    ]
+  },
+  "model": {
+    "backend": "reference",
+    "device": "cpu",
+    "d_model": 16,
+    "layers": 1,
+    "headdim": 8,
+    "d_state": 8,
+    "expand": 2,
+    "d_conv": 4,
+    "mlp_hidden_sizes": [
+      32,
+      16
+    ],
+    "epochs": 2,
+    "patience": 2,
+    "batch_size": 16,
+    "learning_rate": 0.002,
+    "weight_decay": 0.0001,
+    "loss": "position_huber",
+    "seed": 42,
+    "threads": 1,
+    "kinds": [
+      "mamba2"
+    ]
+  },
+  "execution": {
+    "case_workers": 3,
+    "checkpoint_every_sec": 30,
+    "max_abs_scale": null
+  },
+  "dagger": {
+    "rounds": 1,
+    "continuation": "hold_previous",
+    "policy_kind": "mamba2"
+  },
+  "history_startup": "repeat_initial_v1",
+  "evaluation": {
+    "warmup_metric_start_sec": 1
+  },
+  "experiment_profile": "central_drag_position_fd_19_v3",
+  "position_loss": {
+    "position_huber_delta_m": 1.0,
+    "delta_provisional": false,
+    "finite_difference_h": 3.0,
+    "h_provisional": false,
+    "selection": "validation_h_sweep_2026-11-14"
+  }
+}

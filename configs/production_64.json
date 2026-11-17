@@ -1,0 +1,97 @@
+{
+  "schema": "orbit-policy-position-fd-history60x19-v3",
+  "backend": "fortran",
+  "smoke_test": false,
+  "duration_sec": 6000,
+  "warmup_sec": 0,
+  "history_points": 60,
+  "update_interval_sec": 1,
+  "output_dir": "../runs/production_64_position_fd_19_v3_mamba_only",
+  "native": {
+    "repo": "../source",
+    "data_dir": "../runtime_data",
+    "template": "../input/template_central_drag.inp",
+    "executable": "../build_position_fd_19_v3/build/my_program",
+    "brief_executable": "../build_position_fd_19_v3/build/brief",
+    "timeout_sec": 180,
+    "sampled_propagation": false,
+    "required_force_flags": {
+      "use_chikyuu_jyuuryoku": false,
+      "use_doutekihosei_CnmSnm": false,
+      "Sun_G_onoff": false,
+      "Moon_G_onoff": false,
+      "Mercury_G_onoff": false,
+      "Venus_G_onoff": false,
+      "Mars_G_onoff": false,
+      "Jupiter_G_onoff": false,
+      "Saturn_G_onoff": false,
+      "use_taiyoufukusya": false,
+      "use_chikyuu_albedo": false,
+      "use_chikyuu_netsuhousya": false,
+      "use_ippansoutairon": false,
+      "use_kuukiteikou": true,
+      "use_dtm_density_scale": true
+    }
+  },
+  "random": {
+    "period_start": "2015-03-01T00:00:00+00:00",
+    "period_end": "2026-03-01T00:00:00+00:00",
+    "orbit_seed": 20261105,
+    "epoch_seed": 20261106,
+    "split_seed": 20261107,
+    "split_counts": [
+      70,
+      15,
+      15
+    ],
+    "case_id_prefix": "case_"
+  },
+  "search": {
+    "bounds": [
+      -2.0,
+      3.0
+    ],
+    "horizon_sec": 1,
+    "continuation": "hold_previous",
+    "continuation_version": "v1",
+    "provisional": true,
+    "propagation": "one_second"
+  },
+  "model": {
+    "backend": "official",
+    "device": "cuda",
+    "loss": "position_huber",
+    "kinds": [
+      "mamba2"
+    ]
+  },
+  "execution": {
+    "case_workers": 64,
+    "checkpoint_every_sec": 60
+  },
+  "dagger": {
+    "rounds": 1,
+    "continuation": "hold_previous",
+    "policy_kind": "mamba2"
+  },
+  "history_startup": "repeat_initial_v1",
+  "sensitivity": {
+    "start_times_sec": [
+      0
+    ],
+    "horizons_sec": [
+      1
+    ]
+  },
+  "evaluation": {
+    "warmup_metric_start_sec": 1
+  },
+  "experiment_profile": "central_drag_position_fd_19_v3",
+  "position_loss": {
+    "position_huber_delta_m": 1.0,
+    "finite_difference_h": 3.0,
+    "delta_provisional": false,
+    "h_provisional": false,
+    "selection": "validation_h_sweep_2026-11-14"
+  }
+}

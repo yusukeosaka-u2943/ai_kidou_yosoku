@@ -1,0 +1,72 @@
+{
+  "schema": "orbit-policy-position-fd-history60x19-v3",
+  "sampling_version": "independent-uniform-microsecond-v2",
+  "sampling_contract_fingerprint": "589c54fcd8ffbcb1db4368dc22b912c336e64f7084e1e9ad6dcb8f309272c4ab",
+  "calendar_period_start": "2024-08-10T00:00:00+00:00",
+  "calendar_period_end": "2024-08-11T00:00:00+00:00",
+  "latest_start_utc_exclusive": "2024-08-10T23:59:47+00:00",
+  "duration_TCG_sec": 12,
+  "UTC_initialization_envelope_sec": 13,
+  "earth_radius_km": 6378.137,
+  "case_id_prefix": "start0_smoke_20261110_",
+  "seeds": {
+    "orbit_seed": 20261116,
+    "epoch_seed": 20261117,
+    "split_seed": 20261118
+  },
+  "sampling": "independent uniform Kepler elements and UTC microseconds; no filtering or replacement",
+  "altitude_definition": "a-R_E; perigee/apogee outside the a-R_E range are retained",
+  "reference_kind": "NRLMSIS 2.1 simulation; not an observed ground truth",
+  "smoke_test": true,
+  "cases": [
+    {
+      "id": "start0_smoke_20261110_000",
+      "split": "validation",
+      "patch": {
+        "a_km": 6817.248682833734,
+        "rishin_e": 0.00627425721141485,
+        "i_rad": 0.7565924000040641,
+        "LargeOmega_rad": 2.472039070703025,
+        "small_omega_rad": 2.446130332309092,
+        "heikin_M0_rad": 0.8191736928685442,
+        "utc_start": "2024-08-10T05:39:29:982016000",
+        "utc_end": "2024-08-10T05:39:42:982016000"
+      },
+      "draw_index": 0,
+      "condition_fingerprint": "42cc936eb7b8e95049796feb58f06328756c6276303af31311e522e57029c58b"
+    },
+    {
+      "id": "start0_smoke_20261110_001",
+      "split": "test",
+      "patch": {
+        "a_km": 6947.653386717914,
+        "rishin_e": 0.0037429421172662097,
+        "i_rad": 0.4832829679160976,
+        "LargeOmega_rad": 2.851130965517067,
+        "small_omega_rad": 0.8647198627841669,
+        "heikin_M0_rad": 0.763687746286324,
+        "utc_start": "2024-08-10T19:01:51:808417000",
+        "utc_end": "2024-08-10T19:02:04:808417000"
+      },
+      "draw_index": 1,
+      "condition_fingerprint": "e6d81629461f372ab48955fae33e0b8fcac8fcedcebe9f56c9e802a1f108d1dc"
+    },
+    {
+      "id": "start0_smoke_20261110_002",
+      "split": "train",
+      "patch": {
+        "a_km": 6821.634881079744,
+        "rishin_e": 0.01216938611689861,
+        "i_rad": 2.7680852375637217,
+        "LargeOmega_rad": 6.033071765182197,
+        "small_omega_rad": 6.0889986426449925,
+        "heikin_M0_rad": 2.683434281066739,
+        "utc_start": "2024-08-10T19:13:14:020441000",
+        "utc_end": "2024-08-10T19:13:27:020441000"
+      },
+      "draw_index": 2,
+      "condition_fingerprint": "5f535bc8bb668fe8631c3d6ca6eee125a4b36f4722db8b8a7407bfe4c26ef931"
+    }
+  ],
+  "manifest_fingerprint": "3628d872a76f9795c143979b4002985f6a3bcd2a99b966ea08b7f48e1326042b"
+}

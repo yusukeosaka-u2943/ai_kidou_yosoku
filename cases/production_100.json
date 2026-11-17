@@ -1,0 +1,1624 @@
+{
+  "schema": "orbit-policy-position-fd-history60x19-v3",
+  "sampling_version": "independent-uniform-microsecond-v2",
+  "sampling_contract_fingerprint": "bb38bb9005ac70099e410aaa8c7d6a5b968ec14c3f2fa136025061678ffef5cd",
+  "calendar_period_start": "2015-03-01T00:00:00+00:00",
+  "calendar_period_end": "2026-03-01T00:00:00+00:00",
+  "latest_start_utc_exclusive": "2026-02-28T22:19:59+00:00",
+  "duration_TCG_sec": 6000,
+  "UTC_initialization_envelope_sec": 6001,
+  "earth_radius_km": 6378.137,
+  "case_id_prefix": "case_",
+  "seeds": {
+    "orbit_seed": 20261105,
+    "epoch_seed": 20261106,
+    "split_seed": 20261107
+  },
+  "sampling": "independent uniform Kepler elements and UTC microseconds; no filtering or replacement",
+  "altitude_definition": "a-R_E; perigee/apogee outside the a-R_E range are retained",
+  "reference_kind": "NRLMSIS 2.1 simulation; not an observed ground truth",
+  "smoke_test": false,
+  "cases": [
+    {
+      "id": "case_000",
+      "split": "train",
+      "patch": {
+        "a_km": 6930.592518944017,
+        "rishin_e": 0.014398523972790962,
+        "i_rad": 2.9533816009916327,
+        "LargeOmega_rad": 3.403269507774934,
+        "small_omega_rad": 3.7653155582399442,
+        "heikin_M0_rad": 1.1459047862632168,
+        "utc_start": "2016-02-10T00:51:31:975282000",
+        "utc_end": "2016-02-10T02:31:32:975282000"
+      },
+      "draw_index": 0,
+      "condition_fingerprint": "165259aa07c76b2fa42416bc887b1d71362bdb08cb890fd64a0c08bb7648de8c"
+    },
+    {
+      "id": "case_001",
+      "split": "train",
+      "patch": {
+        "a_km": 6788.7386102341925,
+        "rishin_e": 0.0034515355180445816,
+        "i_rad": 2.3143391613042197,
+        "LargeOmega_rad": 5.361376112466655,
+        "small_omega_rad": 2.584299448112447,
+        "heikin_M0_rad": 5.3491726819687475,
+        "utc_start": "2022-01-01T05:50:06:701370000",
+        "utc_end": "2022-01-01T07:30:07:701370000"
+      },
+      "draw_index": 1,
+      "condition_fingerprint": "b654accb82e1f4f967191f00a715d7651fe59326e5297947ce92b37ae4c5d89f"
+    },
+    {
+      "id": "case_002",
+      "split": "validation",
+      "patch": {
+        "a_km": 6882.607359604999,
+        "rishin_e": 0.008916832677714892,
+        "i_rad": 1.1410884608732803,
+        "LargeOmega_rad": 2.1144465333171096,
+        "small_omega_rad": 2.4042683223055628,
+        "heikin_M0_rad": 1.6017932292726242,
+        "utc_start": "2017-11-14T17:32:15:066508000",
+        "utc_end": "2017-11-14T19:12:16:066508000"
+      },
+      "draw_index": 2,
+      "condition_fingerprint": "824a14993b9f0a916445e9c87e7f7cd4557f9026c28f6d56b4f11a43f7a3a143"
+    },
+    {
+      "id": "case_003",
+      "split": "validation",
+      "patch": {
+        "a_km": 6903.930411993653,
+        "rishin_e": 0.012366580634374765,
+        "i_rad": 2.7108052116590966,
+        "LargeOmega_rad": 5.370993153013526,
+        "small_omega_rad": 0.1415748205907956,
+        "heikin_M0_rad": 3.060408111704054,
+        "utc_start": "2021-10-18T03:30:09:002082000",
+        "utc_end": "2021-10-18T05:10:10:002082000"
+      },
+      "draw_index": 3,
+      "condition_fingerprint": "f447dc1f7157aa376787fa8e8a6032e984354372344b9c7cea62145167a151c2"
+    },
+    {
+      "id": "case_004",
+      "split": "train",
+      "patch": {
+        "a_km": 6918.5172869199905,
+        "rishin_e": 0.00016940240671589556,
+        "i_rad": 2.855458566968574,
+        "LargeOmega_rad": 0.6910395818712646,
+        "small_omega_rad": 2.4890785829886495,
+        "heikin_M0_rad": 1.8154037691771083,
+        "utc_start": "2023-08-31T05:56:18:002501000",
+        "utc_end": "2023-08-31T07:36:19:002501000"
+      },
+      "draw_index": 4,
+      "condition_fingerprint": "8e4ffe839606d7395c412545d65ab13e649c33e7578f78d0befb893dbb2000fd"
+    },
+    {
+      "id": "case_005",
+      "split": "validation",
+      "patch": {
+        "a_km": 6804.643366761172,
+        "rishin_e": 0.010883911643839317,
+        "i_rad": 1.4070034727859053,
+        "LargeOmega_rad": 2.6275546738554207,
+        "small_omega_rad": 1.2786224668297246,
+        "heikin_M0_rad": 5.456361235311626,
+        "utc_start": "2021-03-04T12:43:47:125514000",
+        "utc_end": "2021-03-04T14:23:48:125514000"
+      },
+      "draw_index": 5,
+      "condition_fingerprint": "1e609e355c659b9fb4f4860e391077104cbe7be7fd585ad1a0e845f17fedb82c"
+    },
+    {
+      "id": "case_006",
+      "split": "train",
+      "patch": {
+        "a_km": 6860.736484854143,
+        "rishin_e": 0.0055621678654587114,
+        "i_rad": 2.034811227843317,
+        "LargeOmega_rad": 6.04258242104084,
+        "small_omega_rad": 1.3053592671906282,
+        "heikin_M0_rad": 1.2761893153327084,
+        "utc_start": "2016-03-02T16:09:18:277475000",
+        "utc_end": "2016-03-02T17:49:19:277475000"
+      },
+      "draw_index": 6,
+      "condition_fingerprint": "ad5d69fe30b1de6138e31ca0e1d93841e25e19390bfb5fa918e0e9cb99d6bd17"
+    },
+    {
+      "id": "case_007",
+      "split": "validation",
+      "patch": {
+        "a_km": 6939.581203984025,
+        "rishin_e": 0.012855935861746135,
+        "i_rad": 0.28508319039672764,
+        "LargeOmega_rad": 4.831639934372791,
+        "small_omega_rad": 6.124567447717546,
+        "heikin_M0_rad": 3.8505059310399177,
+        "utc_start": "2022-12-16T00:27:36:782411000",
+        "utc_end": "2022-12-16T02:07:37:782411000"
+      },
+      "draw_index": 7,
+      "condition_fingerprint": "7952a3d6a3d845ece85250a6f9959e94cb61a0e2aa4b51c486b6c29a8e73f4af"
+    },
+    {
+      "id": "case_008",
+      "split": "train",
+      "patch": {
+        "a_km": 6793.889604972973,
+        "rishin_e": 0.008952305314791765,
+        "i_rad": 2.392538618768002,
+        "LargeOmega_rad": 3.140056398591756,
+        "small_omega_rad": 1.3709559408465106,
+        "heikin_M0_rad": 0.2945215236241484,
+        "utc_start": "2021-09-27T20:50:52:721705000",
+        "utc_end": "2021-09-27T22:30:53:721705000"
+      },
+      "draw_index": 8,
+      "condition_fingerprint": "073ee7e3790437a394171c1d96e8e8c52f22a42659c5daf4e92de7226c03a025"
+    },
+    {
+      "id": "case_009",
+      "split": "train",
+      "patch": {
+        "a_km": 6903.908621702522,
+        "rishin_e": 0.0051898980782894245,
+        "i_rad": 1.050043351316787,
+        "LargeOmega_rad": 6.043830063292218,
+        "small_omega_rad": 2.7537733441985375,
+        "heikin_M0_rad": 2.0752479673069346,
+        "utc_start": "2022-01-17T19:07:40:002654000",
+        "utc_end": "2022-01-17T20:47:41:002654000"
+      },
+      "draw_index": 9,
+      "condition_fingerprint": "09e016ed8191114650ccb6cbaa60c61b6034ef24b5c14805cb55f038f10bbd1e"
+    },
+    {
+      "id": "case_010",
+      "split": "train",
+      "patch": {
+        "a_km": 6819.988895929512,
+        "rishin_e": 0.012293682889869047,
+        "i_rad": 1.776859088707347,
+        "LargeOmega_rad": 2.165792335718199,
+        "small_omega_rad": 3.38053937690741,
+        "heikin_M0_rad": 1.4746297774593258,
+        "utc_start": "2020-12-12T21:17:29:189412000",
+        "utc_end": "2020-12-12T22:57:30:189412000"
+      },
+      "draw_index": 10,
+      "condition_fingerprint": "56dcd261e43b43ff028058b5d00b64c10490185883222c2c83e21eeb62b13a9a"
+    },
+    {
+      "id": "case_011",
+      "split": "train",
+      "patch": {
+        "a_km": 6779.070371811848,
+        "rishin_e": 0.013184545261250468,
+        "i_rad": 0.02630081920191219,
+        "LargeOmega_rad": 1.9893386557627593,
+        "small_omega_rad": 1.4678436857463317,
+        "heikin_M0_rad": 3.013989400270682,
+        "utc_start": "2019-05-27T12:40:04:899914000",
+        "utc_end": "2019-05-27T14:20:05:899914000"
+      },
+      "draw_index": 11,
+      "condition_fingerprint": "12ee448caf57b12ff04532331d6b829b8297ba7a4cf8686870a58460902450c2"
+    },
+    {
+      "id": "case_012",
+      "split": "validation",
+      "patch": {
+        "a_km": 6910.350209000017,
+        "rishin_e": 0.006711574695931435,
+        "i_rad": 0.6214965457678779,
+        "LargeOmega_rad": 4.923632289485258,
+        "small_omega_rad": 2.233251866510085,
+        "heikin_M0_rad": 4.411418129194008,
+        "utc_start": "2015-05-11T19:38:39:146965000",
+        "utc_end": "2015-05-11T21:18:40:146965000"
+      },
+      "draw_index": 12,
+      "condition_fingerprint": "17d24468a2256f7936095263ab546521056a85648303e8054cb3c8543c8d8724"
+    },
+    {
+      "id": "case_013",
+      "split": "train",
+      "patch": {
+        "a_km": 6950.001413333004,
+        "rishin_e": 0.007338435570103189,
+        "i_rad": 1.897002237946839,
+        "LargeOmega_rad": 0.9932330031387763,
+        "small_omega_rad": 5.277566364927148,
+        "heikin_M0_rad": 4.513140517953951,
+        "utc_start": "2021-04-02T21:08:17:825799000",
+        "utc_end": "2021-04-02T22:48:18:825799000"
+      },
+      "draw_index": 13,
+      "condition_fingerprint": "5e45108bbbad8ce95d189af71d0bbfc7c6043772fd2108828e83f872032f48f0"
+    },
+    {
+      "id": "case_014",
+      "split": "train",
+      "patch": {
+        "a_km": 6804.2418952350345,
+        "rishin_e": 0.01412634590770152,
+        "i_rad": 0.31973300081680084,
+        "LargeOmega_rad": 3.9872478396860456,
+        "small_omega_rad": 5.627940307895661,
+        "heikin_M0_rad": 2.2900201378536216,
+        "utc_start": "2023-11-24T04:16:22:883284000",
+        "utc_end": "2023-11-24T05:56:23:883284000"
+      },
+      "draw_index": 14,
+      "condition_fingerprint": "0e90f3324dee1d5ae3c9627d993492fadb95a2b2f186ad5fadb5d3c8757656b5"
+    },
+    {
+      "id": "case_015",
+      "split": "train",
+      "patch": {
+        "a_km": 6887.144472902176,
+        "rishin_e": 6.672290579303131e-05,
+        "i_rad": 3.131797934006527,
+        "LargeOmega_rad": 2.1889390381681184,
+        "small_omega_rad": 4.759677168936661,
+        "heikin_M0_rad": 6.024738232772242,
+        "utc_start": "2022-09-28T09:12:51:237532000",
+        "utc_end": "2022-09-28T10:52:52:237532000"
+      },
+      "draw_index": 15,
+      "condition_fingerprint": "3492518faa151d18e05c86bbcb42c5e4c12e8d10cf2710617541d2d845a543bf"
+    },
+    {
+      "id": "case_016",
+      "split": "train",
+      "patch": {
+        "a_km": 6966.07036498066,
+        "rishin_e": 0.01178028918359146,
+        "i_rad": 2.800452680804968,
+        "LargeOmega_rad": 0.11054050325462386,
+        "small_omega_rad": 2.919473740056894,
+        "heikin_M0_rad": 3.1277751571509698,
+        "utc_start": "2018-09-06T03:20:01:439037000",
+        "utc_end": "2018-09-06T05:00:02:439037000"
+      },
+      "draw_index": 16,
+      "condition_fingerprint": "476b0acc414db2cc12765a438a9d472431d8f663881e87c3e4585c2bb07d06ee"
+    },
+    {
+      "id": "case_017",
+      "split": "train",
+      "patch": {
+        "a_km": 6879.864920664812,
+        "rishin_e": 0.007993736759842896,
+        "i_rad": 2.7217323021041184,
+        "LargeOmega_rad": 0.6129752075775301,
+        "small_omega_rad": 6.0093424272119735,
+        "heikin_M0_rad": 4.160088010429258,
+        "utc_start": "2021-07-19T11:44:53:158779000",
+        "utc_end": "2021-07-19T13:24:54:158779000"
+      },
+      "draw_index": 17,
+      "condition_fingerprint": "7c1ab2ac5f199cc3679b3835786660a27563a7ed7873afd5fd4b67e4d4b69595"
+    },
+    {
+      "id": "case_018",
+      "split": "train",
+      "patch": {
+        "a_km": 6915.699744515987,
+        "rishin_e": 0.0035489063829637524,
+        "i_rad": 2.7417749853227127,
+        "LargeOmega_rad": 0.991857133064898,
+        "small_omega_rad": 0.7104775205184972,
+        "heikin_M0_rad": 4.922232470876756,
+        "utc_start": "2025-06-21T08:19:22:218613000",
+        "utc_end": "2025-06-21T09:59:23:218613000"
+      },
+      "draw_index": 18,
+      "condition_fingerprint": "54af509e499c57e85e1642f9b80f147300be105d4e48522d70ba22ccf92ad57e"
+    },
+    {
+      "id": "case_019",
+      "split": "validation",
+      "patch": {
+        "a_km": 6817.138457312834,
+        "rishin_e": 0.0020886767365134056,
+        "i_rad": 1.7448482065566948,
+        "LargeOmega_rad": 6.143799223435421,
+        "small_omega_rad": 5.743952183424167,
+        "heikin_M0_rad": 5.752102032826718,
+        "utc_start": "2022-03-06T06:53:35:421885000",
+        "utc_end": "2022-03-06T08:33:36:421885000"
+      },
+      "draw_index": 19,
+      "condition_fingerprint": "fc275aedb2e05d66d2c42699e0c6b0476e816e2a5b1618dcf346cc497dbcc3ac"
+    },
+    {
+      "id": "case_020",
+      "split": "train",
+      "patch": {
+        "a_km": 6922.593792062761,
+        "rishin_e": 0.004040850537834312,
+        "i_rad": 2.1984931230247358,
+        "LargeOmega_rad": 4.547410563355397,
+        "small_omega_rad": 0.9467472722515987,
+        "heikin_M0_rad": 0.4339033025734995,
+        "utc_start": "2024-07-30T17:05:50:665591000",
+        "utc_end": "2024-07-30T18:45:51:665591000"
+      },
+      "draw_index": 20,
+      "condition_fingerprint": "47ff968946a76a6c4db730b43fc5f5f69bc56d4011d14951d5c3c68dcbf78b7d"
+    },
+    {
+      "id": "case_021",
+      "split": "test",
+      "patch": {
+        "a_km": 6817.24900488577,
+        "rishin_e": 0.014242074973977396,
+        "i_rad": 0.7917483549794209,
+        "LargeOmega_rad": 2.8395106321038805,
+        "small_omega_rad": 3.679986335005476,
+        "heikin_M0_rad": 0.8060465967847463,
+        "utc_start": "2024-05-17T11:49:34:178516000",
+        "utc_end": "2024-05-17T13:29:35:178516000"
+      },
+      "draw_index": 21,
+      "condition_fingerprint": "2bbad21e1f7e8b4d5ef26518773323526f5227af2c14722b1fe196dc4ea6aa4e"
+    },
+    {
+      "id": "case_022",
+      "split": "train",
+      "patch": {
+        "a_km": 6875.489946184739,
+        "rishin_e": 0.013085408092487228,
+        "i_rad": 2.8353664329819583,
+        "LargeOmega_rad": 5.848160601205014,
+        "small_omega_rad": 5.552759051491747,
+        "heikin_M0_rad": 5.704104024227259,
+        "utc_start": "2018-11-09T05:47:34:429395000",
+        "utc_end": "2018-11-09T07:27:35:429395000"
+      },
+      "draw_index": 22,
+      "condition_fingerprint": "2ebc0f33953e6a77ba8a2df2b15424432fc31e8a6b360cc5a2c5d10ffc49b0be"
+    },
+    {
+      "id": "case_023",
+      "split": "train",
+      "patch": {
+        "a_km": 6905.740663044719,
+        "rishin_e": 0.010467511201843816,
+        "i_rad": 0.9419849295955561,
+        "LargeOmega_rad": 4.894009028676911,
+        "small_omega_rad": 6.052458927662157,
+        "heikin_M0_rad": 3.7296452772449187,
+        "utc_start": "2023-07-20T03:16:41:875886000",
+        "utc_end": "2023-07-20T04:56:42:875886000"
+      },
+      "draw_index": 23,
+      "condition_fingerprint": "07de6f786d9f1914f43e3b7e7be5a6b8c83cbf584ae9ff173e2740a06116240a"
+    },
+    {
+      "id": "case_024",
+      "split": "train",
+      "patch": {
+        "a_km": 6881.272125416849,
+        "rishin_e": 0.006220796663328256,
+        "i_rad": 2.7384994067255275,
+        "LargeOmega_rad": 0.31996184847667875,
+        "small_omega_rad": 3.1301316705097904,
+        "heikin_M0_rad": 4.834335337156025,
+        "utc_start": "2018-08-04T09:05:22:715098000",
+        "utc_end": "2018-08-04T10:45:23:715098000"
+      },
+      "draw_index": 24,
+      "condition_fingerprint": "52a39229cd9199cb13b32ff6c0e0bad0e4684a1da485980bac9a9b1c37be399a"
+    },
+    {
+      "id": "case_025",
+      "split": "test",
+      "patch": {
+        "a_km": 6899.779755195838,
+        "rishin_e": 0.01156867214375962,
+        "i_rad": 0.17554721032784684,
+        "LargeOmega_rad": 3.2296431349248804,
+        "small_omega_rad": 5.880160661931056,
+        "heikin_M0_rad": 0.2346241297737027,
+        "utc_start": "2015-10-01T21:44:15:927179000",
+        "utc_end": "2015-10-01T23:24:16:927179000"
+      },
+      "draw_index": 25,
+      "condition_fingerprint": "b3974743083ebc1ceac12fd44b5dd8d5dd2a880cd8ae5996bafc47be857d99a0"
+    },
+    {
+      "id": "case_026",
+      "split": "train",
+      "patch": {
+        "a_km": 6884.306312144593,
+        "rishin_e": 0.006841897116861815,
+        "i_rad": 1.9187779598926131,
+        "LargeOmega_rad": 4.871260840274551,
+        "small_omega_rad": 0.182787776138024,
+        "heikin_M0_rad": 4.814946061164251,
+        "utc_start": "2016-08-17T13:20:10:223343000",
+        "utc_end": "2016-08-17T15:00:11:223343000"
+      },
+      "draw_index": 26,
+      "condition_fingerprint": "5efab94376b4bdd32dfa799bf8b2ac39dedfa2b49ddd205db4ee49f201fdbf7d"
+    },
+    {
+      "id": "case_027",
+      "split": "train",
+      "patch": {
+        "a_km": 6813.0792642138385,
+        "rishin_e": 0.007513938045535979,
+        "i_rad": 0.9740223399332872,
+        "LargeOmega_rad": 5.812871222619774,
+        "small_omega_rad": 4.572832408080463,
+        "heikin_M0_rad": 3.601124982133845,
+        "utc_start": "2019-03-12T10:59:00:530175000",
+        "utc_end": "2019-03-12T12:39:01:530175000"
+      },
+      "draw_index": 27,
+      "condition_fingerprint": "81bc1f04aee975d76a429db23f6eae5e5568e0e5d50350569d3d9058b2279797"
+    },
+    {
+      "id": "case_028",
+      "split": "train",
+      "patch": {
+        "a_km": 6954.934700664735,
+        "rishin_e": 0.010887119480084856,
+        "i_rad": 1.3831679142824402,
+        "LargeOmega_rad": 0.49277527829787054,
+        "small_omega_rad": 0.4324972102004015,
+        "heikin_M0_rad": 0.9605541713599786,
+        "utc_start": "2023-03-14T05:32:30:028243000",
+        "utc_end": "2023-03-14T07:12:31:028243000"
+      },
+      "draw_index": 28,
+      "condition_fingerprint": "eae3f20db2a17a53833402070d479ccc9b4ed1dd58b5432eb707a788e3d4fde1"
+    },
+    {
+      "id": "case_029",
+      "split": "train",
+      "patch": {
+        "a_km": 6786.928252514025,
+        "rishin_e": 0.0006697871362196256,
+        "i_rad": 0.8020378457461582,
+        "LargeOmega_rad": 2.8004586551065875,
+        "small_omega_rad": 0.3799347923089198,
+        "heikin_M0_rad": 1.6479793883075722,
+        "utc_start": "2022-08-07T13:23:53:260953000",
+        "utc_end": "2022-08-07T15:03:54:260953000"
+      },
+      "draw_index": 29,
+      "condition_fingerprint": "662b32e4e556520eb0beefbfee228438687f33c937a00e8bd32b200ef37ea6fc"
+    },
+    {
+      "id": "case_030",
+      "split": "test",
+      "patch": {
+        "a_km": 6908.097674610829,
+        "rishin_e": 0.0006890726838893063,
+        "i_rad": 0.7914157712467809,
+        "LargeOmega_rad": 4.5407950946986,
+        "small_omega_rad": 0.6988776550270874,
+        "heikin_M0_rad": 4.236447116808064,
+        "utc_start": "2024-05-05T05:42:35:310799000",
+        "utc_end": "2024-05-05T07:22:36:310799000"
+      },
+      "draw_index": 30,
+      "condition_fingerprint": "e065dde6ba23e5dbd0ea6f93607eb83b78d3b4da25b2b46a04c99fa8fa124a00"
+    },
+    {
+      "id": "case_031",
+      "split": "train",
+      "patch": {
+        "a_km": 6867.574090469933,
+        "rishin_e": 0.001812875422372861,
+        "i_rad": 0.5473596273178017,
+        "LargeOmega_rad": 3.9486154829890023,
+        "small_omega_rad": 2.435892278888118,
+        "heikin_M0_rad": 5.616221648920474,
+        "utc_start": "2016-02-28T10:54:28:164065000",
+        "utc_end": "2016-02-28T12:34:29:164065000"
+      },
+      "draw_index": 31,
+      "condition_fingerprint": "925945e1d2a21b8937403c3e005468e7580bfc624d13f831c53acaa6aa412fe5"
+    },
+    {
+      "id": "case_032",
+      "split": "train",
+      "patch": {
+        "a_km": 6948.346035780061,
+        "rishin_e": 0.012017166121918948,
+        "i_rad": 0.7061407650325764,
+        "LargeOmega_rad": 5.8255558652306565,
+        "small_omega_rad": 1.8783073650474005,
+        "heikin_M0_rad": 5.366526695239755,
+        "utc_start": "2015-11-19T14:08:19:197043000",
+        "utc_end": "2015-11-19T15:48:20:197043000"
+      },
+      "draw_index": 32,
+      "condition_fingerprint": "f52eb49c8eb2cd681aa219794991e387562c169e9904c73f68783f86acc8d2aa"
+    },
+    {
+      "id": "case_033",
+      "split": "train",
+      "patch": {
+        "a_km": 6892.616931222867,
+        "rishin_e": 0.0009323743763468455,
+        "i_rad": 2.265229519738047,
+        "LargeOmega_rad": 3.2161021389937074,
+        "small_omega_rad": 4.713575395846488,
+        "heikin_M0_rad": 6.044379932543518,
+        "utc_start": "2019-01-07T10:59:47:571956000",
+        "utc_end": "2019-01-07T12:39:48:571956000"
+      },
+      "draw_index": 33,
+      "condition_fingerprint": "1bdddaaf9c1762e159c85134ccf984a7e3b6fcfcc52178a3a0da47cbf85e74d9"
+    },
+    {
+      "id": "case_034",
+      "split": "train",
+      "patch": {
+        "a_km": 6836.359098584476,
+        "rishin_e": 0.004029043387272148,
+        "i_rad": 0.003102473231125779,
+        "LargeOmega_rad": 1.4920911601501334,
+        "small_omega_rad": 1.039153081054318,
+        "heikin_M0_rad": 3.3958031537298705,
+        "utc_start": "2020-12-16T15:50:13:375561000",
+        "utc_end": "2020-12-16T17:30:14:375561000"
+      },
+      "draw_index": 34,
+      "condition_fingerprint": "8d7164b5345893e1769160327eaaba91bb1826420ca96b7d323b5b92ca05e115"
+    },
+    {
+      "id": "case_035",
+      "split": "train",
+      "patch": {
+        "a_km": 6816.686874384594,
+        "rishin_e": 0.0028682548671689584,
+        "i_rad": 2.9709825878468537,
+        "LargeOmega_rad": 1.856639554808729,
+        "small_omega_rad": 2.516843463445783,
+        "heikin_M0_rad": 1.965219964186536,
+        "utc_start": "2022-04-03T14:00:04:791495000",
+        "utc_end": "2022-04-03T15:40:05:791495000"
+      },
+      "draw_index": 35,
+      "condition_fingerprint": "8816b8a18ab8f345f556bfaf48ca41ccb540eb0e121c25c6c7d68379b1a1f2cf"
+    },
+    {
+      "id": "case_036",
+      "split": "train",
+      "patch": {
+        "a_km": 6914.514870097972,
+        "rishin_e": 0.006994514854953587,
+        "i_rad": 0.3754171392139121,
+        "LargeOmega_rad": 4.9618944653313175,
+        "small_omega_rad": 0.5925807294933294,
+        "heikin_M0_rad": 1.6628528673323282,
+        "utc_start": "2016-07-06T00:21:04:395235000",
+        "utc_end": "2016-07-06T02:01:05:395235000"
+      },
+      "draw_index": 36,
+      "condition_fingerprint": "f7b8ab72d1ed6e41eb07855573dda8e52b2900a605cce2e65488809496044f90"
+    },
+    {
+      "id": "case_037",
+      "split": "train",
+      "patch": {
+        "a_km": 6968.148132618947,
+        "rishin_e": 0.006333083538454241,
+        "i_rad": 3.0252509547929463,
+        "LargeOmega_rad": 5.952910235736109,
+        "small_omega_rad": 3.6040511435548357,
+        "heikin_M0_rad": 0.2985325904850099,
+        "utc_start": "2023-10-28T23:03:05:363917000",
+        "utc_end": "2023-10-29T00:43:06:363917000"
+      },
+      "draw_index": 37,
+      "condition_fingerprint": "aa73b0847b7aaa358826a1ffd147a7930530bf87535a732a489b881e3f9a1f3d"
+    },
+    {
+      "id": "case_038",
+      "split": "test",
+      "patch": {
+        "a_km": 6975.835727390859,
+        "rishin_e": 0.004632936452032964,
+        "i_rad": 1.7693269981436954,
+        "LargeOmega_rad": 4.881863950670077,
+        "small_omega_rad": 2.906324109482605,
+        "heikin_M0_rad": 6.273015445083305,
+        "utc_start": "2016-07-10T04:23:29:770864000",
+        "utc_end": "2016-07-10T06:03:30:770864000"
+      },
+      "draw_index": 38,
+      "condition_fingerprint": "05e2c51c38478db3ac621de4595e4474b720ff0ecfd8d5480f11caab80b0d9fe"
+    },
+    {
+      "id": "case_039",
+      "split": "train",
+      "patch": {
+        "a_km": 6877.266914961819,
+        "rishin_e": 0.0018144530896210469,
+        "i_rad": 0.3284211813072092,
+        "LargeOmega_rad": 2.6304428846671986,
+        "small_omega_rad": 4.1751428783321725,
+        "heikin_M0_rad": 0.6707127416258492,
+        "utc_start": "2016-08-30T15:30:28:476772000",
+        "utc_end": "2016-08-30T17:10:29:476772000"
+      },
+      "draw_index": 39,
+      "condition_fingerprint": "5f002968ba7673a5994ed802a47af5e86196ce09a443e70f89167e0b1c7b6ca9"
+    },
+    {
+      "id": "case_040",
+      "split": "train",
+      "patch": {
+        "a_km": 6860.327444188672,
+        "rishin_e": 0.0051110877300766695,
+        "i_rad": 3.119882105575039,
+        "LargeOmega_rad": 0.5719238766417143,
+        "small_omega_rad": 5.87354196440588,
+        "heikin_M0_rad": 0.3219878889761927,
+        "utc_start": "2024-12-03T10:23:41:473803000",
+        "utc_end": "2024-12-03T12:03:42:473803000"
+      },
+      "draw_index": 40,
+      "condition_fingerprint": "0196225a363b34883f041df3be920c10eb20600cf1253437e2dde366947a5f75"
+    },
+    {
+      "id": "case_041",
+      "split": "validation",
+      "patch": {
+        "a_km": 6858.992200005637,
+        "rishin_e": 0.005567044792712995,
+        "i_rad": 3.0457421826252826,
+        "LargeOmega_rad": 1.7267879980148022,
+        "small_omega_rad": 1.5251298122600814,
+        "heikin_M0_rad": 5.649491577018679,
+        "utc_start": "2021-05-10T13:39:50:139238000",
+        "utc_end": "2021-05-10T15:19:51:139238000"
+      },
+      "draw_index": 41,
+      "condition_fingerprint": "b664321855fa9e8ede0cc71ef2cdcd9aa9d9f9276c232a5c9047aaeafc9a7665"
+    },
+    {
+      "id": "case_042",
+      "split": "train",
+      "patch": {
+        "a_km": 6829.510145863782,
+        "rishin_e": 0.0018642746132731941,
+        "i_rad": 1.4670233566547677,
+        "LargeOmega_rad": 4.199938461320431,
+        "small_omega_rad": 4.233897675856587,
+        "heikin_M0_rad": 2.6104518334325726,
+        "utc_start": "2017-01-22T15:57:59:023266000",
+        "utc_end": "2017-01-22T17:38:00:023266000"
+      },
+      "draw_index": 42,
+      "condition_fingerprint": "e22f7fd4261be42ee561ff98df312fa8165e9e5282ee089838258107cc6dec0d"
+    },
+    {
+      "id": "case_043",
+      "split": "train",
+      "patch": {
+        "a_km": 6962.73368887783,
+        "rishin_e": 0.009396296404213307,
+        "i_rad": 2.282336893181713,
+        "LargeOmega_rad": 0.8405847714693768,
+        "small_omega_rad": 3.226317224106746,
+        "heikin_M0_rad": 5.929145014710516,
+        "utc_start": "2025-06-11T15:34:58:577862000",
+        "utc_end": "2025-06-11T17:14:59:577862000"
+      },
+      "draw_index": 43,
+      "condition_fingerprint": "60349a42c870db6b9dfaa70d67ad8b54c3370cb6ee2b17431b41e748ac665333"
+    },
+    {
+      "id": "case_044",
+      "split": "train",
+      "patch": {
+        "a_km": 6974.134272946991,
+        "rishin_e": 0.014208331414254073,
+        "i_rad": 2.583984646741834,
+        "LargeOmega_rad": 2.069770277821086,
+        "small_omega_rad": 5.46871920201476,
+        "heikin_M0_rad": 1.761691818908994,
+        "utc_start": "2020-10-21T02:41:57:182794000",
+        "utc_end": "2020-10-21T04:21:58:182794000"
+      },
+      "draw_index": 44,
+      "condition_fingerprint": "7ef4a270d8939aafbd7f34dfe2cb08f4993aa9eabd3690c3ea97a72198408606"
+    },
+    {
+      "id": "case_045",
+      "split": "test",
+      "patch": {
+        "a_km": 6792.236007935935,
+        "rishin_e": 0.011350751947197993,
+        "i_rad": 2.0762478378268105,
+        "LargeOmega_rad": 4.263908841021692,
+        "small_omega_rad": 1.7189304925789022,
+        "heikin_M0_rad": 5.265681607914205,
+        "utc_start": "2019-07-08T01:17:30:988458000",
+        "utc_end": "2019-07-08T02:57:31:988458000"
+      },
+      "draw_index": 45,
+      "condition_fingerprint": "72acd12ca3a7c821bb2c25f7a5559505b942cbfd22577a9c6b3e2cce49deec16"
+    },
+    {
+      "id": "case_046",
+      "split": "train",
+      "patch": {
+        "a_km": 6972.153651633628,
+        "rishin_e": 0.007070418358432463,
+        "i_rad": 0.7393854967650387,
+        "LargeOmega_rad": 0.6199664229396262,
+        "small_omega_rad": 0.008162913628366113,
+        "heikin_M0_rad": 1.5151984700301453,
+        "utc_start": "2016-02-07T00:44:05:980140000",
+        "utc_end": "2016-02-07T02:24:06:980140000"
+      },
+      "draw_index": 46,
+      "condition_fingerprint": "bb8b3b5666d4ba6982a592cf5ee4f23e723226bb7b77cf4f0da47f16a93eb080"
+    },
+    {
+      "id": "case_047",
+      "split": "train",
+      "patch": {
+        "a_km": 6940.345670323972,
+        "rishin_e": 0.007419382815489652,
+        "i_rad": 1.4510742449207787,
+        "LargeOmega_rad": 1.5567656246935198,
+        "small_omega_rad": 0.624226703692639,
+        "heikin_M0_rad": 3.0107901967388555,
+        "utc_start": "2016-01-06T04:07:38:304239000",
+        "utc_end": "2016-01-06T05:47:39:304239000"
+      },
+      "draw_index": 47,
+      "condition_fingerprint": "3c4b57bf8efb241879efb45123c1ddd1dc9787531a328b0d32d63a9538e2aad2"
+    },
+    {
+      "id": "case_048",
+      "split": "train",
+      "patch": {
+        "a_km": 6948.47957630714,
+        "rishin_e": 0.0010544100711645703,
+        "i_rad": 0.9360449781148809,
+        "LargeOmega_rad": 1.7655411076643284,
+        "small_omega_rad": 3.9166506050109366,
+        "heikin_M0_rad": 5.79826807446167,
+        "utc_start": "2023-05-21T20:33:22:328284000",
+        "utc_end": "2023-05-21T22:13:23:328284000"
+      },
+      "draw_index": 48,
+      "condition_fingerprint": "a1dd2719f9c9b8f4c807d4e4324857d04558ed3183519e6b912f4cd8ece92f8f"
+    },
+    {
+      "id": "case_049",
+      "split": "test",
+      "patch": {
+        "a_km": 6778.521210131438,
+        "rishin_e": 0.0013690531511692215,
+        "i_rad": 1.5479397862434443,
+        "LargeOmega_rad": 4.030419143561918,
+        "small_omega_rad": 4.482578873591652,
+        "heikin_M0_rad": 4.703646190475149,
+        "utc_start": "2026-01-13T00:00:57:315346000",
+        "utc_end": "2026-01-13T01:40:58:315346000"
+      },
+      "draw_index": 49,
+      "condition_fingerprint": "a478200214d7b0d91fa9dcb7d2ceb4d3ddbf90d958252a0afba48af27998955f"
+    },
+    {
+      "id": "case_050",
+      "split": "train",
+      "patch": {
+        "a_km": 6833.373827853979,
+        "rishin_e": 0.004654791403212614,
+        "i_rad": 2.1124545625749,
+        "LargeOmega_rad": 2.8291584268902192,
+        "small_omega_rad": 3.1051378295925516,
+        "heikin_M0_rad": 1.1139221447969385,
+        "utc_start": "2026-02-28T20:31:19:511218000",
+        "utc_end": "2026-02-28T22:11:20:511218000"
+      },
+      "draw_index": 50,
+      "condition_fingerprint": "81ec4f99c7079342692955b8f450359a35389b72a35c5049b3289754f468db31"
+    },
+    {
+      "id": "case_051",
+      "split": "train",
+      "patch": {
+        "a_km": 6803.462575175445,
+        "rishin_e": 0.011837919876139375,
+        "i_rad": 2.253985717960817,
+        "LargeOmega_rad": 3.2468179819579026,
+        "small_omega_rad": 2.578451469075004,
+        "heikin_M0_rad": 2.452548626207529,
+        "utc_start": "2019-04-23T10:46:43:859982000",
+        "utc_end": "2019-04-23T12:26:44:859982000"
+      },
+      "draw_index": 51,
+      "condition_fingerprint": "44fd435f3ba646d6fd4816f888ea3bdd9f3f1cb43b229605f04539cc189facb7"
+    },
+    {
+      "id": "case_052",
+      "split": "train",
+      "patch": {
+        "a_km": 6974.364666703793,
+        "rishin_e": 0.008342199871060493,
+        "i_rad": 1.0090489444585786,
+        "LargeOmega_rad": 3.932877074329525,
+        "small_omega_rad": 0.10901583881958826,
+        "heikin_M0_rad": 5.275005180560754,
+        "utc_start": "2022-02-10T05:50:30:634558000",
+        "utc_end": "2022-02-10T07:30:31:634558000"
+      },
+      "draw_index": 52,
+      "condition_fingerprint": "6bb0a349da80e721f75579adbca2424e0e2bf47146bccab167fed269cc6a8b96"
+    },
+    {
+      "id": "case_053",
+      "split": "train",
+      "patch": {
+        "a_km": 6796.833397049211,
+        "rishin_e": 0.010211255660099455,
+        "i_rad": 1.4214874266048547,
+        "LargeOmega_rad": 6.05370799437042,
+        "small_omega_rad": 0.5500530586808955,
+        "heikin_M0_rad": 3.516213141277929,
+        "utc_start": "2022-06-27T23:36:30:017068000",
+        "utc_end": "2022-06-28T01:16:31:017068000"
+      },
+      "draw_index": 53,
+      "condition_fingerprint": "9e7e880d58fa17506aeb00a1e1044e1ecd51b4c252bb372a0a023dd5b6f84b5a"
+    },
+    {
+      "id": "case_054",
+      "split": "test",
+      "patch": {
+        "a_km": 6855.272093707851,
+        "rishin_e": 0.009745979997883592,
+        "i_rad": 0.9646632691055889,
+        "LargeOmega_rad": 4.565127055308526,
+        "small_omega_rad": 0.6978946669933503,
+        "heikin_M0_rad": 4.264361684527658,
+        "utc_start": "2023-09-17T08:31:21:238454000",
+        "utc_end": "2023-09-17T10:11:22:238454000"
+      },
+      "draw_index": 54,
+      "condition_fingerprint": "7131ad9421ea6252b7a76bb4f173b3ebc8adceee068cf57b4f70839310d42e04"
+    },
+    {
+      "id": "case_055",
+      "split": "train",
+      "patch": {
+        "a_km": 6928.094188815607,
+        "rishin_e": 0.0031461707294756086,
+        "i_rad": 2.878343834078262,
+        "LargeOmega_rad": 5.735764621222809,
+        "small_omega_rad": 3.150446895319857,
+        "heikin_M0_rad": 1.5747309734968444,
+        "utc_start": "2020-04-12T19:10:13:381605000",
+        "utc_end": "2020-04-12T20:50:14:381605000"
+      },
+      "draw_index": 55,
+      "condition_fingerprint": "c3c3174272fb7257004e8cd28bde1f527845db02f7633bf84455f5b57d04ed0c"
+    },
+    {
+      "id": "case_056",
+      "split": "train",
+      "patch": {
+        "a_km": 6788.030414779188,
+        "rishin_e": 0.0005029664095516634,
+        "i_rad": 0.6282159289094816,
+        "LargeOmega_rad": 6.187267663315471,
+        "small_omega_rad": 0.48676474745069864,
+        "heikin_M0_rad": 4.6552223653087825,
+        "utc_start": "2026-01-28T02:35:50:045439000",
+        "utc_end": "2026-01-28T04:15:51:045439000"
+      },
+      "draw_index": 56,
+      "condition_fingerprint": "3730500242826b7e9c009ee42d0a0134fd1a869f1fc335eaab66089cf1c9aa44"
+    },
+    {
+      "id": "case_057",
+      "split": "validation",
+      "patch": {
+        "a_km": 6959.719825406766,
+        "rishin_e": 0.002404276225036469,
+        "i_rad": 3.1399909562801733,
+        "LargeOmega_rad": 3.1322291067037784,
+        "small_omega_rad": 6.041061985753871,
+        "heikin_M0_rad": 5.62237281667182,
+        "utc_start": "2017-05-30T11:29:16:224389000",
+        "utc_end": "2017-05-30T13:09:17:224389000"
+      },
+      "draw_index": 57,
+      "condition_fingerprint": "6c002ba32a7eca677327f9c82f151b903f10ace6edee3b2c2ce3a5045072703a"
+    },
+    {
+      "id": "case_058",
+      "split": "validation",
+      "patch": {
+        "a_km": 6946.194363711455,
+        "rishin_e": 0.0103979676361661,
+        "i_rad": 2.3479749748233973,
+        "LargeOmega_rad": 1.320162268407419,
+        "small_omega_rad": 3.9290459949171432,
+        "heikin_M0_rad": 5.53083027962974,
+        "utc_start": "2020-04-12T01:28:33:217039000",
+        "utc_end": "2020-04-12T03:08:34:217039000"
+      },
+      "draw_index": 58,
+      "condition_fingerprint": "34212f77ffd4297bbb6083cec81d7189549a5dcef0b85249d4bd0defb5977b8e"
+    },
+    {
+      "id": "case_059",
+      "split": "train",
+      "patch": {
+        "a_km": 6802.173908930838,
+        "rishin_e": 0.0027549402058425574,
+        "i_rad": 0.45200962823107893,
+        "LargeOmega_rad": 3.8135126695115797,
+        "small_omega_rad": 5.9330561281027965,
+        "heikin_M0_rad": 5.9389203551375225,
+        "utc_start": "2026-01-30T23:25:47:560742000",
+        "utc_end": "2026-01-31T01:05:48:560742000"
+      },
+      "draw_index": 59,
+      "condition_fingerprint": "bd21ca9c342e76d2a644c650e530661652efde29cfa3aefc4570d358817eb4a8"
+    },
+    {
+      "id": "case_060",
+      "split": "train",
+      "patch": {
+        "a_km": 6965.451632932804,
+        "rishin_e": 0.003160846605071807,
+        "i_rad": 1.4009592574532057,
+        "LargeOmega_rad": 0.8051631901456153,
+        "small_omega_rad": 1.3858637538531722,
+        "heikin_M0_rad": 4.136361360241907,
+        "utc_start": "2023-09-07T18:56:01:543345000",
+        "utc_end": "2023-09-07T20:36:02:543345000"
+      },
+      "draw_index": 60,
+      "condition_fingerprint": "ca2977cb2198e87a7da9c8d34d1b46a11de00803fb28dba3840b9959a537e6de"
+    },
+    {
+      "id": "case_061",
+      "split": "validation",
+      "patch": {
+        "a_km": 6907.289923480708,
+        "rishin_e": 0.0035755416924419478,
+        "i_rad": 1.3547623873736636,
+        "LargeOmega_rad": 4.390185344940626,
+        "small_omega_rad": 3.168559967583522,
+        "heikin_M0_rad": 1.7191313144012852,
+        "utc_start": "2025-11-02T14:13:06:848387000",
+        "utc_end": "2025-11-02T15:53:07:848387000"
+      },
+      "draw_index": 61,
+      "condition_fingerprint": "1a9ecd560a5fe494cc6b8f65671781e6b0599aa5b7099f065a4c91af3964354a"
+    },
+    {
+      "id": "case_062",
+      "split": "train",
+      "patch": {
+        "a_km": 6905.1880833626265,
+        "rishin_e": 0.004281694925039611,
+        "i_rad": 0.4632603897772519,
+        "LargeOmega_rad": 4.86999983647731,
+        "small_omega_rad": 3.467004069383629,
+        "heikin_M0_rad": 2.2442527428841275,
+        "utc_start": "2018-03-24T17:59:05:780697000",
+        "utc_end": "2018-03-24T19:39:06:780697000"
+      },
+      "draw_index": 62,
+      "condition_fingerprint": "01792b0220a02afabae324a674b0bee0976c2fc03953769e46555f57e7723999"
+    },
+    {
+      "id": "case_063",
+      "split": "train",
+      "patch": {
+        "a_km": 6822.560975123139,
+        "rishin_e": 0.01429213303280327,
+        "i_rad": 2.4045055777554385,
+        "LargeOmega_rad": 4.363935470085429,
+        "small_omega_rad": 0.6234412590813349,
+        "heikin_M0_rad": 0.8895064602890713,
+        "utc_start": "2021-12-12T13:29:34:831695000",
+        "utc_end": "2021-12-12T15:09:35:831695000"
+      },
+      "draw_index": 63,
+      "condition_fingerprint": "71aa0acb40db425757701883d3f03fbee309c47944fea5ff2535ee00b5c456fc"
+    },
+    {
+      "id": "case_064",
+      "split": "test",
+      "patch": {
+        "a_km": 6940.626090760688,
+        "rishin_e": 0.0027174778760522284,
+        "i_rad": 3.0209205432164055,
+        "LargeOmega_rad": 1.2847160404541897,
+        "small_omega_rad": 0.3979033019212485,
+        "heikin_M0_rad": 3.959779753670587,
+        "utc_start": "2019-09-18T07:26:10:084772000",
+        "utc_end": "2019-09-18T09:06:11:084772000"
+      },
+      "draw_index": 64,
+      "condition_fingerprint": "4a45c36c21614339471ef4f5fc459b6419791d1657c76e14f47b7788d7fe7bee"
+    },
+    {
+      "id": "case_065",
+      "split": "train",
+      "patch": {
+        "a_km": 6808.399660587763,
+        "rishin_e": 0.009277816291933918,
+        "i_rad": 3.0982986839146927,
+        "LargeOmega_rad": 4.98696863079201,
+        "small_omega_rad": 2.925569811785722,
+        "heikin_M0_rad": 3.3356479419279803,
+        "utc_start": "2015-10-29T23:25:48:348109000",
+        "utc_end": "2015-10-30T01:05:49:348109000"
+      },
+      "draw_index": 65,
+      "condition_fingerprint": "5040d517c6e6d48550589977e10e7c40b1ee2bd3eb7500635b848bbcd66c110a"
+    },
+    {
+      "id": "case_066",
+      "split": "train",
+      "patch": {
+        "a_km": 6783.860303630068,
+        "rishin_e": 0.011255763309856077,
+        "i_rad": 2.8092246240161747,
+        "LargeOmega_rad": 1.6340879341077317,
+        "small_omega_rad": 2.4624739489788796,
+        "heikin_M0_rad": 2.4497337911946806,
+        "utc_start": "2018-01-27T20:12:43:375298000",
+        "utc_end": "2018-01-27T21:52:44:375298000"
+      },
+      "draw_index": 66,
+      "condition_fingerprint": "39cc39b316d470dc3a9263d46c827cd997e8d0c4b4400f02135a7b8a365512ff"
+    },
+    {
+      "id": "case_067",
+      "split": "train",
+      "patch": {
+        "a_km": 6791.729304478066,
+        "rishin_e": 0.006813191867206873,
+        "i_rad": 2.2699265615983646,
+        "LargeOmega_rad": 2.0371641442435164,
+        "small_omega_rad": 0.7074641438602175,
+        "heikin_M0_rad": 2.0970745199554024,
+        "utc_start": "2016-04-30T05:37:13:685972000",
+        "utc_end": "2016-04-30T07:17:14:685972000"
+      },
+      "draw_index": 67,
+      "condition_fingerprint": "9cff9722f9bf3b4cbc3c67b1270844a4a10ab75a2d91a299b0729d315023a7ca"
+    },
+    {
+      "id": "case_068",
+      "split": "train",
+      "patch": {
+        "a_km": 6838.1662290260865,
+        "rishin_e": 0.012114943533028404,
+        "i_rad": 0.5806695866796873,
+        "LargeOmega_rad": 5.797680612291819,
+        "small_omega_rad": 0.8261807391617049,
+        "heikin_M0_rad": 5.206908322418597,
+        "utc_start": "2025-06-25T05:12:36:746501000",
+        "utc_end": "2025-06-25T06:52:37:746501000"
+      },
+      "draw_index": 68,
+      "condition_fingerprint": "fae9fdc3229e5231179cd102a578d92adc8779f1dce0932778c3982749ebd64f"
+    },
+    {
+      "id": "case_069",
+      "split": "train",
+      "patch": {
+        "a_km": 6901.118604683146,
+        "rishin_e": 0.01334429764527395,
+        "i_rad": 1.2958381563881716,
+        "LargeOmega_rad": 1.3943512861890413,
+        "small_omega_rad": 2.95583978534371,
+        "heikin_M0_rad": 4.533217786798438,
+        "utc_start": "2025-11-07T16:12:37:394780000",
+        "utc_end": "2025-11-07T17:52:38:394780000"
+      },
+      "draw_index": 69,
+      "condition_fingerprint": "0c450ec204753bd9c50fe7383cf2b1372e6e339a71b35783c1dd5eb45149dd31"
+    },
+    {
+      "id": "case_070",
+      "split": "train",
+      "patch": {
+        "a_km": 6817.312991803978,
+        "rishin_e": 0.006535803540494499,
+        "i_rad": 0.5157047308389597,
+        "LargeOmega_rad": 2.10155944401556,
+        "small_omega_rad": 0.04323120900755876,
+        "heikin_M0_rad": 3.6043278446619818,
+        "utc_start": "2023-07-16T04:15:49:015281000",
+        "utc_end": "2023-07-16T05:55:50:015281000"
+      },
+      "draw_index": 70,
+      "condition_fingerprint": "9cba409ec20e86e66416843d7a6eddbc43d3236f88570dd4fcb594b30beaef2e"
+    },
+    {
+      "id": "case_071",
+      "split": "train",
+      "patch": {
+        "a_km": 6833.4456241586795,
+        "rishin_e": 0.013500382441938439,
+        "i_rad": 0.30304105934296754,
+        "LargeOmega_rad": 5.660335358573398,
+        "small_omega_rad": 5.442776545589871,
+        "heikin_M0_rad": 5.095122513321657,
+        "utc_start": "2024-09-28T10:26:20:602670000",
+        "utc_end": "2024-09-28T12:06:21:602670000"
+      },
+      "draw_index": 71,
+      "condition_fingerprint": "e721c315345e9d0d1c79e61c6ce03ee99c70e10346e0cc897ff476c9bf264516"
+    },
+    {
+      "id": "case_072",
+      "split": "test",
+      "patch": {
+        "a_km": 6815.59370342844,
+        "rishin_e": 0.001592883614121926,
+        "i_rad": 2.1201684554716285,
+        "LargeOmega_rad": 3.691987571191587,
+        "small_omega_rad": 3.6895162193625226,
+        "heikin_M0_rad": 4.0470402066048425,
+        "utc_start": "2018-03-05T14:13:33:707034000",
+        "utc_end": "2018-03-05T15:53:34:707034000"
+      },
+      "draw_index": 72,
+      "condition_fingerprint": "8cc0ec06cc733eee44490e759777a3b495f340702292326ccc197041be25bae7"
+    },
+    {
+      "id": "case_073",
+      "split": "test",
+      "patch": {
+        "a_km": 6895.595487197641,
+        "rishin_e": 0.011509205304791987,
+        "i_rad": 1.9001069245227673,
+        "LargeOmega_rad": 1.0525214457419534,
+        "small_omega_rad": 6.066891685488099,
+        "heikin_M0_rad": 5.128130054231183,
+        "utc_start": "2024-06-26T06:04:54:309555000",
+        "utc_end": "2024-06-26T07:44:55:309555000"
+      },
+      "draw_index": 73,
+      "condition_fingerprint": "a08f4e1eb73b2728824d0948241194a7ce31553750f06f7213654a9becdb77f3"
+    },
+    {
+      "id": "case_074",
+      "split": "train",
+      "patch": {
+        "a_km": 6911.202281488245,
+        "rishin_e": 0.011664014370234095,
+        "i_rad": 2.1973527161587874,
+        "LargeOmega_rad": 5.0549606891016285,
+        "small_omega_rad": 3.9094284857037733,
+        "heikin_M0_rad": 4.953155182559812,
+        "utc_start": "2020-07-14T02:25:01:962377000",
+        "utc_end": "2020-07-14T04:05:02:962377000"
+      },
+      "draw_index": 74,
+      "condition_fingerprint": "a6bcca2347b704c69a5dcfd347ecebfd60d6de51193caa48fe7292b3022068dd"
+    },
+    {
+      "id": "case_075",
+      "split": "train",
+      "patch": {
+        "a_km": 6966.999027021185,
+        "rishin_e": 0.011293956145172477,
+        "i_rad": 1.8680828878386326,
+        "LargeOmega_rad": 1.9714631141940024,
+        "small_omega_rad": 2.3413978824377106,
+        "heikin_M0_rad": 6.097155464913783,
+        "utc_start": "2023-04-14T13:57:54:382163000",
+        "utc_end": "2023-04-14T15:37:55:382163000"
+      },
+      "draw_index": 75,
+      "condition_fingerprint": "ebce2260501ed21022554a5b2e09a0b495960cb94fd32cbceaae0729eebadc40"
+    },
+    {
+      "id": "case_076",
+      "split": "train",
+      "patch": {
+        "a_km": 6787.4331554972805,
+        "rishin_e": 0.010788339106906481,
+        "i_rad": 3.0027958202207294,
+        "LargeOmega_rad": 1.9117785955434465,
+        "small_omega_rad": 3.0897143865435086,
+        "heikin_M0_rad": 0.5673867459205056,
+        "utc_start": "2017-08-05T04:38:05:634950000",
+        "utc_end": "2017-08-05T06:18:06:634950000"
+      },
+      "draw_index": 76,
+      "condition_fingerprint": "f023b17cfceed79e3275a028d273684b0043967fe458d75ea7d2efd5d5f0cfa6"
+    },
+    {
+      "id": "case_077",
+      "split": "train",
+      "patch": {
+        "a_km": 6938.82345300177,
+        "rishin_e": 0.007875280418650788,
+        "i_rad": 2.3384072511039435,
+        "LargeOmega_rad": 2.6785045980814437,
+        "small_omega_rad": 0.27312310505689097,
+        "heikin_M0_rad": 5.081214470381713,
+        "utc_start": "2019-04-13T06:23:28:522958000",
+        "utc_end": "2019-04-13T08:03:29:522958000"
+      },
+      "draw_index": 77,
+      "condition_fingerprint": "63eed50da53ffcf5d3585b9cbe5f299eed1d7c3c7f7cb0eca83abc1b237577f6"
+    },
+    {
+      "id": "case_078",
+      "split": "train",
+      "patch": {
+        "a_km": 6793.552916708334,
+        "rishin_e": 0.005653817377501149,
+        "i_rad": 2.725573311836996,
+        "LargeOmega_rad": 4.511948494829519,
+        "small_omega_rad": 5.433103251981229,
+        "heikin_M0_rad": 3.0444097847361014,
+        "utc_start": "2025-09-18T14:34:54:828434000",
+        "utc_end": "2025-09-18T16:14:55:828434000"
+      },
+      "draw_index": 78,
+      "condition_fingerprint": "8fc35d27a737931578ab0a97be94e0143a1f789bbcaef237d19fd0eb3ab887a9"
+    },
+    {
+      "id": "case_079",
+      "split": "test",
+      "patch": {
+        "a_km": 6845.195044870031,
+        "rishin_e": 0.011680740173664233,
+        "i_rad": 2.718044276113842,
+        "LargeOmega_rad": 1.015931621672236,
+        "small_omega_rad": 2.2933636728516853,
+        "heikin_M0_rad": 3.1091257360088718,
+        "utc_start": "2020-10-25T23:55:42:603432000",
+        "utc_end": "2020-10-26T01:35:43:603432000"
+      },
+      "draw_index": 79,
+      "condition_fingerprint": "a4223a597bc1fb57f9a2b5a611a307ca38faea8ddfae6d453ced5f5a2ccf7525"
+    },
+    {
+      "id": "case_080",
+      "split": "test",
+      "patch": {
+        "a_km": 6849.988938528711,
+        "rishin_e": 0.005040777880182367,
+        "i_rad": 1.8338973156142602,
+        "LargeOmega_rad": 0.059734181466347465,
+        "small_omega_rad": 0.666461408611926,
+        "heikin_M0_rad": 3.3748755121372325,
+        "utc_start": "2021-04-17T05:43:52:458162000",
+        "utc_end": "2021-04-17T07:23:53:458162000"
+      },
+      "draw_index": 80,
+      "condition_fingerprint": "63c1edb7c3d3a8ef3cfdf7413b850618031f1151aa9dd643792d433883d4ec7e"
+    },
+    {
+      "id": "case_081",
+      "split": "validation",
+      "patch": {
+        "a_km": 6927.358371666746,
+        "rishin_e": 0.004242917880832916,
+        "i_rad": 1.6781811438042264,
+        "LargeOmega_rad": 2.03701819249709,
+        "small_omega_rad": 5.924640119479302,
+        "heikin_M0_rad": 0.20586480879780703,
+        "utc_start": "2023-07-30T06:48:12:834340000",
+        "utc_end": "2023-07-30T08:28:13:834340000"
+      },
+      "draw_index": 81,
+      "condition_fingerprint": "7f36cdf224a44f0883232d87390647b9ba8801ab03d22164947f76a4230c21f4"
+    },
+    {
+      "id": "case_082",
+      "split": "train",
+      "patch": {
+        "a_km": 6967.452023731634,
+        "rishin_e": 0.011411084176129418,
+        "i_rad": 1.7902997549416635,
+        "LargeOmega_rad": 5.153968825370036,
+        "small_omega_rad": 5.686147609324162,
+        "heikin_M0_rad": 3.2515881841750303,
+        "utc_start": "2024-04-16T03:13:53:786774000",
+        "utc_end": "2024-04-16T04:53:54:786774000"
+      },
+      "draw_index": 82,
+      "condition_fingerprint": "3db6501a3117a1f6bb5590e8a540cce41f75b9b43cd679ed8709fc915c76e075"
+    },
+    {
+      "id": "case_083",
+      "split": "train",
+      "patch": {
+        "a_km": 6790.685419892078,
+        "rishin_e": 0.010084147985518124,
+        "i_rad": 1.187132926811487,
+        "LargeOmega_rad": 4.116563929612713,
+        "small_omega_rad": 3.3222496672198023,
+        "heikin_M0_rad": 2.2452039411741214,
+        "utc_start": "2024-12-07T06:37:46:493900000",
+        "utc_end": "2024-12-07T08:17:47:493900000"
+      },
+      "draw_index": 83,
+      "condition_fingerprint": "f684900ab44fab6ad747f271bcc155feff368fa47835204fdd3222e193dbaf9f"
+    },
+    {
+      "id": "case_084",
+      "split": "train",
+      "patch": {
+        "a_km": 6856.360840320001,
+        "rishin_e": 0.002641300753193007,
+        "i_rad": 0.49786691652452975,
+        "LargeOmega_rad": 3.6525210954106404,
+        "small_omega_rad": 4.300799903485665,
+        "heikin_M0_rad": 6.067652702170517,
+        "utc_start": "2023-06-26T04:04:42:644109000",
+        "utc_end": "2023-06-26T05:44:43:644109000"
+      },
+      "draw_index": 84,
+      "condition_fingerprint": "930188a9da69af1799418222bdce7fa6b5ed2e12d9e28a4efdc750f9b4f633f7"
+    },
+    {
+      "id": "case_085",
+      "split": "test",
+      "patch": {
+        "a_km": 6823.50787646716,
+        "rishin_e": 0.004549525908784719,
+        "i_rad": 1.5560710852626372,
+        "LargeOmega_rad": 6.213671890636805,
+        "small_omega_rad": 2.3465857856372803,
+        "heikin_M0_rad": 1.6125504929429175,
+        "utc_start": "2019-05-25T19:00:16:727658000",
+        "utc_end": "2019-05-25T20:40:17:727658000"
+      },
+      "draw_index": 85,
+      "condition_fingerprint": "e5292560a3ff9f1e6210dd797668af7cdae3aa267c13d992aad9a650769c05a2"
+    },
+    {
+      "id": "case_086",
+      "split": "validation",
+      "patch": {
+        "a_km": 6866.729066393158,
+        "rishin_e": 0.00410184813578965,
+        "i_rad": 2.9645627914282375,
+        "LargeOmega_rad": 1.3714262661888978,
+        "small_omega_rad": 4.355079934910099,
+        "heikin_M0_rad": 4.012954923237138,
+        "utc_start": "2016-05-25T15:42:53:480962000",
+        "utc_end": "2016-05-25T17:22:54:480962000"
+      },
+      "draw_index": 86,
+      "condition_fingerprint": "876506207db50ad358d20bed2f5d35b9720b696671112b3987114727a91eeec2"
+    },
+    {
+      "id": "case_087",
+      "split": "train",
+      "patch": {
+        "a_km": 6829.021201516907,
+        "rishin_e": 0.006721395740834152,
+        "i_rad": 2.7543701025347516,
+        "LargeOmega_rad": 0.40100277779462123,
+        "small_omega_rad": 1.1312241797451579,
+        "heikin_M0_rad": 4.535667904821247,
+        "utc_start": "2024-04-05T06:26:18:725302000",
+        "utc_end": "2024-04-05T08:06:19:725302000"
+      },
+      "draw_index": 87,
+      "condition_fingerprint": "9687a5f87bed86d33842e741bbffbab5f865437e73119210ba2b99776453a60e"
+    },
+    {
+      "id": "case_088",
+      "split": "test",
+      "patch": {
+        "a_km": 6875.846468626066,
+        "rishin_e": 0.009103959181836749,
+        "i_rad": 0.0934060771142707,
+        "LargeOmega_rad": 5.249083015924753,
+        "small_omega_rad": 2.184824413633765,
+        "heikin_M0_rad": 5.3764667861809095,
+        "utc_start": "2022-12-05T13:13:26:747874000",
+        "utc_end": "2022-12-05T14:53:27:747874000"
+      },
+      "draw_index": 88,
+      "condition_fingerprint": "b661308e222fcc6f25af5ab793734412b01465910422bf0244175f3c6e307505"
+    },
+    {
+      "id": "case_089",
+      "split": "train",
+      "patch": {
+        "a_km": 6971.175706437035,
+        "rishin_e": 0.014477779232224963,
+        "i_rad": 1.2590613483557966,
+        "LargeOmega_rad": 3.4522309542044907,
+        "small_omega_rad": 4.531782353358862,
+        "heikin_M0_rad": 2.0632630689253295,
+        "utc_start": "2024-08-24T09:25:07:120165000",
+        "utc_end": "2024-08-24T11:05:08:120165000"
+      },
+      "draw_index": 89,
+      "condition_fingerprint": "f27b3878733079694121eef749ef4f190578c29585eda83890e7c1c0e5ce74b4"
+    },
+    {
+      "id": "case_090",
+      "split": "train",
+      "patch": {
+        "a_km": 6871.408805307731,
+        "rishin_e": 0.0040038671845991245,
+        "i_rad": 1.4138979100720335,
+        "LargeOmega_rad": 4.434974318617221,
+        "small_omega_rad": 3.8094638216529053,
+        "heikin_M0_rad": 1.0693791048165613,
+        "utc_start": "2017-08-14T06:16:21:713279000",
+        "utc_end": "2017-08-14T07:56:22:713279000"
+      },
+      "draw_index": 90,
+      "condition_fingerprint": "87d3dfa81f3b4be85dfc6449efee328f50668bdd8f42d4efb8d1acb36f1abae4"
+    },
+    {
+      "id": "case_091",
+      "split": "train",
+      "patch": {
+        "a_km": 6957.043418150043,
+        "rishin_e": 0.01168372123929105,
+        "i_rad": 2.014610336616014,
+        "LargeOmega_rad": 4.487988208972948,
+        "small_omega_rad": 4.493909681287883,
+        "heikin_M0_rad": 1.655658435475393,
+        "utc_start": "2015-10-07T05:16:51:705759000",
+        "utc_end": "2015-10-07T06:56:52:705759000"
+      },
+      "draw_index": 91,
+      "condition_fingerprint": "a62b5fde78d6031e0672fbadb10d7762c789751f97640016344fb771ea394f43"
+    },
+    {
+      "id": "case_092",
+      "split": "train",
+      "patch": {
+        "a_km": 6789.114754261769,
+        "rishin_e": 0.006550390176881021,
+        "i_rad": 2.866764952792444,
+        "LargeOmega_rad": 1.3842108280026717,
+        "small_omega_rad": 4.763320356882722,
+        "heikin_M0_rad": 6.086551546310988,
+        "utc_start": "2021-11-16T23:44:03:793780000",
+        "utc_end": "2021-11-17T01:24:04:793780000"
+      },
+      "draw_index": 92,
+      "condition_fingerprint": "7fd2911f0ce3dc839a6cb9b4b2e3fab859a3054854f63775b81e590abd181aba"
+    },
+    {
+      "id": "case_093",
+      "split": "validation",
+      "patch": {
+        "a_km": 6884.050065462807,
+        "rishin_e": 0.01233401572293653,
+        "i_rad": 0.8177653998651752,
+        "LargeOmega_rad": 5.367341430444422,
+        "small_omega_rad": 2.9622885254549853,
+        "heikin_M0_rad": 1.8966378723050603,
+        "utc_start": "2024-04-20T11:36:36:082560000",
+        "utc_end": "2024-04-20T13:16:37:082560000"
+      },
+      "draw_index": 93,
+      "condition_fingerprint": "f0396dd355cf5d77ea7f58ad33563aec0a0adaeeb1ca47a4628d8730afc24430"
+    },
+    {
+      "id": "case_094",
+      "split": "validation",
+      "patch": {
+        "a_km": 6790.301769401892,
+        "rishin_e": 0.0068757719047237,
+        "i_rad": 0.24557324968333594,
+        "LargeOmega_rad": 3.3877135658777737,
+        "small_omega_rad": 2.2273143184103708,
+        "heikin_M0_rad": 4.793644233386175,
+        "utc_start": "2018-05-10T14:21:54:213347000",
+        "utc_end": "2018-05-10T16:01:55:213347000"
+      },
+      "draw_index": 94,
+      "condition_fingerprint": "2c0e2488de6c360500c9a7d8b8c9057af79eafe96d880d9ae15fe978e19364c7"
+    },
+    {
+      "id": "case_095",
+      "split": "train",
+      "patch": {
+        "a_km": 6901.571661932426,
+        "rishin_e": 0.004397596846973686,
+        "i_rad": 0.6881678449377852,
+        "LargeOmega_rad": 2.521606208510004,
+        "small_omega_rad": 3.5390584096160924,
+        "heikin_M0_rad": 5.649410702950288,
+        "utc_start": "2019-01-21T10:13:36:599306000",
+        "utc_end": "2019-01-21T11:53:37:599306000"
+      },
+      "draw_index": 95,
+      "condition_fingerprint": "0da57f973725308317ae431828d1d203a758a154a5cacb49b267b48f2823f34b"
+    },
+    {
+      "id": "case_096",
+      "split": "train",
+      "patch": {
+        "a_km": 6793.442704964619,
+        "rishin_e": 0.003859027050050366,
+        "i_rad": 1.769296137941541,
+        "LargeOmega_rad": 1.6605133176771891,
+        "small_omega_rad": 1.594176630806366,
+        "heikin_M0_rad": 0.3109505867152158,
+        "utc_start": "2024-02-08T17:16:47:378567000",
+        "utc_end": "2024-02-08T18:56:48:378567000"
+      },
+      "draw_index": 96,
+      "condition_fingerprint": "7dea67ba0fa69467c4760606d51e21eb6ea88375f9c6a2f1ade0daf4d14bb591"
+    },
+    {
+      "id": "case_097",
+      "split": "validation",
+      "patch": {
+        "a_km": 6823.430779527072,
+        "rishin_e": 0.00895664441636994,
+        "i_rad": 1.5563105035923155,
+        "LargeOmega_rad": 2.1519642289426857,
+        "small_omega_rad": 2.6188956615048764,
+        "heikin_M0_rad": 4.046300774170739,
+        "utc_start": "2022-12-12T16:04:35:336534000",
+        "utc_end": "2022-12-12T17:44:36:336534000"
+      },
+      "draw_index": 97,
+      "condition_fingerprint": "ef9a57034f5842f520562d81f3c7a7f51e90353b4206ab54e8379caf5ba3db80"
+    },
+    {
+      "id": "case_098",
+      "split": "test",
+      "patch": {
+        "a_km": 6865.89194189867,
+        "rishin_e": 0.0032162351615716493,
+        "i_rad": 0.3801521073053308,
+        "LargeOmega_rad": 1.1777877035749935,
+        "small_omega_rad": 0.6526213740361474,
+        "heikin_M0_rad": 5.309987779250649,
+        "utc_start": "2022-10-30T21:55:24:274584000",
+        "utc_end": "2022-10-30T23:35:25:274584000"
+      },
+      "draw_index": 98,
+      "condition_fingerprint": "e2949d6b7c3f24c8f1f325f7eebb4fd5c46271a6d2a17f3e8250b2bf2b9483e0"
+    },
+    {
+      "id": "case_099",
+      "split": "train",
+      "patch": {
+        "a_km": 6854.5653314333795,
+        "rishin_e": 0.012325121442933035,
+        "i_rad": 0.8230800976534528,
+        "LargeOmega_rad": 1.2704328941659355,
+        "small_omega_rad": 5.848954651800241,
+        "heikin_M0_rad": 1.0969892392331058,
+        "utc_start": "2025-11-16T06:44:21:496670000",
+        "utc_end": "2025-11-16T08:24:22:496670000"
+      },
+      "draw_index": 99,
+      "condition_fingerprint": "ef27cf813d49f1e96e02a259f363e917e4ad02d1831cf24221b85bc88005729e"
+    }
+  ],
+  "manifest_fingerprint": "bbd42135e34a1b9f947b9a2fc7a7c873878ced45e0871e5bb021fdb14a31c121"
+}
