@@ -1,0 +1,3 @@
+CMakeFiles/naif_spice.dir/home/yusuke/venvs/seimitdu_kidou_keisan_ai/.venv/share/naif/toolkit/src/spicelib/ckr06.f.o.ddi: \
+ /home/yusuke/venvs/seimitdu_kidou_keisan_ai/.venv/share/naif/toolkit/src/spicelib/ck06.inc \
+ /home/yusuke/venvs/seimitdu_kidou_keisan_ai/.venv/share/naif/toolkit/src/spicelib/ckparam.inc

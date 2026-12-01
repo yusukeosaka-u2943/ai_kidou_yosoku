@@ -1,0 +1,31 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/history_mlp_server.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/history_mlp_server.mod",
+					"is-interface" : true,
+					"logical-name" : "history_mlp_server.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "def_force_dxdt_gcrf_tcg.mod"
+				},
+				{
+					"logical-name" : "dop853_module.mod"
+				},
+				{
+					"logical-name" : "history_mlp_control.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

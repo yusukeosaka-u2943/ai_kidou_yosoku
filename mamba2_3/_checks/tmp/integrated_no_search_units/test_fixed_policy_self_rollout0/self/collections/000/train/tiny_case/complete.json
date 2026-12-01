@@ -1,0 +1,13 @@
+{
+  "schema": "orbit-policy-120s-no-search-v5",
+  "case_id": "tiny_case",
+  "split": "train",
+  "generation": 0,
+  "path": "/home/yusuke/ai_kidou_yosoku/orbit_policy_120s_no_search/_checks/tmp/integrated_no_search_units/test_fixed_policy_self_rollout0/self/collections/000/train/tiny_case/episode.npz",
+  "sha256": "e6a99047bd03569d4664165e0daa0293e9680f72c2d315513e030b8517c2eec9",
+  "rows": 3,
+  "intervals": 2,
+  "identity": "21ecde8d45adb34cac0b8d1fd0b10d7950c0bb3514c615162a51b3a0205d99b6",
+  "native_identity": "b4107372722363ba039ee26d3019242a35ec2a6dcc3dc57bb3938a8920f4d140",
+  "collection_kind": "initial_S1"
+}

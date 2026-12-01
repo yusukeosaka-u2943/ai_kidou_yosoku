@@ -1,0 +1,164 @@
+"""Measured signed-S / epoch / replay / one-second-boundary Fortran checks.
+
+Run independently of policy training: python -m orbit_policy.native_verification
+--config CONFIG --output NEW_DIRECTORY. The existing source/exe/data are read only.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+from datetime import datetime, timezone
+import json
+from pathlib import Path
+import platform
+import sys
+import time
+
+import numpy as np
+
+from . import SCHEMA
+from .native import NativeSession, protected_snapshot
+
+
+def coverage_summary(native):
+    """Metadata audit only; per-case completeness belongs to the preflight audit."""
+    data = Path(native["data_dir"])
+    result = {"requested_period_UTC": ["2015-03-01T00:00:00Z", "2026-03-01T00:00:00Z (exclusive)"],
+              "CERES_month_rule": "original main reads the UTC start month once; no month-boundary switch"}
+    with (data / "SW-All.csv").open(encoding="utf-8-sig", newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    result["SW_csv_date_range"] = [rows[0]["DATE"], rows[-1]["DATE"]]
+    nc_paths = sorted(data.glob("*.nc"))
+    if nc_paths:
+        from netCDF4 import Dataset
+        with Dataset(nc_paths[0]) as nc:
+            months = len(nc.dimensions["time"])
+            last = 2000 * 12 + 2 + months - 1
+            result["CERES"] = {"path": str(nc_paths[0]), "months": months,
+                               "first_month": "2000-03", "last_month": f"{last//12:04d}-{last%12+1:02d}",
+                               "time_units": str(getattr(nc.variables.get("time"), "units", "unspecified"))}
+    result["limitations"] = [
+        "Endpoint date coverage does not prove every EOP/weather/CERES field is present.",
+        "Keep sampled cases fixed and report any data failure; never resample or turn forces off.",
+        "Full per-case masked-value/kernel-interval checks are performed by preflight, not this metadata summary."]
+    return result
+
+
+def verify(config, output):
+    output = Path(output).resolve()
+    output.mkdir(parents=True, exist_ok=False)
+    native = config["native"]
+    before = protected_snapshot(config)
+    (output / "protected.before.json").write_text(json.dumps(before, indent=2), encoding="utf-8")
+    report = {"schema": SCHEMA, "backend": "real_Fortran", "OS": platform.platform(),
+              "python": sys.executable, "physical_switches": "original template switches preserved",
+              "frame": "GCRF", "time_scale": "TCG", "state_units": ["m", "m/s"],
+              "density_unit": "kg/m^3", "checks": {}, "passed": False}
+    case = {"id": "native_physics_20261106", "split": "train", "patch": {}}
+    start = time.perf_counter()
+    try:
+        report["coverage"] = coverage_summary(native)
+        with NativeSession(native, case, output / "work", model="DTM2020") as session:
+            report["epoch_utc"] = session.epoch_utc
+            report["total_TCG_seconds"] = session.total_seconds
+            report["native_manifests"] = session.manifests
+            state0 = session.initial_state.copy()
+            assert 6e6 < np.linalg.norm(state0[:3]) < 8e6
+            assert 5e3 < np.linalg.norm(state0[3:]) < 1e4
+            state = state0.copy()
+            warm_start, warm_calls = time.perf_counter(), session.calls
+            trajectory = [state.tolist()]
+            for t in range(60):
+                state = session.propagate(t, t + 1, state, 1.0)
+                trajectory.append(state.tolist())
+            report["warmup_60_seconds_wall_sec"] = time.perf_counter() - warm_start
+            report["warmup_native_calls"] = session.calls - warm_calls
+            full = session.propagate(0, 60, state0, 1.0)
+            split_difference = float(np.linalg.norm(full[:3] - state[:3]))
+            assert split_difference < 0.05
+            report["checks"]["S1_split_vs_single_position_m"] = split_difference
+            current = state.copy()
+            probe_results, probe_audits = {}, []
+            for scale in (-1.0, 0.0, 1.0, 2.0):
+                session.request(60, 60, current, scale)
+                audit = dict(session.last_audit)
+                assert audit["applied_S"] == scale
+                assert audit["effective_density"] == scale * audit["raw_density"]
+                probe_audits.append(audit)
+                probe_results[scale] = session.propagate(60, 61, current, scale)
+            report["signed_density_probes"] = probe_audits
+            assert len({audit["raw_density"] for audit in probe_audits}) == 1
+            for scale in (2.0, 1.0, 0.0, -1.0):
+                replay = session.propagate(60, 61, current, scale)
+                assert np.array_equal(replay, probe_results[scale])
+            report["checks"]["reordered_candidate_bitwise_replay"] = True
+            initial_rho = session.density(0, state0)
+            session.density(min(2 * 86400, session.total_seconds), state0)
+            assert session.density(0, state0) == initial_rho
+            report["checks"]["weather_rewind_density"] = True
+            zero_state = probe_results[0.0]
+            after_two = session.propagate(61, 62, zero_state, 2.0)
+            assert session.last_audit["applied_S"] == 2.0
+            report["checks"]["zero_to_positive_direct_S"] = dict(session.last_audit)
+            after_negative = session.propagate(61, 62, zero_state, -1.0)
+            assert session.last_audit["applied_S"] == -1.0
+            assert not np.array_equal(after_two, after_negative)
+            report["checks"]["zero_to_negative_direct_S"] = dict(session.last_audit)
+            report["checks"]["one_second_boundary"] = {"first": [60, 61, 0.0], "second": [61, 62, 2.0],
+                                                        "state_at_61": zero_state.tolist(), "state_at_62": after_two.tolist()}
+            report["calls"] = session.calls
+            report["native_request_seconds"] = session.request_seconds
+            report["one_second_request_mean_sec"] = report["warmup_60_seconds_wall_sec"] / 60
+            report["warmup_trajectory"] = trajectory
+        with NativeSession(native, case, output / "work", model="DTM2020") as restarted:
+            resumed = restarted.propagate(61, 62, zero_state, 2.0)
+            assert np.array_equal(resumed, after_two)
+            report["checks"]["saved_state_restart_bitwise_match"] = True
+        with NativeSession(native, case, output / "work", model="nrlmsis2.1") as reference:
+            a = reference.propagate(0, 1, reference.initial_state, -1.0)
+            b = reference.propagate(0, 1, reference.initial_state, 0.0)
+            c = reference.propagate(0, 1, reference.initial_state, 2.0)
+            assert np.array_equal(a, b) and np.array_equal(a, c)
+            report["checks"]["NRL_signed_S_noninterference"] = True
+        report["passed"] = True
+    except BaseException as error:
+        report["error"] = {"type": type(error).__name__, "message": str(error)}
+        raise
+    finally:
+        after = protected_snapshot(config)
+        (output / "protected.after.json").write_text(json.dumps(after, indent=2), encoding="utf-8")
+        changed = sorted(name for name in set(before) | set(after) if before.get(name) != after.get(name))
+        report["protected_file_count"] = len(before)
+        report["protected_changed_files"] = changed
+        report["passed"] = report["passed"] and not changed
+        report["elapsed_wall_seconds"] = time.perf_counter() - start
+        (output / "native_results.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+        if changed:
+            raise RuntimeError(f"protected reused source/input/output changed: {changed}")
+    return report
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--config", type=Path)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    if args.config:
+        config = json.loads(args.config.read_text(encoding="utf-8-sig"))
+        for key in ("repo", "data_dir", "template", "executable", "build_manifest"):
+            if config["native"].get(key):
+                config["native"][key] = str((args.config.resolve().parent / config["native"][key]).resolve())
+    else:
+        repo = Path.home() / "Desktop/kidou_seimitsu_keisan"
+        config = {"native": {"repo": str(repo), "data_dir": str(repo / "seimitsu_kidou/build"),
+                             "template": str(repo / "seimitsu_kidou/input.inp"),
+                             "executable": str(repo / "history_mlp_native_build/build/my_program.exe"),
+                             "timeout_sec": 180}}
+    result = verify(config, args.output)
+    print(json.dumps({key: result[key] for key in ("passed", "checks", "warmup_60_seconds_wall_sec",
+                                                 "one_second_request_mean_sec", "protected_file_count",
+                                                 "protected_changed_files", "elapsed_wall_seconds")}, indent=2))
+
+
+if __name__ == "__main__":
+    main()

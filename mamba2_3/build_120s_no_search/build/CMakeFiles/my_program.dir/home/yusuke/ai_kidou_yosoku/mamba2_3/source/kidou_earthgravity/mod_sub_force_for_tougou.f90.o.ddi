@@ -1,0 +1,31 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/kidou_earthgravity/mod_sub_force_for_tougou.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/mod_force_eg.mod",
+					"is-interface" : true,
+					"logical-name" : "mod_force_eg.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "mod_kantan_func.mod"
+				},
+				{
+					"logical-name" : "mod_pnm_nm_dake.mod"
+				},
+				{
+					"logical-name" : "teisuu_eg.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

@@ -1,0 +1,25 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/kidou_earthgravity/sub_kantan.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/mod_kantan_func.mod",
+					"is-interface" : true,
+					"logical-name" : "mod_kantan_func.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "teisuu_eg.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

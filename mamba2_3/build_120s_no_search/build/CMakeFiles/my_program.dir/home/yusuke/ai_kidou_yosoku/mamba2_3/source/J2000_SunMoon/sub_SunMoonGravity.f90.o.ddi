@@ -1,0 +1,31 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/J2000_SunMoon/sub_SunMoonGravity.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/starsgravity_calc.mod",
+					"is-interface" : true,
+					"logical-name" : "starsgravity_calc.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "spice_interfaces.mod"
+				},
+				{
+					"logical-name" : "teisuu_eg.mod"
+				},
+				{
+					"logical-name" : "teisuu_stars.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

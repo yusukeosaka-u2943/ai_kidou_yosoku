@@ -1,0 +1,45 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/Effect_Air/HWM14/hwm14.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/alf.mod",
+					"is-interface" : true,
+					"logical-name" : "alf.mod"
+				},
+				{
+					"compiled-module-path" : "mod/dwm.mod",
+					"is-interface" : true,
+					"logical-name" : "dwm.mod"
+				},
+				{
+					"compiled-module-path" : "mod/gd2qdc.mod",
+					"is-interface" : true,
+					"logical-name" : "gd2qdc.mod"
+				},
+				{
+					"compiled-module-path" : "mod/hwm.mod",
+					"is-interface" : true,
+					"logical-name" : "hwm.mod"
+				},
+				{
+					"compiled-module-path" : "mod/hwm14_manual.mod",
+					"is-interface" : true,
+					"logical-name" : "hwm14_manual.mod"
+				},
+				{
+					"compiled-module-path" : "mod/qwm.mod",
+					"is-interface" : true,
+					"logical-name" : "qwm.mod"
+				}
+			],
+			"requires" : []
+		}
+	],
+	"version" : 0
+}

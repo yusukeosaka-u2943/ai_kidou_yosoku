@@ -1,0 +1,79 @@
+{
+  "schema": "orbit-policy-120s-no-search-v5",
+  "experiment_profile": "central_gravity_drag_120s_no_search_v5",
+  "backend": "fortran",
+  "smoke_test": false,
+  "duration_sec": 120,
+  "warmup_sec": 0,
+  "history_points": 60,
+  "history_startup": "repeat_initial_v1",
+  "update_interval_sec": 1,
+  "initial_scale": 1.0,
+  "output_dir": "../runs/production_120s_no_search_v5",
+  "native": {
+    "repo": "../source",
+    "data_dir": "../../mamba2_2/runtime_data",
+    "template": "../input/template_central_drag.inp",
+    "executable": "../build_120s_no_search/build/my_program",
+    "brief_executable": "../build_120s_no_search/build/brief",
+    "build_manifest": "../build_120s_no_search/build_manifest.json",
+    "sampled_propagation": false
+  },
+  "random": {
+    "period_start": "2015-03-01T00:00:00+00:00",
+    "period_end": "2026-03-01T00:00:00+00:00",
+    "orbit_seed": 20261105,
+    "epoch_seed": 20261106,
+    "split_seed": 20261107,
+    "split_counts": {
+      "train": 200000,
+      "validation": 10000,
+      "test": 10000
+    },
+    "case_id_prefix": "case120_"
+  },
+  "case_store": {
+    "batch_size": 1000
+  },
+  "model": {
+    "kinds": [
+      "mamba2"
+    ],
+    "backend": "official",
+    "device": "cuda",
+    "loss": "position_huber"
+  },
+  "execution": {
+    "case_workers": 64,
+    "checkpoint_every_sec": 60
+  },
+  "dagger": {
+    "rounds": 1,
+    "policy_kind": "mamba2",
+    "adoption": "all_successful_train_decisions"
+  },
+  "position_loss": {
+    "finite_difference_h": 3.0,
+    "position_huber_delta_m": 1.0,
+    "h_provisional": false,
+    "delta_provisional": false,
+    "selection": "validation_h_sweep_2026-11-14",
+    "stability_factors": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "stability_rtol": 0.2,
+    "stability_atol": 1e-12,
+    "check_every_batches": 100,
+    "workers": 8
+  },
+  "evaluation": {
+    "include_training": true,
+    "methods": [
+      "uncorrected_dtm",
+      "mamba2"
+    ],
+    "warmup_metric_start_sec": 1
+  }
+}

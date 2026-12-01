@@ -1,0 +1,20 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/Chouseki/yomikomi_data_kaiyou_chyouseki.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/mod_ocean_tide_class.mod",
+					"is-interface" : true,
+					"logical-name" : "mod_ocean_tide_class.mod"
+				}
+			],
+			"requires" : []
+		}
+	],
+	"version" : 0
+}

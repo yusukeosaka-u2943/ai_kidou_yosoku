@@ -1,0 +1,37 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/hikari_atsuryoku/hikari_atsu.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/taiyou_fukusya_atsuryoku.mod",
+					"is-interface" : true,
+					"logical-name" : "taiyou_fukusya_atsuryoku.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "mod_kantan_func.mod"
+				},
+				{
+					"logical-name" : "mod_sofa.mod"
+				},
+				{
+					"logical-name" : "spice_interfaces.mod"
+				},
+				{
+					"logical-name" : "teisuu_eg.mod"
+				},
+				{
+					"logical-name" : "teisuu_stars.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

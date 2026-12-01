@@ -1,0 +1,9 @@
+{
+  "schema": "orbit-policy-120s-no-search-v5",
+  "case_id": "tiny_case",
+  "generation": 0,
+  "identity": "21ecde8d45adb34cac0b8d1fd0b10d7950c0bb3514c615162a51b3a0205d99b6",
+  "t_TCG": 1,
+  "error": "RuntimeError: artificial one-sided propagation failure",
+  "elapsed_seconds": 0.009750196011736989
+}

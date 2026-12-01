@@ -1,0 +1,8 @@
+CMakeFiles/naif_spice.dir/home/yusuke/venvs/seimitdu_kidou_keisan_ai/.venv/share/naif/toolkit/src/spicelib/zzekif02.f.o.ddi: \
+ /home/yusuke/venvs/seimitdu_kidou_keisan_ai/.venv/share/naif/toolkit/src/spicelib/ekclas07.inc \
+ /home/yusuke/venvs/seimitdu_kidou_keisan_ai/.venv/share/naif/toolkit/src/spicelib/ekclas08.inc \
+ /home/yusuke/venvs/seimitdu_kidou_keisan_ai/.venv/share/naif/toolkit/src/spicelib/ekclas09.inc \
+ /home/yusuke/venvs/seimitdu_kidou_keisan_ai/.venv/share/naif/toolkit/src/spicelib/ekcoldsc.inc \
+ /home/yusuke/venvs/seimitdu_kidou_keisan_ai/.venv/share/naif/toolkit/src/spicelib/ekpage.inc \
+ /home/yusuke/venvs/seimitdu_kidou_keisan_ai/.venv/share/naif/toolkit/src/spicelib/eksegdsc.inc \
+ /home/yusuke/venvs/seimitdu_kidou_keisan_ai/.venv/share/naif/toolkit/src/spicelib/ektype.inc

@@ -1,0 +1,37 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/DOPRI853import/mod_def_solout.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/def_solout.mod",
+					"is-interface" : true,
+					"logical-name" : "def_solout.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "def_force_dxdt_gcrf_tcg.mod"
+				},
+				{
+					"logical-name" : "dop853_module.mod"
+				},
+				{
+					"logical-name" : "global_data_dopri853.mod"
+				},
+				{
+					"logical-name" : "henkan_rv_kp6.mod"
+				},
+				{
+					"logical-name" : "teisuu_eg.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

@@ -1,0 +1,28 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/kidou_earthgravity/mod_teigi_hensuu_for_tougou.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/teisuu_eg.mod",
+					"is-interface" : true,
+					"logical-name" : "teisuu_eg.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "dop853_module.mod"
+				},
+				{
+					"logical-name" : "msis_constants.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

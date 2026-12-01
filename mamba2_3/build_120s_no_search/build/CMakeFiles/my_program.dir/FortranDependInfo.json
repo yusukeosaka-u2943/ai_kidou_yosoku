@@ -1,0 +1,27 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Release",
+	"cxx-modules" : {},
+	"dir-cur-bld" : "/home/yusuke/ai_kidou_yosoku/mamba2_3/build_120s_no_search/build",
+	"dir-cur-src" : "/home/yusuke/ai_kidou_yosoku/mamba2_3/build_120s_no_search/src",
+	"dir-top-bld" : "/home/yusuke/ai_kidou_yosoku/mamba2_3/build_120s_no_search/build",
+	"dir-top-src" : "/home/yusuke/ai_kidou_yosoku/mamba2_3/build_120s_no_search/src",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : 
+	[
+		"mod"
+	],
+	"language" : "Fortran",
+	"linked-target-dirs" : 
+	[
+		"/home/yusuke/ai_kidou_yosoku/mamba2_3/build_120s_no_search/build/CMakeFiles/sofa_legacy.dir",
+		"/home/yusuke/ai_kidou_yosoku/mamba2_3/build_120s_no_search/build/CMakeFiles/naif_spice.dir"
+	],
+	"module-dir" : "/home/yusuke/ai_kidou_yosoku/mamba2_3/build_120s_no_search/build/mod",
+	"submodule-ext" : ".smod",
+	"submodule-sep" : "@"
+}

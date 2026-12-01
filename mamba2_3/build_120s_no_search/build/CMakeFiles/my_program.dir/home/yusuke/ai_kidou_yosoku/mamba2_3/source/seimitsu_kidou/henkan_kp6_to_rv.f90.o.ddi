@@ -1,0 +1,31 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/seimitsu_kidou/henkan_kp6_to_rv.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/henkan_kp6_to_rv.mod",
+					"is-interface" : true,
+					"logical-name" : "henkan_kp6_to_rv.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "mod_kantan_func.mod"
+				},
+				{
+					"logical-name" : "spice_interfaces.mod"
+				},
+				{
+					"logical-name" : "teisuu_eg.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

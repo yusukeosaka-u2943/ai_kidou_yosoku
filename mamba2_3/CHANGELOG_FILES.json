@@ -1,0 +1,308 @@
+{
+  "schema": "orbit-policy-120s-no-search-v5",
+  "reference": "\\\\172.18.110.109\\yusuke\\ai_kidou_yosoku\\mamba2_2",
+  "groups": {
+    "core": {
+      "files": [
+        "orbit_policy/__init__.py",
+        "orbit_policy/contracts.py",
+        "orbit_policy/storage.py",
+        "orbit_policy/resources.py",
+        "orbit_policy/pipeline.py",
+        "orbit_policy/__main__.py",
+        "orbit_policy/central_drag.py"
+      ],
+      "reason": "新schema、出力先保護、ケースcatalog、資源版照合、探索なし工程分離と明示的実行指定"
+    },
+    "configuration": {
+      "files": [
+        "orbit_policy/config.py",
+        "orbit_policy/cases.py",
+        "orbit_policy/preflight.py",
+        "configs/production_120s_no_search.json",
+        "configs/mock_unit.json",
+        "scripts/prepare_run.py"
+      ],
+      "reason": "200000/10000/10000と120秒、独立乱数・SQLite再開、streaming監査、読取だけの設定確認"
+    },
+    "collection": {
+      "files": [
+        "orbit_policy/collection.py",
+        "orbit_policy/io.py"
+      ],
+      "reason": "初回S1、固定AI自己走行、実適用S保存、旧ラベル拒否、探索ファイルに依存しない保存再開"
+    },
+    "learning": {
+      "files": [
+        "orbit_policy/datasets.py",
+        "orbit_policy/features.py",
+        "orbit_policy/ml.py",
+        "orbit_policy/position_loss.py"
+      ],
+      "reason": "遅延読込、初回train標準化、test除外、現在Sの局所位置損失、FD接続、best/last"
+    },
+    "native_boundary": {
+      "files": [
+        "orbit_policy/native.py",
+        "history_mlp/simulator.py",
+        "scripts/build_native_no_search.py"
+      ],
+      "reason": "Fortran本体は無変更。新版内だけに出力/ビルドし、巨大入力はstage開始時に照合後stat確認して再hashを省く"
+    },
+    "evaluation": {
+      "files": [
+        "orbit_policy/evaluate_no_search.py",
+        "orbit_policy/evaluation.py",
+        "orbit_policy/metrics.py",
+        "orbit_policy/rollout.py",
+        "orbit_policy/verify_saved.py"
+      ],
+      "reason": "探索なしの120秒自己状態評価、RTN/S/失敗/時間/改善率と順序非依存streaming集約、保存検証"
+    },
+    "tests_docs": {
+      "files": [
+        "tests/no_search/conftest.py",
+        "tests/no_search/test_config_cases.py",
+        "tests/no_search/test_collection_io.py",
+        "tests/no_search/test_dataset_loss_checkpoint.py",
+        "tests/no_search/test_catalog_cli.py",
+        "tests/no_search/test_evaluation.py",
+        "API_CONTRACT.md",
+        "README_120s_no_search.md",
+        "VALIDATION_REPORT.md",
+        "implementation_notes/01_config_cases.md",
+        "implementation_notes/02_collection_io.md",
+        "implementation_notes/03_dataset_position_learning.md",
+        "implementation_notes/04_evaluation_review.md"
+      ],
+      "reason": "実入口fail guard付き限定単体、担当記録、仕様・後日手順・検査報告"
+    }
+  },
+  "modified": [
+    {
+      "path": "history_mlp/simulator.py",
+      "sha256": "262817a5283ce4b3fd1e5d6b0c7558034ddb322519afbe5fbcc0daa029061b8f",
+      "bytes": 12702,
+      "reference_path": "history_mlp/simulator.py"
+    },
+    {
+      "path": "orbit_policy/__init__.py",
+      "sha256": "1cc56e3ee6ddbcef9c797bdf67f1a9541bdd1228cedf3280c60bb6d0ee67de6f",
+      "bytes": 43,
+      "reference_path": "orbit_policy/__init__.py"
+    },
+    {
+      "path": "orbit_policy/__main__.py",
+      "sha256": "f1169f076e5619113b71aac0ab05c91029172d61b7e974508a1805bbfd79d968",
+      "bytes": 1690,
+      "reference_path": "orbit_policy/__main__.py"
+    },
+    {
+      "path": "orbit_policy/cases.py",
+      "sha256": "a974dd724624b61fd7a4e303cc7302a84edf7e4f237e7c448f5aef9d8d37da09",
+      "bytes": 12213,
+      "reference_path": "orbit_policy/cases.py"
+    },
+    {
+      "path": "orbit_policy/central_drag.py",
+      "sha256": "c9e359b42c25c896b378070a07ab957631a196756c91ffa34632bbd4a1a8560b",
+      "bytes": 1536,
+      "reference_path": "orbit_policy/central_drag.py"
+    },
+    {
+      "path": "orbit_policy/config.py",
+      "sha256": "4c1c99c919100bee3dc237357473b5912c3452113530b632fa19975b463bd9a2",
+      "bytes": 13157,
+      "reference_path": "orbit_policy/config.py"
+    },
+    {
+      "path": "orbit_policy/datasets.py",
+      "sha256": "5c1a2c58ce08726dffeaad61787704c3e68f59be2fb03adbfb9c17aec76f436a",
+      "bytes": 9723,
+      "reference_path": "orbit_policy/datasets.py"
+    },
+    {
+      "path": "orbit_policy/evaluation.py",
+      "sha256": "4e498e95aa9f3c5940752b129a84696afa9bcf0df186e7a08f009f1ec07b3fdc",
+      "bytes": 3257,
+      "reference_path": "orbit_policy/evaluation.py"
+    },
+    {
+      "path": "orbit_policy/features.py",
+      "sha256": "3af756b60a74a2e05254540213b20933e50063df38c9ba319be1e297f8516f69",
+      "bytes": 8966,
+      "reference_path": "orbit_policy/features.py"
+    },
+    {
+      "path": "orbit_policy/io.py",
+      "sha256": "53a69785c1ad37053195365f84ad02241de056242a66e5a7e1be30b18958d8d9",
+      "bytes": 8231,
+      "reference_path": "orbit_policy/io.py"
+    },
+    {
+      "path": "orbit_policy/metrics.py",
+      "sha256": "635a2f9b9a964f254b4e767f1d1eaf41593c4f7d8fc5a19226d1238640a2883c",
+      "bytes": 10142,
+      "reference_path": "orbit_policy/metrics.py"
+    },
+    {
+      "path": "orbit_policy/ml.py",
+      "sha256": "2716c8639d09b9eed964ca7e94d3bade18d2f148af4b2afbcfa9e593b65aa3a1",
+      "bytes": 25852,
+      "reference_path": "orbit_policy/ml.py"
+    },
+    {
+      "path": "orbit_policy/native.py",
+      "sha256": "814f66e58b61b99bdffef6f9324158fda1fd67c401cf3c55be51355149c8fc3d",
+      "bytes": 11807,
+      "reference_path": "orbit_policy/native.py"
+    },
+    {
+      "path": "orbit_policy/pipeline.py",
+      "sha256": "4afc6bd7445cce03066bb73acddcde1920c0ea0a990eaff8a0bc3ca90b632c0e",
+      "bytes": 7860,
+      "reference_path": "orbit_policy/pipeline.py"
+    },
+    {
+      "path": "orbit_policy/position_loss.py",
+      "sha256": "a08cfad0ae7b6114f9fab67894711070fd77fa5d26a6eaa52e1b4aace0310f48",
+      "bytes": 9578,
+      "reference_path": "orbit_policy/position_loss.py"
+    },
+    {
+      "path": "orbit_policy/preflight.py",
+      "sha256": "01a6fdf9d04493fd81a84f86f06dba48b2135b715fa1d6876d7c62cdac96ee15",
+      "bytes": 9275,
+      "reference_path": "orbit_policy/preflight.py"
+    },
+    {
+      "path": "orbit_policy/rollout.py",
+      "sha256": "35fde88cac9d79c30b55ee1bceb09af266f71dd4563fb94128998ab801ebc7cc",
+      "bytes": 8321,
+      "reference_path": "orbit_policy/rollout.py"
+    },
+    {
+      "path": "orbit_policy/verify_saved.py",
+      "sha256": "fa054ba10177cfe603e707819021e036c57d8c592831632260e56a97b60f2ba3",
+      "bytes": 6198,
+      "reference_path": "orbit_policy/verify_saved.py"
+    }
+  ],
+  "added": [
+    {
+      "path": "API_CONTRACT.md",
+      "sha256": "cafd92b4fb2c41553ed8337e1ebae82d0c3b6be8c658a7adef7da14996098575",
+      "bytes": 5168
+    },
+    {
+      "path": "configs/mock_unit.json",
+      "sha256": "daf749ae8314c389c6df5071f5629d3e0c18d5781acef37b971a7858f8495e53",
+      "bytes": 518
+    },
+    {
+      "path": "configs/production_120s_no_search.json",
+      "sha256": "b7e325013312ef7f7dace97690f7e58de65de7bfacad916d6cdc972532ce6c94",
+      "bytes": 1975
+    },
+    {
+      "path": "implementation_notes/01_config_cases.md",
+      "sha256": "a678e0bb7b9546f49945305eca5f2667aadb7118c3abcc1ad996a0420742a8a1",
+      "bytes": 2819
+    },
+    {
+      "path": "implementation_notes/02_collection_io.md",
+      "sha256": "9634d6afe5ec4392b7363bf19ed21697e6196956df5225ec8f7b8f600ab8b57e",
+      "bytes": 3820
+    },
+    {
+      "path": "implementation_notes/03_dataset_position_learning.md",
+      "sha256": "80fdcc19ea07b88686b831f9277640c1e0efa65fd7a35af5916d4eaf869e138a",
+      "bytes": 3473
+    },
+    {
+      "path": "implementation_notes/04_evaluation_review.md",
+      "sha256": "45520352d3f1e2e8b93caf3f5c6cf7043c3781fe9eb22157d0d736e84e9e8aeb",
+      "bytes": 4041
+    },
+    {
+      "path": "orbit_policy/collection.py",
+      "sha256": "1f4835502cba7a2b94c34e64b33f9900f96c903c0c974ccb4fb42a2ce50df01d",
+      "bytes": 18826
+    },
+    {
+      "path": "orbit_policy/contracts.py",
+      "sha256": "80ab3bcbbcac8f5ae2e858f42949b0402032c3ea600fc83e0c2705f19d688fd3",
+      "bytes": 831
+    },
+    {
+      "path": "orbit_policy/evaluate_no_search.py",
+      "sha256": "23a1c6f5cf642164e66d5e60939ee6a984b6c1afb6679934d481f7c05bc61e8d",
+      "bytes": 10111
+    },
+    {
+      "path": "orbit_policy/resources.py",
+      "sha256": "9cdf015d99e7aee62b271d2e225206d1302fbb6566cee22100d57d3cf99e562f",
+      "bytes": 2008
+    },
+    {
+      "path": "orbit_policy/storage.py",
+      "sha256": "b5f023af5e7732e201a66a4e6ce8a23e09de89dc09680a355f23a20b09b6e02f",
+      "bytes": 7176
+    },
+    {
+      "path": "README_120s_no_search.md",
+      "sha256": "2bf07aa484fcaf6d8c5d76134ad526c24645be25febb637ea8a8020a7e3f9c0d",
+      "bytes": 11894
+    },
+    {
+      "path": "scripts/build_native_no_search.py",
+      "sha256": "781e0e67e5665f556b0a3ec0e233056b60c88700458d33f1773249fe0c7ab21b",
+      "bytes": 2283
+    },
+    {
+      "path": "scripts/prepare_run.py",
+      "sha256": "be15d0f657460b7a8f18dfa0f895244ec45e5b31cb09544609dc4f60ef354fdf",
+      "bytes": 1225
+    },
+    {
+      "path": "tests/no_search/conftest.py",
+      "sha256": "3d2875ca67ce2bf278eb13cec33b1989ac829e94fc406946c289ae36a7a75ff0",
+      "bytes": 1898
+    },
+    {
+      "path": "tests/no_search/test_catalog_cli.py",
+      "sha256": "184a5819b0c9263f4aca61187bade564d8960042f3dde7a2adf55059b4ef2779",
+      "bytes": 4389
+    },
+    {
+      "path": "tests/no_search/test_collection_io.py",
+      "sha256": "346424175cd9f912438c5eab781fb4e6afc43f5ad2ba45bd3806d4e98720649b",
+      "bytes": 8133
+    },
+    {
+      "path": "tests/no_search/test_config_cases.py",
+      "sha256": "30601db7565a03f0c21e96d8aa879aaba04f118f2dedcf0c8e1be23132aab783",
+      "bytes": 5210
+    },
+    {
+      "path": "tests/no_search/test_dataset_loss_checkpoint.py",
+      "sha256": "9635a8a9174956ad399e240be018373dd4a7aeec9e9575386698a5549d092334",
+      "bytes": 14373
+    },
+    {
+      "path": "tests/no_search/test_evaluation.py",
+      "sha256": "a125e79886a6784d7c8a96f56acdaf946e2cc478777904784d53fcb5a879a84f",
+      "bytes": 7976
+    },
+    {
+      "path": "VALIDATION_REPORT.md",
+      "sha256": "090084e384321fef31a627b4d941ba8bcdc50dffa178caad32ed80d26d41a6ed",
+      "bytes": 8608
+    }
+  ],
+  "unchanged_active_copied_files": 314,
+  "isolated_legacy_text_files": 28,
+  "dependency_changes": "none",
+  "original_files_deleted": "none",
+  "old_results_or_env_copied": false
+}

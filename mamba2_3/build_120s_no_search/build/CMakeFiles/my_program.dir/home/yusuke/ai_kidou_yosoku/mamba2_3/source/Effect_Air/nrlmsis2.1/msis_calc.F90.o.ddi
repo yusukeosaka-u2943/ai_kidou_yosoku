@@ -1,0 +1,40 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/Effect_Air/nrlmsis2.1/msis_calc.F90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/msis_calc.mod",
+					"is-interface" : true,
+					"logical-name" : "msis_calc.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "msis_constants.mod"
+				},
+				{
+					"logical-name" : "msis_dfn.mod"
+				},
+				{
+					"logical-name" : "msis_gfn.mod"
+				},
+				{
+					"logical-name" : "msis_init.mod"
+				},
+				{
+					"logical-name" : "msis_tfn.mod"
+				},
+				{
+					"logical-name" : "msis_utils.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

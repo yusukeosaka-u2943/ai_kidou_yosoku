@@ -1,0 +1,25 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/kidou_earthgravity/sub_Pnm_nm_dake.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/mod_pnm_tokutei_nm_dake.mod",
+					"is-interface" : true,
+					"logical-name" : "mod_pnm_tokutei_nm_dake.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "teisuu_eg.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

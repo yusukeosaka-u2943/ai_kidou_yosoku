@@ -1,0 +1,141 @@
+"""Compare original, strict optimized and sampled teachers on fixed TRAIN cases.
+
+This is a numerical/speed check, not a production run or a range calibration.
+"""
+from __future__ import annotations
+
+import argparse
+from copy import deepcopy
+from pathlib import Path
+import time
+
+import numpy as np
+
+from .config import load_config
+from .io import read_json, write_json
+from .native import NativeSession, protected_snapshot
+from .search import teacher_step
+
+
+def run(config, fast_executable, output, *, case_count=1, case_offset=0, horizon=30, coarse_points=5, refine_levels=0, repeats=1):
+    output = Path(output).resolve()
+    output.mkdir(parents=True, exist_ok=False)
+    before = protected_snapshot(config)
+    write_json(output / "protected.before.json", before)
+    fast_native = deepcopy(config["native"])
+    fast_native.update(executable=str(Path(fast_executable).resolve()), sampled_propagation=True)
+    fast_native.pop("build_manifest", None)
+    manifest_path = Path(fast_executable).resolve().parents[1] / "build_manifest.json"
+    manifest = read_json(manifest_path)
+    from history_mlp.simulator import sha256
+    actual = sha256(fast_executable)
+    if manifest.get("executable_sha256") not in (None, actual):
+        raise ValueError("optimized executable checksum mismatch")
+    if manifest.get("dense_protocol") != "constant-S-sampled-v1":
+        raise ValueError("optimized sampled build required")
+    cases_path = Path(config["output_dir"]) / "cases.json"
+    cases = [case for case in read_json(cases_path)["cases"] if case["split"] == "train"][case_offset:case_offset+case_count]
+    if len(cases) != case_count:
+        raise ValueError("not enough fixed train cases")
+    report = dict(backend="real_Fortran", original_executable=config["native"]["executable"],
+                  optimized_executable=str(fast_executable), optimized_sha256=actual,
+                  range_selection="unchanged; no validation/test tuning", cases=[], passed=False,
+                  note="same start state, candidate grid, continuation and every-second objective; dense interpolation may change rounding")
+    try:
+        for case in cases:
+            if case["split"] != "train":
+                raise ValueError("benchmark only permits train cases")
+            start = int(config.get("warmup_sec", 0))
+            end = start+horizon
+            report["probe_start_TCG_sec"] = start
+            with NativeSession(config["native"], case, output / "work", "nrlmsis2.1") as ref:
+                state = ref.initial_state.copy()
+                if start:
+                    state = ref.propagate(0, start, state, 1.)
+                reference = {}
+                for t in range(start, end):
+                    state = ref.propagate(t, t+1, state, 1.)
+                    reference[t+1] = state.copy()
+            with NativeSession(config["native"], case, output / "work") as original:
+                state = original.initial_state.copy()
+                if start:
+                    state = original.propagate(0, start, state, 1.)
+                search = deepcopy(config["search"])
+                search.update(horizon_sec=horizon, coarse_points=coarse_points, refine_levels=refine_levels,
+                              propagation="one_second")
+                measurements = []
+                baseline_record = None
+                for name, native, propagation in (("original_one_second", config["native"], "one_second"),
+                                                  ("optimized_one_second", fast_native, "one_second"),
+                                                  ("optimized_dense_constant", fast_native, "dense_constant")):
+                    with NativeSession(native, case, output / "work") as sim:
+                        search["propagation"] = propagation
+                        for repeat in range(repeats):
+                            initial_calls = sim.calls
+                            started = time.perf_counter()
+                            selected, adopted, record = teacher_step(sim, start, state.copy(), 1.,
+                                lambda t: reference[int(t)], search, end_time=end)
+                            elapsed = time.perf_counter()-started
+                            write_json(output / f"{case['id']}_{name}_{repeat}.json", record)
+                            measurement = dict(method=name, repeat=repeat, wall_seconds=elapsed,
+                                native_requests=sim.calls-initial_calls, selected_S=selected,
+                                selected_objective_m2=record["selected_objective"],
+                                candidate_count=len(record["candidates"]), passed=True)
+                            if baseline_record is None:
+                                baseline_record = record
+                            a = {row["S"]: row for row in baseline_record["candidates"]}
+                            b = {row["S"]: row for row in record["candidates"]}
+                            if set(a) != set(b) or any(row["failed"] for row in b.values()):
+                                raise AssertionError("candidate set changed or candidate failed")
+                            position_difference = max(float(np.linalg.norm(
+                                np.asarray(a[s]["future_states_si"])[:, :3] -
+                                np.asarray(b[s]["future_states_si"])[:, :3], axis=1).max()) for s in a)
+                            score_difference = max(abs(a[s]["objective"]-b[s]["objective"]) for s in a)
+                            scale = max(row["objective"] for row in a.values())
+                            measurement.update(max_position_difference_m=position_difference,
+                                max_objective_difference_m2=score_difference,
+                                max_objective_difference_fraction_of_baseline_max=score_difference/max(scale, 1e-30),
+                                same_selected_S=selected == baseline_record["selected_S"])
+                            # Compare full trajectories as well as labels; these limits are
+                            # declared before measurement, not chosen from resulting errors.
+                            measurement["passed"] = position_difference < 1e-4 and score_difference < max(1e-10, scale*1e-3) and measurement["same_selected_S"]
+                            measurements.append(measurement)
+                            print(f"{case['id']} {name}: {elapsed:.3f}s, requests={measurement['native_requests']}, S={selected}, difference={position_difference:.3g}m", flush=True)
+            original_mean = np.mean([r["wall_seconds"] for r in measurements if r["method"] == "original_one_second"])
+            for row in measurements:
+                row["speedup_vs_original"] = float(original_mean/row["wall_seconds"])
+            report["cases"].append(dict(case=case, measurements=measurements))
+        report["passed"] = all(row["passed"] for case in report["cases"] for row in case["measurements"])
+    finally:
+        after = protected_snapshot(config)
+        changed = [key for key in set(before) | set(after) if before.get(key) != after.get(key)]
+        report.update(protected_file_count=len(before), protected_changed_files=sorted(changed))
+        report["passed"] = report["passed"] and not changed
+        write_json(output / "protected.after.json", after)
+        write_json(output / "benchmark.json", report)
+    if not report["passed"]:
+        raise AssertionError("teacher numerical/speed benchmark failed; inspect benchmark.json")
+    return report
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--config", type=Path, required=True)
+    parser.add_argument("--fast-executable", type=Path, required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--cases", type=int, default=1)
+    parser.add_argument("--case-offset", type=int, default=0)
+    parser.add_argument("--horizon", type=int, default=30)
+    parser.add_argument("--coarse-points", type=int, default=5)
+    parser.add_argument("--refine-levels", type=int, default=0)
+    parser.add_argument("--repeats", type=int, default=1)
+    args = parser.parse_args(argv)
+    if min(args.cases, args.horizon, args.repeats) < 1 or args.coarse_points < 3 or min(args.case_offset, args.refine_levels) < 0:
+        parser.error("positive case/horizon/repeat counts and at least 3 grid points required")
+    run(load_config(args.config), args.fast_executable, args.output,
+        case_count=args.cases, case_offset=args.case_offset, horizon=args.horizon,
+        coarse_points=args.coarse_points, refine_levels=args.refine_levels, repeats=args.repeats)
+
+
+if __name__ == "__main__":
+    main()

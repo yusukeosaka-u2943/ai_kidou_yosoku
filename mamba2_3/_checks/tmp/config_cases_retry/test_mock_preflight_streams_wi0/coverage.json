@@ -1,0 +1,28 @@
+{
+  "schema": "orbit-policy-120s-no-search-v5",
+  "backend": "mock",
+  "case_store_identity": "4c4dc0742429a07187bbb0008db1c2c0090c59b5c9ba71cc7079eb2e14e1095c",
+  "case_count": 4,
+  "split_counts": {
+    "train": 2,
+    "validation": 1,
+    "test": 1
+  },
+  "scientific_coverage_checked": false,
+  "scientific_orbit_validation": false,
+  "missing_resources": [],
+  "audit_error": null,
+  "no_epoch_replacement": true,
+  "no_case_resampling": true,
+  "no_force_switch_changes": true,
+  "unavailable_case_count": 0,
+  "unavailable_split_counts": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "unavailable_case_samples": [],
+  "all_cases_ready": true,
+  "case_status_jsonl": "/home/yusuke/ai_kidou_yosoku/orbit_policy_120s_no_search/_checks/tmp/config_cases_retry/test_mock_preflight_streams_wi0/coverage.cases.jsonl",
+  "note": "Case statuses stream to JSONL; no full case-status list is retained. Mock success is not scientific validation. Radiation resources are still required by inherited initialization despite radiation force being off. No dates, physics flags, or random cases are replaced for missing data."
+}
