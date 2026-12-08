@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-02",
+  "reference_files_verified": 63,
+  "reference_changed_or_missing": [],
+  "restored_physics_files_verified": 297,
+  "restored_physics_changed": [],
+  "reference_source_still_empty": true,
+  "reference_input_still_empty": true,
+  "old_runs_present": [
+    "production_64_position_fd_19_v3",
+    "smoke_position_fd_19_h3"
+  ],
+  "no_production_artifacts_created": true,
+  "existing_runs_retained": true
+}

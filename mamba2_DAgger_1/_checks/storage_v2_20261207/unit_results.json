@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-07",
+  "tests": 79,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "console_elapsed_sec": 1.87,
+  "scope": "selected artificial/mock storage and contract helper units only; no simulation, model fitting or E2E",
+  "real_jobs_executed": false
+}

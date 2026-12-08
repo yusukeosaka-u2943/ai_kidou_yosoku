@@ -1,0 +1,28 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/source/Effect_Air/henkan_rthetaphi_to_geo_for_tougou.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/coord_transform_itrf_to_geo.mod",
+					"is-interface" : true,
+					"logical-name" : "coord_transform_itrf_to_geo.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "msis_constants.mod"
+				},
+				{
+					"logical-name" : "teisuu_eg.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

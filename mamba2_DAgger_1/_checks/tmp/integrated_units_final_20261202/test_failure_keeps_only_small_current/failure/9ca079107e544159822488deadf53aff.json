@@ -1,0 +1,36 @@
+{
+  "schema": "orbit-native-failure-v1",
+  "case_id": "unit",
+  "model": "DTM2020",
+  "error": {
+    "type": "RuntimeError",
+    "message": "unit-only failure"
+  },
+  "tail": [
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail",
+    "bounded tail"
+  ],
+  "manifest": {
+    "case_id": "unit"
+  },
+  "private_work": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_checks/tmp/integrated_units_final_20261202/test_failure_keeps_only_small_0/owned_9ca079107e544159822488deadf53aff",
+  "private_work_retained": false
+}

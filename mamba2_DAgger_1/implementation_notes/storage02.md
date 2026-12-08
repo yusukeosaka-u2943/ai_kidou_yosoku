@@ -1,0 +1,9 @@
+# 担当2の生成journal変更と親の最終統合
+
+担当2はcheckpoints.py/collection.pyと専用人工単体を実装。親が作業を引き継いでレビュー・修正・確認した記録です。担当2自身の最終自己報告を代用するものではありません。
+
+生成journalを3ファイルの追記pack＋atomic cursorにし、全prefixやNRLを毎commit複製しない形で収集保存に接続しました。正常prefix/未commit末尾、現在状態/時刻/前回S/RNG/由来を区別。完成episode/NRL/教師監査/catalog/内容一致を確認した新生成journalのみのdry-run整理を実装しました。
+
+親がcase所有lock下の再検証、可変長Unicode監査の無損失保存、厳格な共通audit validator、archive上完成artifactの再利用、compact監査での失敗要約保持を統合。物理generate_reference/generate_episodeのASTは不変です。
+
+選択単体全79件にtest_checkpoints_v2.pyの11件を含み、親の最終観測79 passed in1.87s。実計算禁止で人工fixtureの書込・再開・整理だけを確認。実データ削除/収集/学習/DAgger/評価は行っていません。学習best/lastと評価journalは生成journal整理の対象外です。

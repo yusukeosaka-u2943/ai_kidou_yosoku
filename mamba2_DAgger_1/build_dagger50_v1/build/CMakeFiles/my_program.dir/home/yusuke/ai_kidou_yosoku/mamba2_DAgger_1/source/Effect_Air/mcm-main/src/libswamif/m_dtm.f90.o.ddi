@@ -1,0 +1,20 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/source/Effect_Air/mcm-main/src/libswamif/m_dtm.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/m_dtm.mod",
+					"is-interface" : true,
+					"logical-name" : "m_dtm.mod"
+				}
+			],
+			"requires" : []
+		}
+	],
+	"version" : 0
+}

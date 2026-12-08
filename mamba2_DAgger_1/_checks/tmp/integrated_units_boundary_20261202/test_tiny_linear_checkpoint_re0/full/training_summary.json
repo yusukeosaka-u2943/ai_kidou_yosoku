@@ -1,0 +1,25 @@
+{
+  "checkpoint_path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_checks/tmp/integrated_units_boundary_20261202/test_tiny_linear_checkpoint_re0/full/best.pt",
+  "last_checkpoint_path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_checks/tmp/integrated_units_boundary_20261202/test_tiny_linear_checkpoint_re0/full/last.pt",
+  "epochs_run": 3,
+  "best_epoch": 1,
+  "best_validation_position_rmse_m": 1.0,
+  "elapsed_training_sec": 0.16294915485195816,
+  "device": "cpu",
+  "loss_mode": "teacher_regression_weighted",
+  "optimizer": "AdamW",
+  "train_samples": 2,
+  "teacher_counts": {
+    "included_rows": 2
+  },
+  "test_used_for_selection": false,
+  "selected_by": "validation_position_rmse_m_only",
+  "gradient_scope": "teacher-S autograd only; prestate position sample weights detached",
+  "stateless_history": true,
+  "resumed_from_epoch": null,
+  "reused_completed": false,
+  "resume_verified": false,
+  "training_complete": true,
+  "checkpoint_sha256": "e183b7ef7e8cd3d286a6f307be531189bd7f9bedfbd94f9cdee03e4b3f7f427c",
+  "last_checkpoint_sha256": "5d8d81bcb9435b36d70125e0a2baca1b9853ab750dc778f241125cdac707269d"
+}

@@ -1,0 +1,387 @@
+{
+  "reference": "\\\\172.18.110.109\\yusuke\\ai_kidou_yosoku\\mamba2_2",
+  "files": [
+    {
+      "path": "orbit_policy/__init__.py",
+      "copy": "orbit_policy/__init__.py",
+      "sha256": "b305d47d71341f1229eeed2c30f5588f236444f1d23cdb75ae048b20466ab71d",
+      "bytes": 120
+    },
+    {
+      "path": "orbit_policy/__main__.py",
+      "copy": "orbit_policy/__main__.py",
+      "sha256": "bbdd74ab87dc168be0c376b52b36066b0fb20222c83d3c4a9792b9a6a671824b",
+      "bytes": 2428
+    },
+    {
+      "path": "orbit_policy/benchmark_teacher.py",
+      "copy": "reference_legacy/orbit_policy/benchmark_teacher.py.txt",
+      "sha256": "493b06c607f7a7a1766d9515ee53573f04233616f20c35b8f45063433511edd2",
+      "bytes": 8742
+    },
+    {
+      "path": "orbit_policy/cases.py",
+      "copy": "orbit_policy/cases.py",
+      "sha256": "50387cfc7d07804cd3d4334584077e847b0aa0fa0df29f5d134279fa46a59a62",
+      "bytes": 7896
+    },
+    {
+      "path": "orbit_policy/central_drag.py",
+      "copy": "orbit_policy/central_drag.py",
+      "sha256": "c74af8f717733f1d99f7d12c7b9f1479ad8e8d9cca05c95675b05d69ab2fc01d",
+      "bytes": 1699
+    },
+    {
+      "path": "orbit_policy/config.py",
+      "copy": "orbit_policy/config.py",
+      "sha256": "9870c0da85466b481384d8642803a9aa7b9ae44c565aa53950464944474872ed",
+      "bytes": 13137
+    },
+    {
+      "path": "orbit_policy/configure.py",
+      "copy": "reference_legacy/orbit_policy/configure.py.txt",
+      "sha256": "cae858301fcbb45475bf6874774409e44623b8362eaeb381862cd45192a146c5",
+      "bytes": 2938
+    },
+    {
+      "path": "orbit_policy/datasets.py",
+      "copy": "orbit_policy/datasets.py",
+      "sha256": "d8f9a047886b8f7b027ef5e7e425d72d4582a43bd3261c1d3b3b9764e2645b8d",
+      "bytes": 6212
+    },
+    {
+      "path": "orbit_policy/diagnose_position.py",
+      "copy": "reference_legacy/orbit_policy/diagnose_position.py.txt",
+      "sha256": "cd30e2c6ef78b5f987df6624e7460eb78659cbf034dd5b0e596bfe7c6031f316",
+      "bytes": 4486
+    },
+    {
+      "path": "orbit_policy/environment.py",
+      "copy": "orbit_policy/environment.py",
+      "sha256": "611787b938551c9156c0c95154906b24c20c4fe07e66dd6ffb9e7713e3664c7d",
+      "bytes": 2247
+    },
+    {
+      "path": "orbit_policy/estimate.py",
+      "copy": "reference_legacy/orbit_policy/estimate.py.txt",
+      "sha256": "c46ac21dd820590d1bf4a08443d927f5203f47e47958f6f46d4340c7d4749c7c",
+      "bytes": 6841
+    },
+    {
+      "path": "orbit_policy/evaluation.py",
+      "copy": "orbit_policy/evaluation.py",
+      "sha256": "2f44ccc81021781b1f9da26aaf242edda354c467af39c15065a2d1dc8515085f",
+      "bytes": 7570
+    },
+    {
+      "path": "orbit_policy/fast_estimate.py",
+      "copy": "reference_legacy/orbit_policy/fast_estimate.py.txt",
+      "sha256": "e2977966a8abe395f9d5d00df68d5bc0cf968088d583692e6b701490ad1a6781",
+      "bytes": 5231
+    },
+    {
+      "path": "orbit_policy/features.py",
+      "copy": "orbit_policy/features.py",
+      "sha256": "710e5192d277a1e4b00378bcd61e39f752bc459ac9c72f767c155fe94fed2ef6",
+      "bytes": 8035
+    },
+    {
+      "path": "orbit_policy/io.py",
+      "copy": "orbit_policy/io.py",
+      "sha256": "42310b8baf1f0241d8296ebfd17204ca0685314f5c3e4a57072f131bbeb89898",
+      "bytes": 6555
+    },
+    {
+      "path": "orbit_policy/metrics.py",
+      "copy": "orbit_policy/metrics.py",
+      "sha256": "12e8120265bafe8d215ad173f789fbe5e0a8db9827f8facc546e1600bc0753b0",
+      "bytes": 10143
+    },
+    {
+      "path": "orbit_policy/ml.py",
+      "copy": "orbit_policy/ml.py",
+      "sha256": "59988f18d7ec881f9823625835438a0846a3449d07a7e61e892efde8ac3ec46a",
+      "bytes": 22930
+    },
+    {
+      "path": "orbit_policy/mock_native.py",
+      "copy": "orbit_policy/mock_native.py",
+      "sha256": "ba2c69c17f0b13ef23c93757a1de10b783394f603b628ab46852d4a73d16ac5d",
+      "bytes": 1792
+    },
+    {
+      "path": "orbit_policy/models.py",
+      "copy": "orbit_policy/models.py",
+      "sha256": "4dd95484fefc6a2365ed52e8e3432e0876784aaf7469896e4d492fc35da31c3f",
+      "bytes": 9480
+    },
+    {
+      "path": "orbit_policy/native.py",
+      "copy": "orbit_policy/native.py",
+      "sha256": "94b5a8a49afe801732d5b9a26876498bc64c4b7968cadf6021bb6fbfd4ee596f",
+      "bytes": 11555
+    },
+    {
+      "path": "orbit_policy/native_verification.py",
+      "copy": "reference_legacy/orbit_policy/native_verification.py.txt",
+      "sha256": "24cd49e0c5c1e21b0a699a47e354ecc891e52702b2223cd1017dbb4524f8204c",
+      "bytes": 8998
+    },
+    {
+      "path": "orbit_policy/pipeline.py",
+      "copy": "orbit_policy/pipeline.py",
+      "sha256": "f72aba88ab1ea4aa17f2e9ec4bb08373d7df69a5b5c813ca41375142f13a64a6",
+      "bytes": 25815
+    },
+    {
+      "path": "orbit_policy/position_loss.py",
+      "copy": "reference_legacy/orbit_policy/position_loss.py.txt",
+      "sha256": "ed5f6b5f80beba543197bb069ae2f4cd52f425bbcd09a27976f9b86ddca213d7",
+      "bytes": 9369
+    },
+    {
+      "path": "orbit_policy/preflight.py",
+      "copy": "orbit_policy/preflight.py",
+      "sha256": "32f8f435f62d09fefa25ecb811923fab37cb664deb91540804d9ad522efa6802",
+      "bytes": 7243
+    },
+    {
+      "path": "orbit_policy/requirements-mamba-cuda.txt",
+      "copy": "orbit_policy/requirements-mamba-cuda.txt",
+      "sha256": "27703864700bc07435a6931d9b33b4ac370cbecdbc6bc6a8953fd345d954797f",
+      "bytes": 196
+    },
+    {
+      "path": "orbit_policy/requirements.txt",
+      "copy": "orbit_policy/requirements.txt",
+      "sha256": "9a689661c8cd175f4659ae2774083a74dfe1c3debb225131e9e09da1662cbabc",
+      "bytes": 100
+    },
+    {
+      "path": "orbit_policy/reuse_nrl.py",
+      "copy": "reference_legacy/orbit_policy/reuse_nrl.py.txt",
+      "sha256": "cad1e5f9c2785dd63a62cfc482d662182d3031def98a72576e60bc63e11ca5db",
+      "bytes": 13252
+    },
+    {
+      "path": "orbit_policy/rollout.py",
+      "copy": "orbit_policy/rollout.py",
+      "sha256": "32926c1bc3ff6fdd3aac4acff6f5a778f93a2ca5e31d26beb03f1a25b93b582e",
+      "bytes": 7699
+    },
+    {
+      "path": "orbit_policy/search.py",
+      "copy": "orbit_policy/search.py",
+      "sha256": "557fa9c7ba47cb95f09bb23c71828fb5f82e82e67fe1eaad61cc79623dea9565",
+      "bytes": 15206
+    },
+    {
+      "path": "orbit_policy/sensitivity.py",
+      "copy": "reference_legacy/orbit_policy/sensitivity.py.txt",
+      "sha256": "8613e8ba033816fe1e9d7f1cd66ba5770b693381ded20715d40bf637ee89c3cb",
+      "bytes": 10632
+    },
+    {
+      "path": "orbit_policy/space_weather.py",
+      "copy": "orbit_policy/space_weather.py",
+      "sha256": "0a1592d541cb810eb62f38242ea84f08ad3a21628905cb8d6a30cd518912b8d2",
+      "bytes": 2105
+    },
+    {
+      "path": "orbit_policy/teacher.py",
+      "copy": "orbit_policy/teacher.py",
+      "sha256": "42dadb037a7ef060a7e59e7838fe8d311101e294c39d927c0db977cfe879b287",
+      "bytes": 14596
+    },
+    {
+      "path": "orbit_policy/verify_sampled.py",
+      "copy": "reference_legacy/orbit_policy/verify_sampled.py.txt",
+      "sha256": "f3f1e704bfccedff5a9b814e07d7d3402308ae1d85c0fa7f75d0b0ab2138e96b",
+      "bytes": 3208
+    },
+    {
+      "path": "orbit_policy/verify_saved.py",
+      "copy": "orbit_policy/verify_saved.py",
+      "sha256": "363d39944402914a960d5dc6575390e884e15389f1b4bcb6a94499844a981562",
+      "bytes": 4209
+    },
+    {
+      "path": "history_mlp/__init__.py",
+      "copy": "history_mlp/__init__.py",
+      "sha256": "1b34d8952c73b3d5a08e84669d01d5e627c9514a45f5e4de2b16ff009fc58809",
+      "bytes": 126
+    },
+    {
+      "path": "history_mlp/cases.py",
+      "copy": "history_mlp/cases.py",
+      "sha256": "871c6081da2046365bd0cf16db8f43dd45c195ef867235666da60e561275139a",
+      "bytes": 4677
+    },
+    {
+      "path": "history_mlp/coverage.py",
+      "copy": "history_mlp/coverage.py",
+      "sha256": "7123999b5a9f4c0b056580b4bf7c84729cc38ae9e79c5f5bc64409558d107f70",
+      "bytes": 7496
+    },
+    {
+      "path": "history_mlp/io.py",
+      "copy": "history_mlp/io.py",
+      "sha256": "83251203deee11c86dd692ce2404d07499b765ec2854bf1e21f10d00500fdc54",
+      "bytes": 765
+    },
+    {
+      "path": "history_mlp/native_pool.py",
+      "copy": "history_mlp/native_pool.py",
+      "sha256": "8b90e6c46b6873743579a6914827083067c365873a41363cfaefc99c52c69509",
+      "bytes": 1719
+    },
+    {
+      "path": "history_mlp/parallel.py",
+      "copy": "history_mlp/parallel.py",
+      "sha256": "23863d663b0bf087f0b6e4b2cfc0f157bbb321c1e2f835333a100511e2c6e567",
+      "bytes": 7339
+    },
+    {
+      "path": "history_mlp/simulator.py",
+      "copy": "history_mlp/simulator.py",
+      "sha256": "011773d01d8f082eaffae9eda7880be05eba3a5567d1180f6e6d6def4c9238b4",
+      "bytes": 12298
+    },
+    {
+      "path": "history_mlp/spice_text.py",
+      "copy": "history_mlp/spice_text.py",
+      "sha256": "788c71168fcf106edb87d4cd2d8e366b91710dffb3ed38b0afdb83787f894b7d",
+      "bytes": 952
+    },
+    {
+      "path": "history_mlp/native/build_linux.py",
+      "copy": "history_mlp/native/build_linux.py",
+      "sha256": "2b7bffc4cf0a1b998b4cce6b39d836703f755f796344a92f28b9af8e5c049e7a",
+      "bytes": 10916
+    },
+    {
+      "path": "history_mlp/native/build_native.py",
+      "copy": "history_mlp/native/build_native.py",
+      "sha256": "88468e6bec0fa3c9f49b5a652c36a383d46fe60eda802822d1787a4a8589e885",
+      "bytes": 10519
+    },
+    {
+      "path": "history_mlp/native/history_mlp_control.f90",
+      "copy": "history_mlp/native/history_mlp_control.f90",
+      "sha256": "2bdd7eec041963764d433f4f822a7ecef6f6f94579892d51d236e8ec5bc39c85",
+      "bytes": 751
+    },
+    {
+      "path": "history_mlp/native/history_mlp_server.f90",
+      "copy": "history_mlp/native/history_mlp_server.f90",
+      "sha256": "6457bb527cae018e155b3ef0c76f4e03108d8f3f88c498a7c9bff4c0fe70fedf",
+      "bytes": 3921
+    },
+    {
+      "path": "configs/mock_windows.json",
+      "copy": "reference_legacy/configs/mock_windows.json.txt",
+      "sha256": "6b11e1b1711db48710ade484617a25549cd5a39677d8abb8498929b4775f12b4",
+      "bytes": 3210
+    },
+    {
+      "path": "configs/production_64.json",
+      "copy": "reference_legacy/configs/production_64.json.txt",
+      "sha256": "0b37b15cd009b33b84e0e88ea47b132b43d270a0573af0ec4c43df74addcae94",
+      "bytes": 2445
+    },
+    {
+      "path": "configs/smoke.json",
+      "copy": "reference_legacy/configs/smoke.json.txt",
+      "sha256": "13d01bc8017a99d32808919fee3d9e9c3d1cc7d2e12c3a43dd5e9690c59b9c99",
+      "bytes": 3167
+    },
+    {
+      "path": "scripts/apply_position_update.py",
+      "copy": "reference_legacy/scripts/apply_position_update.py.txt",
+      "sha256": "b4fbf071f62df12cd420f185c896a8eb633756aa453f4f19f1bf9b3be4d1f65c",
+      "bytes": 3941
+    },
+    {
+      "path": "scripts/check_position_diagnostics.py",
+      "copy": "reference_legacy/scripts/check_position_diagnostics.py.txt",
+      "sha256": "823585fd31a06c9c5d276d5467837e03d8c3e1afa65150e43d0bf3db077c3650",
+      "bytes": 1498
+    },
+    {
+      "path": "scripts/ensure_position_build.py",
+      "copy": "reference_legacy/scripts/ensure_position_build.py.txt",
+      "sha256": "07dc7fc32134fb7b92e1cc7fd607326bb6fdc426f6783d50687d23373186a758",
+      "bytes": 2246
+    },
+    {
+      "path": "scripts/freeze_position_training.py",
+      "copy": "reference_legacy/scripts/freeze_position_training.py.txt",
+      "sha256": "b1726652423c530fb6404e2bf0cedf46e9d907bf8a3341807aadfff6f96f6f7e",
+      "bytes": 2444
+    },
+    {
+      "path": "scripts/prepare_h3_resume.py",
+      "copy": "reference_legacy/scripts/prepare_h3_resume.py.txt",
+      "sha256": "d371cf958d3b2eafb456d0f3b13ad3610a9992c2a8472d3196237541e4a867e7",
+      "bytes": 2302
+    },
+    {
+      "path": "scripts/prepare_run.py",
+      "copy": "reference_legacy/scripts/prepare_run.py.txt",
+      "sha256": "72ea70374acf54c0ad972060e973507dd5016d07e16fbca93516e8f7e1b98681",
+      "bytes": 1330
+    },
+    {
+      "path": "scripts/repair_nrl_density.sh",
+      "copy": "reference_legacy/scripts/repair_nrl_density.sh.txt",
+      "sha256": "1a8eebd20c5541cb157a245283487ef2c793c1cae5d81c5f260358be885537b1",
+      "bytes": 165
+    },
+    {
+      "path": "scripts/run_central_drag_1s.sh",
+      "copy": "reference_legacy/scripts/run_central_drag_1s.sh.txt",
+      "sha256": "1a8eebd20c5541cb157a245283487ef2c793c1cae5d81c5f260358be885537b1",
+      "bytes": 165
+    },
+    {
+      "path": "scripts/run_position_fd_19.sh",
+      "copy": "reference_legacy/scripts/run_position_fd_19.sh.txt",
+      "sha256": "7b7877edad5970008ad26f30261786e13244bcfb4d1531489dcd86699a0ae443",
+      "bytes": 1472
+    },
+    {
+      "path": "scripts/run_position_fd_all.sh",
+      "copy": "reference_legacy/scripts/run_position_fd_all.sh.txt",
+      "sha256": "d60a1428553da647c588b107c3fa327d98f8200239b9389edeac40e9f7fc52bd",
+      "bytes": 2519
+    },
+    {
+      "path": "scripts/verify_position_update.py",
+      "copy": "reference_legacy/scripts/verify_position_update.py.txt",
+      "sha256": "391878b9f1b2283098e3ae6f8f48911d46e647836068229c7dab366e337d12d1",
+      "bytes": 1183
+    },
+    {
+      "path": "tests/test_position_update.py",
+      "copy": "reference_legacy/tests/test_position_update.py.txt",
+      "sha256": "8db0fcf6e4c0901316257ba4fcead432573a398ffab1462e574888e3862e9a6e",
+      "bytes": 15844
+    },
+    {
+      "path": "docs/DELTA_AND_TIMING.md",
+      "copy": "reference_legacy/docs/DELTA_AND_TIMING.md.txt",
+      "sha256": "4015b9ee416a7e8a92a8203ca18e9bd6babe10f16ebe692863e550ce5dabaf30",
+      "bytes": 3880
+    },
+    {
+      "path": "docs/SPACE_WEATHER.md",
+      "copy": "reference_legacy/docs/SPACE_WEATHER.md.txt",
+      "sha256": "4409f57d0ee9fddf32efbbf7d71e07b2a731049eb977a04b2fc568ba0d755433",
+      "bytes": 2930
+    }
+  ],
+  "runs_directories": [
+    "production_64_position_fd_19_v3",
+    "smoke_position_fd_19_h3"
+  ]
+}

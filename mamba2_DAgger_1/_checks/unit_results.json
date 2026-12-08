@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-02",
+  "scope": "restricted isolated units only, no native/stage/E2E",
+  "passed": 85,
+  "failed": 0,
+  "pytest_seconds": 1.59,
+  "files": {
+    "test_native.py": 25,
+    "test_collection.py": 22,
+    "test_learning.py": 12,
+    "test_evaluation.py": 15,
+    "test_contracts.py": 11
+  },
+  "command": "PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 <existing-venv-python> -B -m pytest -q -p no:cacheprovider --basetemp=_checks/tmp/integrated_units_boundary_20261202 tests/units/test_native.py tests/units/test_collection.py tests/units/test_learning.py tests/units/test_evaluation.py tests/units/test_contracts.py",
+  "observed_stdout_tail": "85 passed in 1.59s",
+  "full_E2E_executed": false,
+  "real_native_or_training_job": false
+}

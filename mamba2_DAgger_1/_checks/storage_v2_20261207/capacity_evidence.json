@@ -1,0 +1,255 @@
+{
+  "actual_and_design": {
+    "schema": "orbit-policy-dagger-6000s-step50-history60x19-storage-v2",
+    "storage_schema": "orbit-artifacts-shared-nrl-v2",
+    "measured_production": {
+      "bytes": 0,
+      "bytes_by_kind": {
+        "nrl_common": 0,
+        "initial_episode": 0,
+        "dagger_episode": 0,
+        "generation_checkpoint": 0,
+        "teacher_records": 0,
+        "catalog_provenance": 0,
+        "learning_checkpoint": 0,
+        "evaluation_episode": 0,
+        "temporary_files": 0,
+        "other": 0
+      },
+      "locations": {
+        "work": {
+          "logical_bytes": 0,
+          "file_count": 0,
+          "allocated_bytes": 0,
+          "symlink_targets_not_counted": 0,
+          "bytes_by_kind": {
+            "nrl_common": 0,
+            "initial_episode": 0,
+            "dagger_episode": 0,
+            "generation_checkpoint": 0,
+            "teacher_records": 0,
+            "catalog_provenance": 0,
+            "learning_checkpoint": 0,
+            "evaluation_episode": 0,
+            "temporary_files": 0,
+            "other": 0
+          },
+          "bytes_by_generation": {},
+          "read_errors": [],
+          "path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/runs/dagger50_200000_100_100_storage_v2",
+          "exists": false
+        }
+      },
+      "evidence": "actual on-disk logical file bytes in this configured experiment only",
+      "production_data_present": false
+    },
+    "uncompressed_design": {
+      "case_counts": {
+        "train": 200000,
+        "validation": 100,
+        "test": 100
+      },
+      "total_cases": 200200,
+      "decisions_per_case": 120,
+      "train_labels_per_generation": 24000000,
+      "all_initial_dense_endpoints": 2402400000,
+      "max_teacher_candidate_endpoints_per_generation": 49200000000,
+      "dagger_actual_endpoints_per_generation": 1200000000,
+      "dagger_NRL_reused": true,
+      "validation_endpoints_per_epoch": 600000,
+      "evaluation_policy_endpoints_all_splits": 1201200000,
+      "training_batch_Fortran_propagations": 0,
+      "bytes_per_case_numeric_arrays": 647320,
+      "bytes_per_case_compact_numeric_arrays": 359272,
+      "bytes_per_case_reference_numeric_arrays": 288048,
+      "bytes_per_train_case_teacher_numeric_arrays": 1200,
+      "initial_episode_numeric_bytes": 129833464000,
+      "initial_episode_numeric_GiB": 120.91683596372604,
+      "initial_reference_numeric_bytes": 57667209600,
+      "initial_episode_plus_checkpoint_plus_reference_numeric_GiB": 295.5404460430145,
+      "dagger_rounds": 1,
+      "train_block_cases": 2000,
+      "train_blocks": 100,
+      "design_basis": "uncompressed numeric payload only, not measured production disk bytes",
+      "design_bytes_by_kind": {
+        "nrl_common": 57667209600,
+        "initial_episode": 72166254400,
+        "dagger_episode": 72094400000,
+        "generation_checkpoint_after_cleanup": 0,
+        "generation_checkpoint_before_cleanup_numeric": 201927864000
+      },
+      "design_GiB_by_kind": {
+        "nrl_common": 53.70677411556244,
+        "initial_episode": 67.2100618481636,
+        "dagger_episode": 67.14314222335815,
+        "generation_checkpoint_after_cleanup": 0.0,
+        "generation_checkpoint_before_cleanup_numeric": 188.0599781870842
+      },
+      "legacy_with_complete_checkpoints_bytes": 576742137600,
+      "legacy_with_complete_checkpoints_GiB": 537.1329724788666,
+      "shared_reference_after_cleanup_bytes": 201927864000,
+      "shared_reference_after_cleanup_GiB": 188.0599781870842,
+      "shared_reference_before_cleanup_numeric_bytes": 403855728000,
+      "shared_reference_before_cleanup_numeric_GiB": 376.1199563741684,
+      "production_compressed_bytes_measured": false,
+      "fit_within_80GiB_certified": false,
+      "notes": [
+        "All numeric dtypes and1Hz/50s timestamps are unchanged; reference float64 states are shared once per case.",
+        "The approximately537/188GiB figures are raw design estimates, never observed production bytes.",
+        "Teacher audit/status JSON, provenance, pack framing/index/RNG, SQLite, filesystem allocation, models and native temporary outputs are additional and unmeasured.",
+        "Completed journals are retained until explicit validated cleanup; before-cleanup numeric duplicates are shown separately.",
+        "Candidate dense trajectories were never stored; no reduction of nonexistent candidate arrays is claimed.",
+        "No compression ratio or real runtime is assumed. Tiny artificial fixture compression is not a production forecast."
+      ]
+    },
+    "fixture_compression": {
+      "available": true,
+      "fixture_path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_checks/tmp/storage_v2_audit_final_20261207/test_artificial_compression_is0/explicit_artificial_compression",
+      "npz_files": 1,
+      "compressed_file_bytes": 242,
+      "ndarray_bytes_before_compression": 4848,
+      "ratio": 0.04991749174917492,
+      "evidence": "small artificial fixture only; NPZ headers/metadata included; not a production compression estimate"
+    },
+    "unmeasured": [
+      "teacher_status_and_teacher_audit_JSON",
+      "catalog_and_provenance_JSON_SQLite",
+      "journal_pack_framing_cursor_hashes_and_RNG",
+      "filesystem_allocation_and_inode_overhead",
+      "learning_best_last_optimizer_checkpoints",
+      "native_private_work_and_failure_records",
+      "production_compression_ratio",
+      "concurrent_partial_copy_or_write_overhead_above_numeric_payload"
+    ],
+    "location_errors": [],
+    "measurement_complete": true,
+    "production_compression_measured": false,
+    "fit_within_80GiB_certified": false,
+    "whole_experiment_capacity_confirmed": false,
+    "notes": [
+      "Measurement never starts data generation or recomputes missing references.",
+      "Empty production output means measured production storage0, not an observed compression ratio.",
+      "Work/archive duplicate copies are counted separately while present.",
+      "The shared int64 TCG grid is losslessly encoded and verified by its reconstructed array hash."
+    ]
+  },
+  "artificial_80GiB_full_scope": {
+    "schema": "orbit-policy-dagger-6000s-step50-history60x19-storage-v2",
+    "purpose": "collect",
+    "block_id": null,
+    "generation": 0,
+    "selected_cases": 200200,
+    "selected_train_cases": 200000,
+    "cached_complete_cases": 0,
+    "pending_cases": 200200,
+    "known_new_numeric_bytes": 129833464000,
+    "retained_generation_journal_numeric_bytes": 129833464000,
+    "temporary_atomic_write_numeric_bytes": 23070208,
+    "reserve_bytes": 1073741824,
+    "required_free_bytes": 260763740032,
+    "destinations": {
+      "work": {
+        "path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/runs/dagger50_200000_100_100_storage_v2",
+        "free_bytes": 85899345920,
+        "filesystem_device": 66306,
+        "space_probe_path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1",
+        "path_exists": false,
+        "required_free_bytes": 260763740032,
+        "shortfall_bytes": 174864394112,
+        "sufficient_for_numeric_plan": false,
+        "role": "selected work destination"
+      }
+    },
+    "status": "insufficient",
+    "location_errors": [],
+    "design_all_retained_train_bytes": 201927864000,
+    "design_all_retained_train_GiB": 188.0599781870842,
+    "archive_destination_specified": false,
+    "automatic_offload": false,
+    "other_data_deleted": false,
+    "precision_or_sampling_changed": false,
+    "production_compression_measured": false,
+    "fit_within_80GiB_certified": false,
+    "whole_experiment_capacity_confirmed": false,
+    "unmeasured": [
+      "teacher_status_and_teacher_audit_JSON",
+      "catalog_and_provenance_JSON_SQLite",
+      "journal_pack_framing_cursor_hashes_and_RNG",
+      "filesystem_allocation_and_inode_overhead",
+      "learning_best_last_optimizer_checkpoints",
+      "native_private_work_and_failure_records",
+      "production_compression_ratio",
+      "concurrent_partial_copy_or_write_overhead_above_numeric_payload"
+    ],
+    "assumptions": [
+      "No compression ratio is credited. These are known raw array payloads plus a user-visible reserve.",
+      "Completed journals are conservatively retained until explicit validated cleanup.",
+      "Partial already-written prefixes may make this pending-case estimate conservative.",
+      "Full collection requires its complete pending scope in work storage; archive capacity is not silently summed or allocated.",
+      "A block admission is not permission to discard previous blocks or a guarantee that the whole experiment fits.",
+      "Archive copy admission uses actual artifact sizes in ArtifactStore.copy_block, retaining source and temporary copy until verified."
+    ]
+  },
+  "artificial_80GiB_block_scope": {
+    "schema": "orbit-policy-dagger-6000s-step50-history60x19-storage-v2",
+    "purpose": "collect",
+    "block_id": "train-00000",
+    "generation": 0,
+    "selected_cases": 2000,
+    "selected_train_cases": 2000,
+    "cached_complete_cases": 0,
+    "pending_cases": 2000,
+    "known_new_numeric_bytes": 1297040000,
+    "retained_generation_journal_numeric_bytes": 1297040000,
+    "temporary_atomic_write_numeric_bytes": 23070208,
+    "reserve_bytes": 1073741824,
+    "required_free_bytes": 3690892032,
+    "destinations": {
+      "work": {
+        "path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/runs/dagger50_200000_100_100_storage_v2",
+        "free_bytes": 85899345920,
+        "filesystem_device": 66306,
+        "space_probe_path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1",
+        "path_exists": false,
+        "required_free_bytes": 3690892032,
+        "shortfall_bytes": 0,
+        "sufficient_for_numeric_plan": true,
+        "role": "selected work destination"
+      }
+    },
+    "status": "sufficient_for_known_numeric_plan_only",
+    "location_errors": [],
+    "design_all_retained_train_bytes": 201927864000,
+    "design_all_retained_train_GiB": 188.0599781870842,
+    "archive_destination_specified": false,
+    "automatic_offload": false,
+    "other_data_deleted": false,
+    "precision_or_sampling_changed": false,
+    "production_compression_measured": false,
+    "fit_within_80GiB_certified": false,
+    "whole_experiment_capacity_confirmed": false,
+    "unmeasured": [
+      "teacher_status_and_teacher_audit_JSON",
+      "catalog_and_provenance_JSON_SQLite",
+      "journal_pack_framing_cursor_hashes_and_RNG",
+      "filesystem_allocation_and_inode_overhead",
+      "learning_best_last_optimizer_checkpoints",
+      "native_private_work_and_failure_records",
+      "production_compression_ratio",
+      "concurrent_partial_copy_or_write_overhead_above_numeric_payload"
+    ],
+    "assumptions": [
+      "No compression ratio is credited. These are known raw array payloads plus a user-visible reserve.",
+      "Completed journals are conservatively retained until explicit validated cleanup.",
+      "Partial already-written prefixes may make this pending-case estimate conservative.",
+      "Full collection requires its complete pending scope in work storage; archive capacity is not silently summed or allocated.",
+      "A block admission is not permission to discard previous blocks or a guarantee that the whole experiment fits.",
+      "Archive copy admission uses actual artifact sizes in ArtifactStore.copy_block, retaining source and temporary copy until verified."
+    ]
+  },
+  "evidence_notes": [
+    "80GiB is an artificial free-byte override for unit admission, not a current disk measurement.",
+    "Compression evidence is a tiny zero-array NPZ fixture, not a production prediction.",
+    "No real generation, teacher search, model update, validation, evaluation, copy, move or cleanup occurred."
+  ]
+}

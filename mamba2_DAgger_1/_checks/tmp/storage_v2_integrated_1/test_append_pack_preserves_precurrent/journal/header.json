@@ -1,0 +1,66 @@
+{
+  "journal_schema": "orbit-generation-append-journal-v2",
+  "kind": "episode",
+  "journal_id": "575283ed498648d58b48747611e00387",
+  "identity": "29f4f02d40c4f4e7e1a997ca5f8e2edc0457025a14ff899df7dcaa25336344b5",
+  "pack": "frames.dat",
+  "initial": {
+    "offset": 0,
+    "length": 2798,
+    "sha256": "5fb95c019d61b3ed6f66c766cc3a0bbe95b2d9e80f1417eb9d399620a10071ed",
+    "t0": 0,
+    "t1": 0
+  },
+  "initial_audit": {
+    "t_TCG": 0,
+    "artificial_fixture": true
+  },
+  "metadata": {
+    "schema": "orbit-policy-dagger-6000s-step50-history60x19-storage-v2",
+    "id": "journal_fixture",
+    "case_id": "journal_fixture",
+    "case": {
+      "id": "journal_fixture",
+      "split": "train",
+      "split_index": 0,
+      "block_id": "train-00000",
+      "patch": {
+        "utc_start": "2024-01-01T00:00:00Z",
+        "utc_end": "2024-01-01T00:01:41Z"
+      }
+    },
+    "split": "train",
+    "generation": 0,
+    "data_role": "collection",
+    "duration_sec": 100,
+    "update_interval_sec": 50,
+    "feature_interval_sec": 50,
+    "position_sample_interval_sec": 1,
+    "history_startup": "repeat_initial_v1",
+    "collection_kind": "initial_s1",
+    "policy_identity": null,
+    "identity": "29f4f02d40c4f4e7e1a997ca5f8e2edc0457025a14ff899df7dcaa25336344b5",
+    "native_identity": "fixture-resources",
+    "reference_identity": "665c913d4da73d69836f95f100101a5fb68ed98929e98d9beff895e01c58476b",
+    "provenance": {
+      "fixture": true
+    },
+    "teacher_search_provenance": {
+      "candidate_budget": 5
+    },
+    "reference_descriptor": {
+      "artifact_id": "artifact-bf517f7fa46c7b9c449cef3b8951d26059deadc4e5ada4f56aa59e5f31b9eab2",
+      "sha256": "650bfe5c6fb48ce45454aab77c26ba19b34eccc87d0f308ba0242c2e607eb499",
+      "size": 1526,
+      "kind": "nrl_reference",
+      "storage_schema": "orbit-artifacts-shared-nrl-v2",
+      "block_id": "train-00000",
+      "reference_id": "nrl-e741dadbc58f857a9ec2757c1f5d05aaa0404a5bc2581cee831ce1f0dfd2f72c",
+      "identity": "e741dadbc58f857a9ec2757c1f5d05aaa0404a5bc2581cee831ce1f0dfd2f72c",
+      "logical_key": "0544184b0c9bd892b363dd63ff79369b2c6cb084c941beefc9916bbec5ca58cd",
+      "provenance_hash": "7dec993b874cb299e58a6c565e41bb77ce4a770e06c5525e830695d7d965c032",
+      "array_hash": "1777d5734d8c8737a31564c0dd92fe102477b8c1d995b0202736d8d7d8eb4157",
+      "times_hash": "c85b6a4b3cf06ed3fab78776348dd7c8eb22e98d65ac0981ebed1fb52447a6e6"
+    }
+  }
+}

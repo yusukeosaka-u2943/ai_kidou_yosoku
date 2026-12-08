@@ -1,0 +1,23 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Release",
+	"cxx-modules" : {},
+	"dir-cur-bld" : "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/build_dagger50_v1/build",
+	"dir-cur-src" : "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/build_dagger50_v1/src",
+	"dir-top-bld" : "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/build_dagger50_v1/build",
+	"dir-top-src" : "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/build_dagger50_v1/src",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : 
+	[
+		"/home/yusuke/ai_kidou_yosoku/mamba2_1/external/naif/toolkit/src/support"
+	],
+	"language" : "Fortran",
+	"linked-target-dirs" : [],
+	"module-dir" : "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/build_dagger50_v1/build/mod",
+	"submodule-ext" : ".smod",
+	"submodule-sep" : "@"
+}

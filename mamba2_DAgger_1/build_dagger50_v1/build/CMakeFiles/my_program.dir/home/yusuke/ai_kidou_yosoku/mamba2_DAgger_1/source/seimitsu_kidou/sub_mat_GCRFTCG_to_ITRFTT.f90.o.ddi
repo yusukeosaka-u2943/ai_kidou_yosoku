@@ -1,0 +1,31 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/source/seimitsu_kidou/sub_mat_GCRFTCG_to_ITRFTT.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/sub_mat_gcrftcg_to_itrftt.mod",
+					"is-interface" : true,
+					"logical-name" : "sub_mat_gcrftcg_to_itrftt.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "class_eop_manager.mod"
+				},
+				{
+					"logical-name" : "mod_sofa.mod"
+				},
+				{
+					"logical-name" : "teisuu_eg.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

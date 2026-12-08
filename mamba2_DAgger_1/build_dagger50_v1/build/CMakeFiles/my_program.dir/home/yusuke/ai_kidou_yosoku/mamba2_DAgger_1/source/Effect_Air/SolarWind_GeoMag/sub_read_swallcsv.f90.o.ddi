@@ -1,0 +1,31 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/source/Effect_Air/SolarWind_GeoMag/sub_read_swallcsv.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/mod_read_swallcsv.mod",
+					"is-interface" : true,
+					"logical-name" : "mod_read_swallcsv.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "mod_sub_utc_to_tcg.mod"
+				},
+				{
+					"logical-name" : "msis_constants.mod"
+				},
+				{
+					"logical-name" : "teisuu_eg.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

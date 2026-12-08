@@ -1,0 +1,18 @@
+{
+  "schema": "orbit-policy-dagger-6000s-step50-history60x19-v1",
+  "experiment_profile": "central_drag_teacher50_v1",
+  "output_dir": "../runs/dagger50_A_confirm_scales_before_use",
+  "loss": {
+    "mode": "teacher_regression_weighted",
+    "parameter_status": "provisional_user_confirmed_2026_12_02",
+    "s_loss": "mse",
+    "s_scale": 1.0,
+    "s_huber_delta": null,
+    "weighting": "prestate_position_error_detached",
+    "position_scale_m": 1.0,
+    "position_weight_power": 1.0,
+    "position_weight_max": 100.0,
+    "reject_failed_teacher": true,
+    "allow_budget_limited_teacher": true
+  }
+}

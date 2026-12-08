@@ -1,0 +1,7 @@
+-- The Fortran compiler identification is GNU 13.3.0
+-- Detecting Fortran compiler ABI info
+-- Detecting Fortran compiler ABI info - done
+-- Check for working Fortran compiler: /usr/bin/gfortran - skipped
+-- Configuring done (0.2s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/build_dagger50_v1/build

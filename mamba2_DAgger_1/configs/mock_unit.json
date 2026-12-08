@@ -1,0 +1,39 @@
+{
+  "schema": "orbit-policy-dagger-6000s-step50-history60x19-storage-v2",
+  "experiment_profile": "central_drag_teacher50_v1",
+  "backend": "mock",
+  "smoke_test": true,
+  "duration_sec": 100,
+  "output_dir": "../_checks/mock_unit_only",
+  "random": {
+    "split_counts": {
+      "train": 2,
+      "validation": 1,
+      "test": 1
+    },
+    "case_id_prefix": "fixture50_"
+  },
+  "execution": {
+    "case_workers": 1,
+    "checkpoint_every_sec": 50
+  },
+  "case_store": {
+    "batch_size": 2
+  },
+  "model": {
+    "backend": "reference",
+    "device": "cpu"
+  },
+  "storage": {
+    "schema": "orbit-artifacts-shared-nrl-v2",
+    "block_cases": 2000,
+    "archive_roots": {},
+    "cache_cases": 2,
+    "prefetch_blocks": 0,
+    "teacher_record_mode": "full",
+    "completed_checkpoint_policy": "manual",
+    "reserve_bytes": 1073741824,
+    "capacity_basis": "uncompressed_design",
+    "admission": "require_sufficient"
+  }
+}

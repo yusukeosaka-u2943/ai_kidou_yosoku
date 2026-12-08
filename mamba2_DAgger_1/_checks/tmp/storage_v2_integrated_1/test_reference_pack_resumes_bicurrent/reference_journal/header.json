@@ -1,0 +1,37 @@
+{
+  "journal_schema": "orbit-generation-append-journal-v2",
+  "kind": "reference",
+  "journal_id": "f7ef5657edc748eb8fad3d6abc6f8e92",
+  "identity": "7dec993b874cb299e58a6c565e41bb77ce4a770e06c5525e830695d7d965c032",
+  "pack": "frames.dat",
+  "initial": {
+    "offset": 0,
+    "length": 607,
+    "sha256": "913cd2c12bea692ea2c9f237eed0b9bbf4991328f47dfda405d2d9aca8e74ec6",
+    "t0": 0,
+    "t1": 0
+  },
+  "initial_audit": null,
+  "metadata": {
+    "schema": "orbit-policy-dagger-6000s-step50-history60x19-storage-v2",
+    "case_id": "journal_fixture",
+    "signature": "fake-ref",
+    "model": "nrlmsis2.1",
+    "plan": {
+      "schema": "orbit-policy-dagger-6000s-step50-history60x19-storage-v2",
+      "case": {
+        "id": "journal_fixture",
+        "split": "train",
+        "split_index": 0,
+        "block_id": "train-00000",
+        "patch": {
+          "utc_start": "2024-01-01T00:00:00Z",
+          "utc_end": "2024-01-01T00:01:41Z"
+        }
+      },
+      "duration_sec": 100,
+      "resource_identity": "fixture-resources",
+      "model": "nrlmsis2.1"
+    }
+  }
+}

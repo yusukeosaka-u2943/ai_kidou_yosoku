@@ -1,0 +1,30 @@
+{
+  "schema": "orbit-policy-dagger-6000s-step50-history60x19-storage-v2",
+  "experiment_profile": "central_drag_teacher50_v1",
+  "output_dir": "../runs/dagger50_A_confirm_scales_before_use",
+  "loss": {
+    "mode": "teacher_regression_weighted",
+    "parameter_status": "provisional_user_confirmed_2026_12_02",
+    "s_loss": "mse",
+    "s_scale": 1.0,
+    "s_huber_delta": null,
+    "weighting": "prestate_position_error_detached",
+    "position_scale_m": 1.0,
+    "position_weight_power": 1.0,
+    "position_weight_max": 100.0,
+    "reject_failed_teacher": true,
+    "allow_budget_limited_teacher": true
+  },
+  "storage": {
+    "schema": "orbit-artifacts-shared-nrl-v2",
+    "block_cases": 2000,
+    "archive_roots": {},
+    "cache_cases": 2,
+    "prefetch_blocks": 0,
+    "teacher_record_mode": "full",
+    "completed_checkpoint_policy": "manual",
+    "reserve_bytes": 1073741824,
+    "capacity_basis": "uncompressed_design",
+    "admission": "require_sufficient"
+  }
+}

@@ -1,0 +1,157 @@
+"""Training-only signed-S response measurements and conservative proposals.
+
+Fixed-S response is explicitly separated from first-second teacher actions.
+Recommendations never mutate the configuration or inspect test cases.
+"""
+from contextlib import ExitStack
+from copy import deepcopy
+from pathlib import Path
+import math
+import time
+
+import numpy as np
+
+from .io import write_json
+from .search import teacher_step
+
+
+def _grid(values, name, integer=False, nonnegative=False):
+    result = []
+    for value in values:
+        value = float(value)
+        if not math.isfinite(value) or (integer and value != int(value)) or (nonnegative and value < 0):
+            raise ValueError(f"invalid {name}")
+        result.append(int(value) if integer else value)
+    if not result or len(set(result)) != len(result):
+        raise ValueError(f"{name} must be nonempty and unique")
+    return sorted(result)
+
+
+def recommend(report, search_config, *, maximum_edge_fraction=0.25, numerical_margin=10.0):
+    """Propose only measured finite settings; keep objective itself unchanged."""
+    horizons = sorted({row["horizon_sec"] for probe in report["probes"] for row in probe["summary_by_horizon"]})
+    summaries = []
+    for horizon in horizons:
+        rows = [row for probe in report["probes"] for row in probe["summary_by_horizon"]
+                if row["horizon_sec"] == horizon and not row.get("failed", False)]
+        if not rows:
+            continue
+        edge = float(np.mean([row["best_is_probe_edge"] for row in rows]))
+        identifiable = [row["candidate_cost_spread_m2"] > numerical_margin * max(
+            1e-30, float(row.get("S1_direct_vs_one_second_split_endpoint_difference_m") or 0) ** 2) for row in rows]
+        summaries.append({"horizon_sec": horizon, "edge_selection_fraction": edge,
+                          "identifiable_probe_fraction": float(np.mean(identifiable)),
+                          "eligible": all(identifiable) and edge <= maximum_edge_fraction})
+    eligible = [row for row in summaries if row["eligible"]]
+    proposed = deepcopy(search_config)
+    if eligible:
+        proposed["horizon_sec"] = eligible[0]["horizon_sec"]
+        proposed["bounds"] = [min(report["S_values"]), max(report["S_values"])]
+        proposed["provisional"] = True
+    return {"uses_training_cases_only": True, "automatically_applied": False,
+            "selection": "smallest measured horizon with resolvable fixed-S response and bounded probe-edge frequency",
+            "settings_proposal": proposed, "resolved": bool(eligible), "horizon_diagnostics": summaries,
+            "caveat": "Fixed-S response is only an initial sensitivity screen; verify selected first-second teachers separately. No unbounded range expansion."}
+
+
+def run(c, cases, output_dir=None, *, session_factory=None):
+    if isinstance(cases, dict):
+        cases = cases["cases"]
+    settings = c.get("sensitivity", {})
+    count = settings.get("case_count", settings.get("cases", 2))
+    if isinstance(count, bool) or not isinstance(count, int) or count < 1:
+        raise ValueError("sensitivity.case_count must be a positive integer")
+    chosen = [case for case in cases if case["split"] == "train"][:count]
+    if not chosen:
+        raise ValueError("sensitivity needs training cases")
+    starts = _grid(settings.get("start_times_sec", [c.get("warmup_sec", 0)]), "start times", True, True)
+    scales = _grid(settings.get("scales", [-2, -1, 0, .5, 1, 2, 3]), "S values")
+    horizons = _grid(settings.get("horizons_sec", [1, 10, 30, 60, 120]), "horizons", True)
+    if min(horizons) < 1 or not min(scales) < 0 < 1 <= max(scales) or 0 not in scales or 1 not in scales:
+        raise ValueError("sensitivity must use positive horizons and negative/zero/one/positive S")
+    if starts[-1] + horizons[-1] > c["duration_sec"]:
+        raise ValueError("sensitivity horizon does not fit the configured case interval")
+    if session_factory is None:
+        from .native import open_session
+        session_factory = open_session
+    output = None if output_dir is None else Path(output_dir)/"sensitivity.json"
+    if output is not None and output.exists():
+        raise FileExistsError("preserve existing sensitivity output or choose a fresh directory")
+    work = Path(c["output_dir"] if output_dir is None else output_dir)/"sensitivity_work"
+    start_wall = time.perf_counter()
+    report = {"schema": c["schema"], "backend": c.get("backend", "fortran"),
+              "purpose": "training-only response, first-second teacher and runtime sensitivity",
+              "uses_training_cases_only": True, "case_ids": [case["id"] for case in chosen],
+              "start_times_TCG_sec": starts, "S_values": scales, "horizons_sec": horizons,
+              "fixed_response_continuation": "hold_candidate",
+              "teacher_continuation": deepcopy(c["search"]), "probes": [], "performance": [],
+              "scientific_orbit_validation": c.get("backend", "fortran") == "fortran",
+              "automatically_changes_configuration": False}
+    for case in chosen:
+        with ExitStack() as stack:
+            sim = stack.enter_context(session_factory(c, case, work, "DTM2020"))
+            ref_sim = stack.enter_context(session_factory(c, case, work, "nrlmsis2.1"))
+            if not np.array_equal(sim.initial_state, ref_sim.initial_state):
+                raise ValueError("prediction/reference sensitivity initial conditions differ")
+            last = starts[-1] + horizons[-1]
+            reference, states = [ref_sim.initial_state.copy()], [sim.initial_state.copy()]
+            for t in range(last):
+                reference.append(ref_sim.propagate(t, t+1, reference[-1].copy(), 1.0))
+                if t < starts[-1]:
+                    states.append(sim.propagate(t, t+1, states[-1].copy(), 1.0))
+            for t in starts:
+                initial, candidates = states[t].copy(), []
+                for scale in scales:
+                    current, squared, samples = initial.copy(), [], []
+                    try:
+                        for offset in range(1, horizons[-1]+1):
+                            current = sim.propagate(t+offset-1, t+offset, current.copy(), scale)
+                            error = current[:3] - reference[t+offset][:3]
+                            squared.append(float(error @ error))
+                            if offset in horizons:
+                                samples.append({"horizon_sec": offset, "orbit_mse": float(np.mean(squared)),
+                                                "endpoint_si": current.tolist(), "endpoint_error_xyz_m": error.tolist(),
+                                                "endpoint_error_m": float(np.linalg.norm(error)), "maximum_error_m": math.sqrt(max(squared))})
+                        candidates.append({"S": scale, "failed": False, "samples": samples,
+                                           "fortran_audit": deepcopy(sim.last_audit)})
+                    except (ValueError, RuntimeError, OSError, TimeoutError, OverflowError) as exc:
+                        candidates.append({"S": scale, "failed": True, "error": str(exc), "samples": samples})
+                by_horizon, teacher_probes = [], []
+                for horizon in horizons:
+                    available = [(row, next((sample for sample in row["samples"] if sample["horizon_sec"] == horizon), None)) for row in candidates]
+                    available = [(row, sample) for row, sample in available if sample is not None]
+                    if not available:
+                        by_horizon.append({"horizon_sec": horizon, "failed": True})
+                        continue
+                    winner, sample = min(available, key=lambda item: (item[1]["orbit_mse"], abs(item[0]["S"]-1), item[0]["S"]))
+                    baseline = next((sample for row, sample in available if row["S"] == 1.0), None)
+                    split_difference = None
+                    if baseline is not None:
+                        direct = sim.propagate(t, t+horizon, initial.copy(), 1.0)
+                        split_difference = float(np.linalg.norm(direct[:3] - np.asarray(baseline["endpoint_si"][:3])))
+                    by_horizon.append({"horizon_sec": horizon, "best_evaluated_S": winner["S"],
+                                       "best_orbit_mse": sample["orbit_mse"], "best_is_probe_edge": winner["S"] in (min(scales), max(scales)),
+                                       "candidate_cost_spread_m2": max(sample["orbit_mse"] for _, sample in available)-min(sample["orbit_mse"] for _, sample in available),
+                                       "S1_direct_vs_one_second_split_endpoint_difference_m": split_difference})
+                    if settings.get("evaluate_one_second_teachers", True):
+                        search = {**c["search"], "horizon_sec": horizon, "rho_ref": c.get("rho_ref", 1e-12)}
+                        if search.get("continuation") == "policy":
+                            raise ValueError("initial response sensitivity requires a fixed continuation; policy checkpoint not trained yet")
+                        label, endpoint, record = teacher_step(sim, t, initial.copy(), 1.0,
+                            lambda now: reference[int(now)].copy(), search, end_time=last)
+                        teacher_probes.append({"horizon_sec": horizon, "selected_S": label,
+                                               "one_second_endpoint_si": endpoint.tolist(), "record": record})
+                report["probes"].append({"case_id": case["id"], "split": "train", "t_TCG": t,
+                                         "initial_state_si": initial.tolist(), "fixed_S_candidates": candidates,
+                                         "summary_by_horizon": by_horizon, "one_second_teacher_probes": teacher_probes})
+            for role, session in (("prediction", sim), ("reference", ref_sim)):
+                report["performance"].append({"case_id": case["id"], "role": role, "native_calls": session.calls,
+                                               "request_seconds": session.request_seconds,
+                                               "mean_request_seconds": session.request_seconds/session.calls if session.calls else None,
+                                               "manifests": session.manifests})
+    report["wall_seconds"] = time.perf_counter()-start_wall
+    report["proposal"] = recommend(report, c["search"])
+    report["note"] = "Fixed-S response and one-second-action teachers are distinct. No test cases used; no automatic configuration changes."
+    if output is not None:
+        write_json(output, report)
+    return report

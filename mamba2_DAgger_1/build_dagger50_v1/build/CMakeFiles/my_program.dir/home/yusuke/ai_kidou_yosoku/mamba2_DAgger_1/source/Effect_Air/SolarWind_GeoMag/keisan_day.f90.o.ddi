@@ -1,0 +1,20 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/source/Effect_Air/SolarWind_GeoMag/keisan_day.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/mod_keisan_day.mod",
+					"is-interface" : true,
+					"logical-name" : "mod_keisan_day.mod"
+				}
+			],
+			"requires" : []
+		}
+	],
+	"version" : 0
+}

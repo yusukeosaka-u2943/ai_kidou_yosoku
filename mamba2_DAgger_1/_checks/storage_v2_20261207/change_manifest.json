@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-07",
+  "target": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1",
+  "baseline_description": "active code hashes plus preserved root documents; pre-existing historical implementation_notes excluded",
+  "changed_files": [
+    {
+      "path": "API_CONTRACT.md",
+      "status": "modified",
+      "sha256": "fd35a08f539bad9f8b66e015948a300bfd88ab570ab49d95af2b61e8860458d6",
+      "before_sha256": "1320896d100fd5e9f73ed47d0661286d9703e3096210a31afcff9f12d83a819e"
+    },
+    {
+      "path": "CAPACITY.md",
+      "status": "modified",
+      "sha256": "7eeb6fe84e835e2de362de0ce0779892844032f899861f2262c831f069fc2de7",
+      "before_sha256": "2b378611bad5be73ead36c833b8b21d3ed2b54efd6a574e6bbf215f517800834"
+    },
+    {
+      "path": "CHANGES_50S.md",
+      "status": "modified",
+      "sha256": "25cf758c6ce9f105d6ed2d08a929aff3ef3ea05d812de91ef49679ab5bd996d0",
+      "before_sha256": "92c72aad07dd88839e83815746eca889b186667a5e8e83f3073b9422f3210fed"
+    },
+    {
+      "path": "CHECK_RESULTS.md",
+      "status": "modified",
+      "sha256": "3677b8780b50d138fa5401ed5af5660f27c89c5e21669e999fd235ae452acc17",
+      "before_sha256": "4f703f3af7e823015bfc3fd4e3cfcc31f98f29dbc1cfa5e71f5f0d5d32dd528f"
+    },
+    {
+      "path": "README.md",
+      "status": "modified",
+      "sha256": "d139ae81833cb0a32a536e3653863b55f04990cc9f7d955f56fe38f37e35d633",
+      "before_sha256": "6e42eb3cce8bec07c84a0cfb353e3fa57f2ff386a3a907bfcc66bcec32aad819"
+    },
+    {
+      "path": "RUN_LATER.md",
+      "status": "modified",
+      "sha256": "b229fad798da195a9e9439e6cb34a0d60e975bc83a7e1560419fe9bd3a4f1868",
+      "before_sha256": "0118d06d5527682c6830f52b0f2fbeb61d117c882f4a3e376757bcb00c327b85"
+    },
+    {
+      "path": "STORAGE_V2_CONTRACT.md",
+      "status": "added",
+      "sha256": "53c5cdac3b283eda371c77d29c8a5b1b355676280bcc9209b5eec1164939b23a",
+      "before_sha256": null
+    },
+    {
+      "path": "STORAGE_V2_GUIDE.md",
+      "status": "added",
+      "sha256": "f1d4a6c1fd87c205b839ea42fa846162bc71b3a7e1b10dc3e64391a528c80bc8",
+      "before_sha256": null
+    },
+    {
+      "path": "STORAGE_V2_REPORT.md",
+      "status": "added",
+      "sha256": "5af381d9b2ef84e41613bcc475f83524520c4cba25ddea907572315d13a8e862",
+      "before_sha256": null
+    },
+    {
+      "path": "configs/loss_A_template.json",
+      "status": "modified",
+      "sha256": "01ff88dc24df3db6c5243a91e3434fe497da9aab411ddac2e5cfef5d23c25bb4",
+      "before_sha256": "47f89fcd5b834499464fc68ba61ed1ba1141adef79d799e555f3374d241d55be"
+    },
+    {
+      "path": "configs/mock_unit.json",
+      "status": "modified",
+      "sha256": "c7463b63e64ba44d8426156fa9ca7d14dcd9601a33007e8e37936c0837515b5f",
+      "before_sha256": "646484316d6871ad1fe8d33067be4b4d475b3f1d940619e507afeecbc8127c9b"
+    },
+    {
+      "path": "configs/production_50s.json",
+      "status": "modified",
+      "sha256": "a6c5e32e94de7769212aca85a01cbb3528754fff7a9a88b4d363b2ac51286fe4",
+      "before_sha256": "97773e0674e0033d8f53949548d25c92b16a164e02e5801ffa3d4f75cb9194e0"
+    },
+    {
+      "path": "implementation_notes/storage01.md",
+      "status": "added",
+      "sha256": "cabb8f6c5b87908a6fb619fb851afb0937ab9c5e5db2d85b25a8689098cb0d40",
+      "before_sha256": null
+    },
+    {
+      "path": "implementation_notes/storage02.md",
+      "status": "added",
+      "sha256": "9dfe8a1b15827942a1398769a4f98b2699eb4a12ea27a2f0aa92bcd1d78b6ed2",
+      "before_sha256": null
+    },
+    {
+      "path": "implementation_notes/storage03.md",
+      "status": "added",
+      "sha256": "e1406e2627eff8e11091ed54f55a0e3a2c1dff693b3fc11ddc001ec17139335d",
+      "before_sha256": null
+    },
+    {
+      "path": "implementation_notes/storage04.md",
+      "status": "added",
+      "sha256": "9cbc698a200e7d2c499e6a936cb4ad83724070881c9d37df8e861a753c24f65a",
+      "before_sha256": null
+    },
+    {
+      "path": "orbit_policy/__init__.py",
+      "status": "modified",
+      "sha256": "2d1e4849bf0a5aaba66a6917fd8101f416ee5e3bbb04344d24053271c5c4a747",
+      "before_sha256": "8c3d8f1eb7b418f8d4ec014c16129f05f65b3c019ef1e2513589c2bffae01310"
+    },
+    {
+      "path": "orbit_policy/__main__.py",
+      "status": "modified",
+      "sha256": "061be01a743d424146c77ca6a5a05288a92e0707072744a6506b4f859327a818",
+      "before_sha256": "071d8c25372df6efb8351b804de242f54391bfe3e5801df957bca49abff16388"
+    },
+    {
+      "path": "orbit_policy/artifacts.py",
+      "status": "added",
+      "sha256": "8d4a70a95dac0dab2b28099756622e6eec67ccc09a86648f97dcad37307c6865",
+      "before_sha256": null
+    },
+    {
+      "path": "orbit_policy/blocks.py",
+      "status": "added",
+      "sha256": "2a1023942f9b471d7a3523edece7a9c5607f2f027b0bed2ae5b597318f66ec51",
+      "before_sha256": null
+    },
+    {
+      "path": "orbit_policy/capacity.py",
+      "status": "modified",
+      "sha256": "c557a3d0c61b3f2ac927d3e71f14a5a2976c0e5c9d9fa5d4c314823ae713bfa5",
+      "before_sha256": "37846d68c552b18cc618c4bc9025b1ed6abeddcad7e676a9da5879d4a7a182ae"
+    },
+    {
+      "path": "orbit_policy/cases.py",
+      "status": "modified",
+      "sha256": "9c94897112f5b3672f4ebc6ceed0ff9a96c03e49f44d910fd87f1f36714083ef",
+      "before_sha256": "c96d02e48350197bd09d397594ae4b03aef15e8c853113b52c5fbae62df4756d"
+    },
+    {
+      "path": "orbit_policy/checkpoints.py",
+      "status": "added",
+      "sha256": "dbb5329ca57e52c526b265a495cbdd32564c92c8b8fd3610fc840abe5a3e8f9e",
+      "before_sha256": null
+    },
+    {
+      "path": "orbit_policy/collection.py",
+      "status": "modified",
+      "sha256": "a443d5b8791ce6da2823fd604d56f76cbfade7b56a81975c978d0441f8fdad8f",
+      "before_sha256": "9470db9c58eb6ba422a3c56caa6a8dd61605709e2982f00b3fbc04a6ceb1ec97"
+    },
+    {
+      "path": "orbit_policy/config.py",
+      "status": "modified",
+      "sha256": "478845a169ef4618b23edea7784659d5b24a0556b42ab4cf331c960baf70f8b3",
+      "before_sha256": "f24ffd304b16a13346dd5e91f879499fc40cfec736f11f98e7cdf33dd5218b3c"
+    },
+    {
+      "path": "orbit_policy/datasets.py",
+      "status": "modified",
+      "sha256": "fcf72877be0ef82806b222e199f8f3116b54802aa749e76a94b30bbe3e85de8a",
+      "before_sha256": "1a2f69627314a172819e0183a2a9e8af1ed07dbdc5b8ff3aefb27ae6aefd1bdf"
+    },
+    {
+      "path": "orbit_policy/evaluation.py",
+      "status": "modified",
+      "sha256": "7a526e31d927767d960d4def900ed1096c1cc226dd1986e8d88910ac8950087b",
+      "before_sha256": "a338515ca5f9148d4e07796bca1aace55f6cd48ba22e6d8f053d58d043e6208c"
+    },
+    {
+      "path": "orbit_policy/features.py",
+      "status": "modified",
+      "sha256": "12d66451f4b5ca514f8e6de47e5ac873e6fbd9ad1efbff577d01437fedb4c4fe",
+      "before_sha256": "85df88e6cf43a038416be125403fc39f0c036747a8789abba0248d63226141bf"
+    },
+    {
+      "path": "orbit_policy/io.py",
+      "status": "modified",
+      "sha256": "71889488cdaaef2b60da0c6feba7a079c2b75c08292d20238da1a850f9b74e3b",
+      "before_sha256": "fd101f219896099cc065787115ff5a14284842201d6374e4d28271398de6e7bc"
+    },
+    {
+      "path": "orbit_policy/ml.py",
+      "status": "modified",
+      "sha256": "a0f45be429c6fc6430dd6f3b28949b22e7494ff821678e268a70285b7e1ed805",
+      "before_sha256": "4622a73e8c9b1b6312d8d8cfa0c436fd8a0052a839781d0c7adb909752b39dd6"
+    },
+    {
+      "path": "orbit_policy/pipeline.py",
+      "status": "modified",
+      "sha256": "cb5358ff1703bf41cbc601961d401cdf05920184769a8db8e4cc6a457490e132",
+      "before_sha256": "d25f6db389365ac3a76ed5e5a1c59dae2c5ef793777fe518c150d1b94921938a"
+    },
+    {
+      "path": "orbit_policy/reference_store.py",
+      "status": "added",
+      "sha256": "a83a47a4ce9121f271766cab3bc043c3527c65b19eb8f56d17d656814e5346c7",
+      "before_sha256": null
+    },
+    {
+      "path": "orbit_policy/rollout.py",
+      "status": "modified",
+      "sha256": "6f52528692d6d68df41e27c9b9777d4ab9ea8bad4fa291e18fa59e4c6ea23c37",
+      "before_sha256": "33468773df7fcb8c088f13e05b2ecf5cfd2acac2a11c86c3e6e98b727f5687e0"
+    },
+    {
+      "path": "orbit_policy/storage.py",
+      "status": "modified",
+      "sha256": "3a2fa3de2ef1ecbd98c925a584a79baacc239055105478da95f312a1c03c9ccd",
+      "before_sha256": "0bc5772f2e9ad04a905bccef18388080d302067298e8a6b074a4be925b9acb14"
+    },
+    {
+      "path": "orbit_policy/storage_audit.py",
+      "status": "added",
+      "sha256": "695d9aa0e84bc2e36942800e79c061605362f5224c09de0a8ab17edfe480d6b3",
+      "before_sha256": null
+    },
+    {
+      "path": "orbit_policy/storage_cli.py",
+      "status": "added",
+      "sha256": "701e01158bac7e5a9e2e83fdbdf44daf143b054e540d126c145ecb7c6968b524",
+      "before_sha256": null
+    },
+    {
+      "path": "orbit_policy/verify_saved.py",
+      "status": "modified",
+      "sha256": "b51ea5284c88a474e1a502a4342e43ac31bc4cceabd96bbf97526d50ed90bfb1",
+      "before_sha256": "37345fa293d99023325c18c09f4ee1e05270c07b1ebf700bb645b738d5641589"
+    },
+    {
+      "path": "scripts/estimate_capacity.py",
+      "status": "modified",
+      "sha256": "90c3f842f4a8f302620748ae83e7b55abcf9e5609c5e5215e684bdebf496e2a0",
+      "before_sha256": "4d966b58613cc79994597a6f09e520b873631515bdea66ded1edf8328d0a5fd3"
+    },
+    {
+      "path": "tests/units/conftest.py",
+      "status": "modified",
+      "sha256": "bd5c377e6d11717949a719b1d7e09694474f3b4d073947ba2f59ac1c41374fa5",
+      "before_sha256": "c4270af9a4c77619a334e3ea39e5177e60801b8bb30d946b4746866496478d80"
+    },
+    {
+      "path": "tests/units/test_blocks_v2.py",
+      "status": "added",
+      "sha256": "90e435475c1d06b4dd35f67ae1803add4fadc22b952f8673b30987739fdae796",
+      "before_sha256": null
+    },
+    {
+      "path": "tests/units/test_checkpoints_v2.py",
+      "status": "added",
+      "sha256": "76acdb28df2a8469a906db20b12c3a52d6e46177504c35d5f2426ad8b35bc9c7",
+      "before_sha256": null
+    },
+    {
+      "path": "tests/units/test_collection.py",
+      "status": "modified",
+      "sha256": "7008fcfa442629693e30a3c4f3d124431c6b561eba5e425832885426be101f85",
+      "before_sha256": "9ea199fbd2f7f2a81aa68bde2381bb3e845de5f7b5818950a05e1910dbb15ead"
+    },
+    {
+      "path": "tests/units/test_contracts.py",
+      "status": "modified",
+      "sha256": "e3a7c17bd846ec8fe1b51638c770f4a0f56f2c15fb22be1f3b233e79c3aeb666",
+      "before_sha256": "ed21ffd40915f6686927472947fd9e6151817ba2f04c5fbaaf51fe94d4b7acf0"
+    },
+    {
+      "path": "tests/units/test_evaluation.py",
+      "status": "modified",
+      "sha256": "26aa6422b47cdd10c8b938283bcba16f9e2cdc9d4439659795cfe6aec4ce412f",
+      "before_sha256": "bba95b2c3f0a21dc413a7daf1ba561b1f76f1e793227e74b77421a45e38c2b54"
+    },
+    {
+      "path": "tests/units/test_shared_storage.py",
+      "status": "added",
+      "sha256": "ccd149bbbd4f34f4e50fe808933aae547b905227bc8e4068104e67ba1c360e7f",
+      "before_sha256": null
+    },
+    {
+      "path": "tests/units/test_storage_audit.py",
+      "status": "added",
+      "sha256": "57ad984f911181e8498d49d06dc136356e090c593218a3588ced4b3d09165b49",
+      "before_sha256": null
+    },
+    {
+      "path": "tests/units/test_storage_integration.py",
+      "status": "added",
+      "sha256": "0e76bfc88f98ccf6a0d64fbfae880eb60edd743ad86c8ea4de35cbb2277d06f0",
+      "before_sha256": null
+    }
+  ],
+  "reference_project_edited": false,
+  "real_data_operations": false
+}

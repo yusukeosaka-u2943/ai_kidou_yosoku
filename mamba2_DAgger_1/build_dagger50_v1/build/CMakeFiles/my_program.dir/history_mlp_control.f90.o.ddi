@@ -1,0 +1,20 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/history_mlp_control.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/history_mlp_control.mod",
+					"is-interface" : true,
+					"logical-name" : "history_mlp_control.mod"
+				}
+			],
+			"requires" : []
+		}
+	],
+	"version" : 0
+}

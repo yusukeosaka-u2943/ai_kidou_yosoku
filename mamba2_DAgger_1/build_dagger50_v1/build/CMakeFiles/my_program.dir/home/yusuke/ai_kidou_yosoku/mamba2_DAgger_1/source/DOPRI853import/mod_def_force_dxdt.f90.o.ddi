@@ -1,0 +1,58 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/source/DOPRI853import/mod_def_force_dxdt.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/def_force_dxdt_gcrf_tcg.mod",
+					"is-interface" : true,
+					"logical-name" : "def_force_dxdt_gcrf_tcg.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "calc_chouseki_kotai_kyoku.mod"
+				},
+				{
+					"logical-name" : "dop853_module.mod"
+				},
+				{
+					"logical-name" : "global_data_dopri853.mod"
+				},
+				{
+					"logical-name" : "hosei_ippansoutairon.mod"
+				},
+				{
+					"logical-name" : "keisan_doutekihosei_cnmsnm.mod"
+				},
+				{
+					"logical-name" : "mod_albedo_force.mod"
+				},
+				{
+					"logical-name" : "mod_sub_force_earthgravity_wind_gcrf_tcg.mod"
+				},
+				{
+					"logical-name" : "spice_interfaces.mod"
+				},
+				{
+					"logical-name" : "starsgravity_calc.mod"
+				},
+				{
+					"logical-name" : "sub_mat_gcrftcg_to_itrftt.mod"
+				},
+				{
+					"logical-name" : "taiyou_fukusya_atsuryoku.mod"
+				},
+				{
+					"logical-name" : "teisuu_eg.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

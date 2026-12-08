@@ -1,0 +1,19 @@
+{
+  "reference_unchanged_files": 63,
+  "physical_sources_unchanged": 297,
+  "protected_math_modules_unchanged": [
+    "losses.py",
+    "models.py",
+    "search.py",
+    "teacher.py",
+    "native.py",
+    "space_weather.py",
+    "central_drag.py",
+    "timing.py"
+  ],
+  "reference_runs_preserved": [
+    "production_64_position_fd_19_v3",
+    "smoke_position_fd_19_h3"
+  ],
+  "no_production_run_or_build": true
+}

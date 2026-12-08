@@ -1,0 +1,28 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/source/Effect_Air/mod_sub_convert_UT1_to_yeardaysec.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/mod_sub_convert_ut1_to_yeardaysec.mod",
+					"is-interface" : true,
+					"logical-name" : "mod_sub_convert_ut1_to_yeardaysec.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "mod_keisan_day.mod"
+				},
+				{
+					"logical-name" : "mod_sofa.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

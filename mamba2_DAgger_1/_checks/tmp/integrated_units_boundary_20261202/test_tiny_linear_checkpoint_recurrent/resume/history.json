@@ -1,0 +1,17 @@
+[
+  {
+    "epoch": 1,
+    "train_S_regression_loss": 0.5519483834505081,
+    "validation_position_rmse_m": 1.0
+  },
+  {
+    "epoch": 2,
+    "train_S_regression_loss": 0.31372591051331256,
+    "validation_position_rmse_m": 2.0
+  },
+  {
+    "epoch": 3,
+    "train_S_regression_loss": 0.17280966136604548,
+    "validation_position_rmse_m": 3.0
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "interval_count": 3,
+  "negative_count": 1,
+  "zero_count": 1,
+  "positive_count": 1,
+  "nonfinite_count": 0,
+  "sum_S": 0.0,
+  "sum_squared_S": null,
+  "minimum_S": -1e+200,
+  "maximum_S": 1e+200,
+  "sum_S_overflow": false,
+  "sum_squared_S_overflow": true,
+  "negative_fraction": 0.3333333333333333,
+  "zero_fraction": 0.3333333333333333,
+  "positive_fraction": 0.3333333333333333
+}

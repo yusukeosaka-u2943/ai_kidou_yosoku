@@ -1,0 +1,68 @@
+"""Real-Fortran signed constant-S dense replay and process-restart checks."""
+import argparse
+from pathlib import Path
+
+import numpy as np
+
+from .config import load_config
+from .io import read_json, write_json
+from .native import NativeSession, protected_snapshot
+
+
+def verify(config, output):
+    output = Path(output).resolve()
+    output.mkdir(parents=True, exist_ok=False)
+    before = protected_snapshot(config)
+    write_json(output / "protected.before.json", before)
+    case = {"id": "sampled_signed_20261110", "split": "train", "patch": {}}
+    report = dict(backend="real_Fortran", passed=False, probes=[], checks={})
+    try:
+        with NativeSession(config["native"], case, output / "work") as sim:
+            if not sim.supports_sampled:
+                raise ValueError("explicit sampled native build required")
+            initial = sim.propagate(0, 60, sim.initial_state, 1.)
+            results = {}
+            for S in (-1., 0., 2.):
+                state, rows = initial.copy(), []
+                for t in range(60, 90):
+                    state = sim.propagate(t, t+1, state, S)
+                    rows.append(state.copy())
+                sampled = sim.propagate_sampled(60, 90, initial, S)
+                difference = float(np.linalg.norm(sampled[:, :3]-np.asarray(rows)[:, :3], axis=1).max())
+                assert difference < 1e-4
+                assert sim.last_audit["applied_S"] == S
+                assert sim.last_audit["effective_density"] == S*sim.last_audit["raw_density"]
+                results[S] = sampled
+                report["probes"].append(dict(S=S, max_position_difference_m=difference,
+                                            audit=dict(sim.last_audit)))
+                write_json(output / f"trajectory_S_{S}.json", dict(one_second=rows, dense=sampled))
+            for S in (2., 0., -1.):
+                np.testing.assert_array_equal(results[S], sim.propagate_sampled(60, 90, initial, S))
+            report["checks"]["reversed_signed_blocks_bitwise_replay"] = True
+        with NativeSession(config["native"], case, output / "work") as restarted:
+            np.testing.assert_array_equal(results[-1.], restarted.propagate_sampled(60, 90, initial, -1.))
+            report["checks"]["explicit_state_new_process_bitwise_replay"] = True
+        report["passed"] = True
+    finally:
+        after = protected_snapshot(config)
+        changed = sorted(key for key in set(before) | set(after) if before.get(key) != after.get(key))
+        report.update(protected_file_count=len(before), protected_changed_files=changed)
+        report["passed"] = report["passed"] and not changed
+        write_json(output / "sampled_verification.json", report)
+        write_json(output / "protected.after.json", after)
+    if not report["passed"]:
+        raise AssertionError("sampled native validation failed")
+    print(report)
+    return report
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--config", type=Path, required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    verify(load_config(args.config), args.output)
+
+
+if __name__ == "__main__":
+    main()

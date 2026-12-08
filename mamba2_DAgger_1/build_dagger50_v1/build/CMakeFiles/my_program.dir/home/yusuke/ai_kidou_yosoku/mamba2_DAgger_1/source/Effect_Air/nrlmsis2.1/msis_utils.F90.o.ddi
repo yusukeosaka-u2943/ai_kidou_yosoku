@@ -1,0 +1,25 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/source/Effect_Air/nrlmsis2.1/msis_utils.F90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/msis_utils.mod",
+					"is-interface" : true,
+					"logical-name" : "msis_utils.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "msis_constants.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}
