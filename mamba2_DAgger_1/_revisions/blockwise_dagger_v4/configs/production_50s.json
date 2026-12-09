@@ -1,0 +1,194 @@
+{
+  "schema": "orbit-policy-dagger-blockwise2000-6000s-step50-mixed-v4",
+  "experiment_profile": "central_drag_teacher50_v1",
+  "backend": "fortran",
+  "smoke_test": false,
+  "duration_sec": 6000,
+  "warmup_sec": 0,
+  "update_interval_sec": 50,
+  "feature_interval_sec": 50,
+  "position_sample_interval_sec": 1,
+  "history_points": 60,
+  "history_startup": "repeat_initial_v1",
+  "initial_scale": 1.0,
+  "rho_ref": 1e-12,
+  "output_dir": "/mnt/raid5data/ai_kidou_yosoku/mamba2_DAgger_1/blockwise_dagger_v4/runs/production_200000_100_100_blockwise",
+  "native": {
+    "repo": "../source",
+    "data_dir": "/home/yusuke/ai_kidou_yosoku/mamba2_2/runtime_data",
+    "template": "../input/template_central_drag.inp",
+    "executable": "/mnt/raid5data/ai_kidou_yosoku/mamba2_DAgger_1/blockwise_dagger_v4/build/native50/build/my_program",
+    "brief_executable": "/mnt/raid5data/ai_kidou_yosoku/mamba2_DAgger_1/blockwise_dagger_v4/build/native50/build/brief",
+    "build_manifest": "/mnt/raid5data/ai_kidou_yosoku/mamba2_DAgger_1/blockwise_dagger_v4/build/native50/build_manifest.json",
+    "timeout_sec": 180,
+    "sampled_propagation": true,
+    "required_force_flags": {
+      "use_chikyuu_jyuuryoku": false,
+      "use_doutekihosei_CnmSnm": false,
+      "Sun_G_onoff": false,
+      "Moon_G_onoff": false,
+      "Mercury_G_onoff": false,
+      "Venus_G_onoff": false,
+      "Mars_G_onoff": false,
+      "Jupiter_G_onoff": false,
+      "Saturn_G_onoff": false,
+      "use_taiyoufukusya": false,
+      "use_chikyuu_albedo": false,
+      "use_chikyuu_netsuhousya": false,
+      "use_ippansoutairon": false,
+      "use_kuukiteikou": true,
+      "use_dtm_density_scale": true
+    }
+  },
+  "space_weather": {
+    "policy": "dtm_observed_interp_ap_interp_daily_Ap",
+    "confirmed": true,
+    "information_regime": "historical_reanalysis"
+  },
+  "random": {
+    "period_start": "2015-03-01T00:00:00+00:00",
+    "period_end": "2026-03-01T00:00:00+00:00",
+    "earth_radius_km": 6378.137,
+    "orbit_seed": 20261105,
+    "epoch_seed": 20261106,
+    "split_seed": 20261107,
+    "case_id_prefix": "case50_",
+    "split_counts": {
+      "train": 200000,
+      "validation": 100,
+      "test": 100
+    },
+    "elements": {
+      "a_km": [
+        6778.137,
+        6978.137
+      ],
+      "rishin_e": [
+        0.0,
+        0.015
+      ],
+      "i_rad": [
+        0.0,
+        3.141592653589793
+      ],
+      "LargeOmega_rad": [
+        0.0,
+        6.283185307179586
+      ],
+      "small_omega_rad": [
+        0.0,
+        6.283185307179586
+      ],
+      "heikin_M0_rad": [
+        0.0,
+        6.283185307179586
+      ]
+    }
+  },
+  "case_store": {
+    "batch_size": 1000
+  },
+  "collection_resource_identity": null,
+  "search": {
+    "candidate_budget": 41,
+    "initial_step": 1.0,
+    "expansion_factor": 2.0,
+    "max_expansions": 8,
+    "scale_tol": 0.001,
+    "cost_rtol": 1e-06,
+    "cost_atol": 0.0,
+    "flat_rtol": 1e-10,
+    "flat_atol": 0.0,
+    "min_local_evaluations": 3,
+    "horizon_sec": 50,
+    "sample_interval_sec": 1,
+    "algorithm": "brent_unbounded_v1"
+  },
+  "loss": {
+    "mode": "mixed_position_teacher_surrogate_v1",
+    "parameter_status": "provisional_user_confirmed_2026_12_08",
+    "s_loss": "mse",
+    "s_scale": 1.0,
+    "position_scale_m": 1000.0,
+    "alpha_e0_m": 1000.0,
+    "alpha_formula": "e2_over_e2_plus_e0sq_detached",
+    "position_loss": "interval_mean_squared_distance",
+    "position_surrogate": "pchip_search_response_v1",
+    "surrogate_out_of_support": "error",
+    "response_schema": "position-mse-pchip-v1",
+    "reject_failed_teacher": true,
+    "allow_budget_limited_teacher": true
+  },
+  "model": {
+    "kinds": [
+      "mamba2"
+    ],
+    "backend": "official",
+    "device": "cuda",
+    "d_model": 32,
+    "layers": 2,
+    "expand": 2,
+    "headdim": 16,
+    "d_state": 16,
+    "d_conv": 4,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "epochs": 100,
+    "patience": 10,
+    "min_delta": 0.0,
+    "seed": 42,
+    "threads": 1,
+    "activation": "silu",
+    "loss": "mixed_position_teacher",
+    "resume_training": true
+  },
+  "execution": {
+    "case_workers": 64,
+    "checkpoint_every_sec": 50,
+    "max_abs_scale": null,
+    "resume": true
+  },
+  "dagger": {
+    "rounds": 1,
+    "policy_kind": "mamba2",
+    "adoption": "train_only_on_policy_states"
+  },
+  "evaluation": {
+    "include_training": true,
+    "methods": [
+      "uncorrected_dtm",
+      "mamba2"
+    ],
+    "sample_interval_sec": 1,
+    "validation_metric": "position_rmse_3d_m",
+    "save_validation_traces": false
+  },
+  "storage": {
+    "schema": "orbit-artifacts-shared-nrl-v2",
+    "block_cases": 2000,
+    "archive_roots": {},
+    "cache_cases": 2,
+    "prefetch_blocks": 0,
+    "teacher_record_mode": "full",
+    "completed_checkpoint_policy": "manual",
+    "reserve_bytes": 1073741824,
+    "capacity_basis": "uncompressed_design",
+    "admission": "require_sufficient",
+    "primary_root": "/mnt/raid5data/ai_kidou_yosoku",
+    "expected_mount": "/mnt/raid5data",
+    "require_raid": true,
+    "run_id": "production_200000_100_100_blockwise"
+  },
+  "blockwise": {
+    "enabled": true,
+    "block_cases": 2000,
+    "carry_optimizer": true,
+    "normalization": "first_block_initial_train_frozen",
+    "replay_previous_blocks": false,
+    "final_cumulative_training": false,
+    "handoff": "previous_block_post_dagger_best",
+    "dagger_scope": "current_block_only",
+    "evaluation_policy": "last_block_post_dagger_best"
+  }
+}

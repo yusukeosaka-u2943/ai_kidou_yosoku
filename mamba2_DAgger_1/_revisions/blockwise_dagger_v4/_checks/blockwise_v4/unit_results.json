@@ -1,0 +1,14 @@
+{
+  "tests": 87,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "console_elapsed_sec": 0.63,
+  "by_file": {
+    "test_parent_v4": 13,
+    "test_block_data_v4": 24,
+    "test_block_training_v4": 22,
+    "test_blockwise_v4": 15,
+    "test_independent_v4": 13
+  }
+}

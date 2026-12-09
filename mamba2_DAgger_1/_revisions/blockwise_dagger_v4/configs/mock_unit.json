@@ -1,0 +1,80 @@
+{
+  "schema": "orbit-policy-dagger-blockwise2000-6000s-step50-mixed-v4",
+  "experiment_profile": "central_drag_teacher50_v1",
+  "backend": "mock",
+  "smoke_test": true,
+  "duration_sec": 100,
+  "output_dir": "../_checks/tmp/mock_v4",
+  "random": {
+    "split_counts": {
+      "train": 2,
+      "validation": 1,
+      "test": 1
+    },
+    "case_id_prefix": "fixture50_"
+  },
+  "execution": {
+    "case_workers": 1,
+    "checkpoint_every_sec": 50
+  },
+  "case_store": {
+    "batch_size": 2
+  },
+  "model": {
+    "backend": "reference",
+    "device": "cpu",
+    "loss": "mixed_position_teacher"
+  },
+  "storage": {
+    "schema": "orbit-artifacts-shared-nrl-v2",
+    "block_cases": 2000,
+    "archive_roots": {},
+    "cache_cases": 2,
+    "prefetch_blocks": 0,
+    "teacher_record_mode": "full",
+    "completed_checkpoint_policy": "manual",
+    "reserve_bytes": 1073741824,
+    "capacity_basis": "uncompressed_design",
+    "admission": "require_sufficient",
+    "primary_root": "/mnt/raid5data/ai_kidou_yosoku",
+    "expected_mount": "/mnt/raid5data",
+    "require_raid": false,
+    "run_id": "production_200000_100_100_blockwise"
+  },
+  "native": {
+    "sampled_propagation": true,
+    "data_dir": "/home/yusuke/ai_kidou_yosoku/mamba2_2/runtime_data",
+    "executable": "/mnt/raid5data/ai_kidou_yosoku/mamba2_DAgger_1/blockwise_dagger_v4/build/native50/build/my_program",
+    "brief_executable": "/mnt/raid5data/ai_kidou_yosoku/mamba2_DAgger_1/blockwise_dagger_v4/build/native50/build/brief",
+    "build_manifest": "/mnt/raid5data/ai_kidou_yosoku/mamba2_DAgger_1/blockwise_dagger_v4/build/native50/build_manifest.json"
+  },
+  "search": {
+    "algorithm": "brent_unbounded_v1"
+  },
+  "loss": {
+    "mode": "mixed_position_teacher_surrogate_v1",
+    "parameter_status": "provisional_user_confirmed_2026_12_08",
+    "s_loss": "mse",
+    "s_scale": 1.0,
+    "position_scale_m": 1000.0,
+    "alpha_e0_m": 1000.0,
+    "alpha_formula": "e2_over_e2_plus_e0sq_detached",
+    "position_loss": "interval_mean_squared_distance",
+    "position_surrogate": "pchip_search_response_v1",
+    "surrogate_out_of_support": "error",
+    "response_schema": "position-mse-pchip-v1",
+    "reject_failed_teacher": true,
+    "allow_budget_limited_teacher": true
+  },
+  "blockwise": {
+    "enabled": true,
+    "block_cases": 2000,
+    "carry_optimizer": true,
+    "normalization": "first_block_initial_train_frozen",
+    "replay_previous_blocks": false,
+    "final_cumulative_training": false,
+    "handoff": "previous_block_post_dagger_best",
+    "dagger_scope": "current_block_only",
+    "evaluation_policy": "last_block_post_dagger_best"
+  }
+}

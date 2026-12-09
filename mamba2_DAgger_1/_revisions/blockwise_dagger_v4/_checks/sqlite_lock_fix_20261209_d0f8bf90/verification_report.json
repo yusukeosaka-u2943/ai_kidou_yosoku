@@ -1,0 +1,609 @@
+{
+  "scope": "SQLite contention correction only; blockwise_dagger_v4",
+  "modified_sources": [
+    "orbit_policy/storage.py",
+    "orbit_policy/artifacts.py"
+  ],
+  "new_sources": [
+    "orbit_policy/sqlite_access.py",
+    "tests/units/test_sqlite_concurrency_fix.py"
+  ],
+  "new_unit_tests_home": {
+    "passed": 11,
+    "failed": 0,
+    "seconds": 1.29
+  },
+  "new_unit_tests_raid": {
+    "passed": 11,
+    "failed": 0,
+    "seconds": 53.29
+  },
+  "existing_selected_storage_units_after": {
+    "passed": 17,
+    "failed": 9
+  },
+  "existing_selected_storage_units_before_in_memory": {
+    "passed": 17,
+    "failed": 9
+  },
+  "existing_failures": "Identical failures before and after: seven train episode fixtures lack the current position_response schema; two Dataset fixtures lack the v4 current-block-only catalog view. No production schema validation was weakened.",
+  "raid_initial_test_setup": "First attempt could not create its base directory because the isolated _checks parent did not exist; no tests ran. Parent created and all 11 tests passed in a new isolated directory.",
+  "readonly_run_blockwise_check_exit_code": 0,
+  "real_fortran_jobs_started": false,
+  "collection_jobs_started": false,
+  "training_jobs_started": false,
+  "production_restart_performed": false,
+  "production_data": {
+    "completed_validation_episodes_read": 40,
+    "episode_checks": [
+      {
+        "case_id": "case50_005624",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_006039",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_006423",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_007830",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_008933",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_014689",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_017627",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_022083",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_027837",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_030079",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_030809",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_033601",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_036245",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_043091",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_046983",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_050071",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_064137",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_067368",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_070862",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_074189",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_074472",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_074561",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_075683",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_077463",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_080051",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_080129",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_081722",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_092067",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_094058",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_095418",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_096163",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_096455",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_098499",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_101734",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_113213",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_114490",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_114712",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_124530",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_130962",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      },
+      {
+        "case_id": "case50_134746",
+        "complete": true,
+        "state_shape": [
+          6001,
+          6
+        ],
+        "feature_shape": [
+          121,
+          19
+        ],
+        "last_time": 6000
+      }
+    ],
+    "protected_sources_unchanged": {
+      "orbit_policy/collection.py": true,
+      "orbit_policy/search.py": true,
+      "orbit_policy/teacher.py": true,
+      "orbit_policy/native.py": true,
+      "orbit_policy/losses.py": true,
+      "orbit_policy/ml.py": true,
+      "orbit_policy/features.py": true,
+      "orbit_policy/blockwise.py": true,
+      "configs/production_50s.json": true,
+      "history_mlp/native/history_mlp_server.f90": true,
+      "history_mlp/native/history_mlp_control.f90": true
+    },
+    "production_database_unchanged": {
+      "episode_catalog.sqlite3": true,
+      "artifacts.sqlite3": true
+    },
+    "quick_checks": {
+      "episode_catalog.sqlite3": "ok",
+      "artifacts.sqlite3": "ok"
+    },
+    "progress_counts": [
+      [
+        "validation",
+        0,
+        "complete",
+        40,
+        6000,
+        6000
+      ],
+      [
+        "validation",
+        0,
+        "failed",
+        24,
+        50,
+        3650
+      ]
+    ],
+    "case_store_unchanged": true,
+    "ast_checked_files": 4
+  },
+  "changed_source_sha256": {
+    "orbit_policy/storage.py": "faabbde09fb1fb6b02fae0c1bfbfd774e8a2070cc1f02bfc226a6f191501d3a7",
+    "orbit_policy/artifacts.py": "7e4b693517dde433aaaffa8b34ed13ab087fc8e9d57b93b64aa0bebf7f6d178b",
+    "orbit_policy/sqlite_access.py": "a8a7d62085fbcf1c01bb6cb1909db8bfb38bb8d9ac1b1e389e6922ff71e1771a",
+    "tests/units/test_sqlite_concurrency_fix.py": "f3b907a172f14bbba13751da41823568b7d23ecdb927bc9f1815a23bafb15823"
+  },
+  "matching_computation_processes_at_final_check": []
+}

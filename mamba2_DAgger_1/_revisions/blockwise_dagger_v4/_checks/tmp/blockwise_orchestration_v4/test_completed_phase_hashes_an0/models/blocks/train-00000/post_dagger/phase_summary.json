@@ -1,0 +1,51 @@
+{
+  "schema": "orbit-policy-dagger-blockwise2000-6000s-step50-mixed-v4",
+  "status": "complete",
+  "block_id": "train-00000",
+  "phase": "post_dagger",
+  "training_scope": {
+    "mode": "current_block_only",
+    "block_id": "train-00000",
+    "phase": "post_dagger",
+    "normalization_source_block": "train-00000",
+    "previous_block": "train-00000",
+    "previous_phase": "initial"
+  },
+  "policy_result": {
+    "mamba2": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/blockwise_orchestration_v4/test_completed_phase_hashes_an0/models/blocks/train-00000/post_dagger/mamba2/best.pt",
+    "scaler_path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/blockwise_orchestration_v4/test_completed_phase_hashes_an0/models/blocks/train-00000/post_dagger/scaler.json",
+    "models": {
+      "mamba2": {
+        "last_checkpoint_path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/blockwise_orchestration_v4/test_completed_phase_hashes_an0/models/blocks/train-00000/post_dagger/mamba2/last.pt"
+      }
+    },
+    "training_scope": {
+      "mode": "current_block_only",
+      "block_id": "train-00000",
+      "phase": "post_dagger",
+      "normalization_source_block": "train-00000",
+      "previous_block": "train-00000",
+      "previous_phase": "initial"
+    }
+  },
+  "contract_fingerprint": "cd3bab023104bad665e70cc0ae7e2c88769d0a2bb93a03fc136ebbef532fd742",
+  "source_sha256": {
+    "fixture": "source"
+  },
+  "checkpoint_sha256": {
+    "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/blockwise_orchestration_v4/test_completed_phase_hashes_an0/models/blocks/train-00000/post_dagger/mamba2/best.pt": "669e824f13618a4dcb8c5f7b6b13ccf8f6e000512ac09e78b3ed7316052e4029",
+    "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/blockwise_orchestration_v4/test_completed_phase_hashes_an0/models/blocks/train-00000/post_dagger/scaler.json": "0ea641e8d087e98083edbfbda12d166cd3654bb3e2baab991a88768f92446f3b",
+    "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/blockwise_orchestration_v4/test_completed_phase_hashes_an0/models/blocks/train-00000/post_dagger/mamba2/last.pt": "bb1d153ad5ae115bdda66ce2bc93870d24e32c7669943c86fa64e08045e05227"
+  },
+  "previous": {
+    "block_id": "train-00000",
+    "phase": "initial",
+    "checkpoint_path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/blockwise_orchestration_v4/test_completed_phase_hashes_an0/models/blocks/train-00000/initial/mamba2/best.pt",
+    "checkpoint_sha256": "669e824f13618a4dcb8c5f7b6b13ccf8f6e000512ac09e78b3ed7316052e4029",
+    "scaler_path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/blockwise_orchestration_v4/test_completed_phase_hashes_an0/models/blocks/train-00000/initial/scaler.json",
+    "scaler_sha256": "0ea641e8d087e98083edbfbda12d166cd3654bb3e2baab991a88768f92446f3b",
+    "summary_path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/blockwise_orchestration_v4/test_completed_phase_hashes_an0/models/blocks/train-00000/initial/phase_summary.json",
+    "summary_sha256": "3fab71ca4ffc35f28052240246d1a91abf891d173b63f9e3b00a2f3e08a3630f"
+  },
+  "summary_fingerprint": "bb067b5cf8b4dfdf637b2104c2ebdb80099b1e2ca1d9e35577b5133795783c4a"
+}

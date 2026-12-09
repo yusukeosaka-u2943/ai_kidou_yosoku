@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-09",
+  "source": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/brent_raid_mixed_v3",
+  "isolated_revision": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4",
+  "files": [
+    {
+      "path": "API_CONTRACT.md",
+      "status": "modified",
+      "before_sha256": "5235d6691c1f1c1e052dc9febeecfcc156edb59183e2f8eb39bff3df95e15324",
+      "sha256": "d0e0b750ed21e8caf092df1f54233fe92068bfe4afaae5761f3b76f17baacb21"
+    },
+    {
+      "path": "CAPACITY.md",
+      "status": "modified",
+      "before_sha256": "0d5459ea6904f834e7a4b919b318e22882b0ebfa75dba5b9ca1d1b9fed66b43c",
+      "sha256": "4faf693f4129f9bd12c3113d8188f11843f5f9d14fc7f193fcbaa4afc81d34d9"
+    },
+    {
+      "path": "CHANGES_50S.md",
+      "status": "modified",
+      "before_sha256": "9dca4c3350673f4efe08d025093a897ce7097c7747d0e6f249cb753f35792fc1",
+      "sha256": "eed64019762fa046cc50503cd2d3da0ff83b595ada8ca559eccb4c6f5235bde2"
+    },
+    {
+      "path": "CHECK_RESULTS.md",
+      "status": "modified",
+      "before_sha256": "0cf223a8601d7812fcaa6648e1c8b6f2e9cc87922396af0e50941f5dd3ac4a89",
+      "sha256": "d3134d2bb2b0e9cbf7cf88834a0faf36e7e1378b33a14e5140a783b5d5766af1"
+    },
+    {
+      "path": "DESIGN_LOSS_A.md",
+      "status": "modified",
+      "before_sha256": "980edf451e23100ffedf014c10308ad915819a656dc33d8b2a512d5ed31eacdb",
+      "sha256": "748d88325be845731cf996b7f6a8f8cdda03b2a076e85ff00d1720094c079efd"
+    },
+    {
+      "path": "README.md",
+      "status": "modified",
+      "before_sha256": "05c9bd8555b2f64e8c9901cc01ddb5d3d0da2c901e75286702f365103f24d931",
+      "sha256": "4ace8923adf142f657485d77d4568f0b45e667994259265a21296ce96fce2b08"
+    },
+    {
+      "path": "RUN_LATER.md",
+      "status": "modified",
+      "before_sha256": "de96851608b82e77e3621a98ac3d94bf8daba0db250d4ced710e1c7cde293d74",
+      "sha256": "29ce6bd446e7660198f196eba7834e4751ae8c221c9ff7ea9ccc454307c29962"
+    },
+    {
+      "path": "STORAGE_V2_CONTRACT.md",
+      "status": "modified",
+      "before_sha256": "6ae260c4ba6e2abaf1f9669d42a7b05c8a268b4296d60571b3025d3fe2a0c346",
+      "sha256": "6fc9e904a3ccd7d2cef37e99654d1aeff34e8641fe122a0d830d675a3259a867"
+    },
+    {
+      "path": "STORAGE_V2_GUIDE.md",
+      "status": "modified",
+      "before_sha256": "b084ce788698064308cad4e1c385a6df0aa7b9e1395ccbcafed7ff4a874e1089",
+      "sha256": "e439a9c5ff7bbcbae52d0bf3234b5464bd3b7ab568806828c486aca23ca5e0b0"
+    },
+    {
+      "path": "STORAGE_V2_REPORT.md",
+      "status": "modified",
+      "before_sha256": "c7834db56b73059a1e52efd008df2628e4a5818a421de47cc33d96791cf1e2b1",
+      "sha256": "75531605407d47c5608cba0e6c997b29e1aaa9b1930d61439283c6305d8801d5"
+    },
+    {
+      "path": "V3_CONTRACT.md",
+      "status": "modified",
+      "before_sha256": "e7a6fc46b6b2648f3448ef38721e7c3f4a226d6809ebaad235aa74a62862ebbc",
+      "sha256": "c2ff451e9a75233263144f166f10cde40f4cdee4398606bbeb05bd754085de5f"
+    },
+    {
+      "path": "V3_REPORT.md",
+      "status": "modified",
+      "before_sha256": "ecf9aa509fd0180e8bb39f12c3e4c3ba8708c224cea3671659d19c6e8a5ca79a",
+      "sha256": "8d5aa10465891e2ffabbe8fb0199f53f2c1442d73fc08346b7c330d929a91fe1"
+    },
+    {
+      "path": "V3_RUN_LATER.md",
+      "status": "modified",
+      "before_sha256": "908a770aefaff84680c5901ee41c67ac76c43acc493775c8842ca7212caddab9",
+      "sha256": "4b49389b2aab07152b106b1085158d2fdd5c1d073f305bc528ea1acc56038efe"
+    },
+    {
+      "path": "V4_CONTRACT.md",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "e15117f78ce6050e54f2a4d8ab64f2f992e16c9234e9456109cdcc0d845a761a"
+    },
+    {
+      "path": "V4_REPORT.md",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "55ab180402f3ca0550d7456bc5133315fae7e3ce68b031d2ef88d3b156ce22c6"
+    },
+    {
+      "path": "V4_RUN_LATER.md",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "27e7947dd89019caa284e02d90f4698967bf56dc9604d6b9dfc85f2c0946a24d"
+    },
+    {
+      "path": "configs/mixed_loss_template.json",
+      "status": "modified",
+      "before_sha256": "3b44a8f2d4a02760ef8f332dcde3ffa41134f278796355c0c6653cd86bfa44b8",
+      "sha256": "298f977404af45086acaaadbaca7751e8901dd388db699700629f4b5d38db9a7"
+    },
+    {
+      "path": "configs/mock_unit.json",
+      "status": "modified",
+      "before_sha256": "d8094d186415b40f4d5285cdd7aa93aa449a0c5da9aed1f61a72b907379187e9",
+      "sha256": "f711efd444f5d69e55e719d767a2e0ec2446ab27a3f5035521bbca3a406ff08d"
+    },
+    {
+      "path": "configs/production_50s.json",
+      "status": "modified",
+      "before_sha256": "26ece9992fc05e0ba4cb522d7bf13a142835a3a7f63b78d7c4b0c701304ca145",
+      "sha256": "ff3b1bafc4443af080755dcda4a72a64a59160dc467d2a2a2a1048066d2d854f"
+    },
+    {
+      "path": "implementation_notes/v4_01_block_data.md",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "5c9b7d8927b1a3abd180a285dffbdd4e64dda743040a3b51937599314191b00e"
+    },
+    {
+      "path": "implementation_notes/v4_02_block_training.md",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "aa0e409d2fd6a5403b4c3fef3be050e1bd094d8aba3ab884348c4f8291a56269"
+    },
+    {
+      "path": "implementation_notes/v4_03_orchestration.md",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "83435aa47eac7285eb98f6531ed6cd9cd7759d13a087db2652bd9cfbee741273"
+    },
+    {
+      "path": "implementation_notes/v4_04_independent.md",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "584f0e6f9224fa1eb7e60c98aff3b2cbd99f4f6089270550bcf9bbd050698bfd"
+    },
+    {
+      "path": "orbit_policy/__init__.py",
+      "status": "modified",
+      "before_sha256": "997c9da18528fd5ae2721eadfec35610a7584e9deb42b4c387ff2baba9917ffa",
+      "sha256": "87e24f9562c2fea0e3e033dbe4535cd4ba7451ca6a4659b8d74536ea0dc06124"
+    },
+    {
+      "path": "orbit_policy/__main__.py",
+      "status": "modified",
+      "before_sha256": "e6ee67a91f08a7a4b33ac2fc3eb5503ce8a5ad37a360a48b641e11242d8d1ee0",
+      "sha256": "538e440b6beae16c133086063ccf74982300d068d42d4bfd9458198ecdc25cb5"
+    },
+    {
+      "path": "orbit_policy/block_data.py",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "9712373d6c6fc3e808baf192064abf6a4987ee0667efcff2e4cd158526b1b57f"
+    },
+    {
+      "path": "orbit_policy/blockwise.py",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "fc5203a9b36d4e395cc952edb6c55d67dee0f086b36d64534b75d8e683193ecf"
+    },
+    {
+      "path": "orbit_policy/config.py",
+      "status": "modified",
+      "before_sha256": "c17f2918744b587ea606dc8a2864ca2d8a17fc339e0b49771ab3b69fa49567f6",
+      "sha256": "c11dcc39eab6b3f9de49cc1cee1050c6782ae6ddf3a1fed8a1c580cde7705ecf"
+    },
+    {
+      "path": "orbit_policy/contracts.py",
+      "status": "modified",
+      "before_sha256": "78bcc0cf4c4673277c95b68e5e6676a7b6cb1ae3587db9a4bf86254089279a99",
+      "sha256": "d8650595cf9aa46bf4f58a7231c9f7ca1be9566d9a1b14ea96f6d4680a78e689"
+    },
+    {
+      "path": "orbit_policy/datasets.py",
+      "status": "modified",
+      "before_sha256": "5e6a4d39b73ab099a66faa1b8bafbfbf6564fd3a07f30881f74d60e84356437e",
+      "sha256": "c32daebf3c9ccbf5208a1610ee73f82fa95f56000a27cea093fb542e66d3e4e2"
+    },
+    {
+      "path": "orbit_policy/ml.py",
+      "status": "modified",
+      "before_sha256": "fa5554a0dda7bd2d43ebda5db6210d2975aca5f330392e1ccac488a6c2875a1e",
+      "sha256": "22542b927a3a354ab762bb6eeb6168d5d6124c027ce40e8c16c3e634b68a82f1"
+    },
+    {
+      "path": "orbit_policy/pipeline.py",
+      "status": "modified",
+      "before_sha256": "27a2270d46dfb73fa0951c4d08d0cbd838ec85c2c688aa2579e68e4b72d4cd55",
+      "sha256": "a9b771d0b96f08d503a02f91ae2328a43ce436bed902504a72ec0a96aef09ac5"
+    },
+    {
+      "path": "scripts/run_blockwise.sh",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "aa024c7c76ff2250e17d04d676b6b05e1afc109d62ff2aa242593e554e7f617f"
+    },
+    {
+      "path": "scripts/run_brent_raid.sh",
+      "status": "modified",
+      "before_sha256": "38f432195eafd8b2b9e3d6018ad2974d1e7ce695b393f19824f4a04d7a509a78",
+      "sha256": "cad5ed87c434ef0d7740a9dd9d5d027679e205b74725f882da729ea93ef010f8"
+    },
+    {
+      "path": "tests/units/test_block_data_v4.py",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "f38fd9a255dea2eec794904ef1ea4cf747a0e5c1b4a6cc470f746fa40c3bab7f"
+    },
+    {
+      "path": "tests/units/test_block_training_v4.py",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "122c880e6e22d431ff2748fa288985bb21051e7d654477d98155473ca3867074"
+    },
+    {
+      "path": "tests/units/test_blockwise_v4.py",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "623e6a572dd71d7d059e1373ab725893dbbf6cd763113a1e02abeb89c3db029c"
+    },
+    {
+      "path": "tests/units/test_independent_v4.py",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "15948e37a0557eb264cb9940afdc32409f6f84b547fe40dc0f8597d73be9d2e8"
+    },
+    {
+      "path": "tests/units/test_parent_v4.py",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "6ba2bdc79e4aee0b12688dbdd0bafe3a6d08f6d39f56536d9c9acccf3e9c70bd"
+    }
+  ],
+  "real_data_operations": false
+}

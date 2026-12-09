@@ -1,0 +1,29 @@
+{
+  "schema": "orbit-policy-dagger-blockwise2000-6000s-step50-mixed-v4",
+  "loss": {
+    "mode": "mixed_position_teacher_surrogate_v1",
+    "parameter_status": "provisional_user_confirmed_2026_12_08",
+    "s_loss": "mse",
+    "s_scale": 1.0,
+    "position_scale_m": 1000.0,
+    "alpha_e0_m": 1000.0,
+    "alpha_formula": "e2_over_e2_plus_e0sq_detached",
+    "position_loss": "interval_mean_squared_distance",
+    "position_surrogate": "pchip_search_response_v1",
+    "surrogate_out_of_support": "error",
+    "response_schema": "position-mse-pchip-v1",
+    "reject_failed_teacher": true,
+    "allow_budget_limited_teacher": true
+  },
+  "blockwise": {
+    "enabled": true,
+    "block_cases": 2000,
+    "carry_optimizer": true,
+    "normalization": "first_block_initial_train_frozen",
+    "replay_previous_blocks": false,
+    "final_cumulative_training": false,
+    "handoff": "previous_block_post_dagger_best",
+    "dagger_scope": "current_block_only",
+    "evaluation_policy": "last_block_post_dagger_best"
+  }
+}

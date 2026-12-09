@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-09",
+  "syntax_python_files": 75,
+  "import_modules": 39,
+  "cli_help_scripts": [
+    "build_native_50s",
+    "check_raid_storage",
+    "prepare_run",
+    "estimate_capacity"
+  ],
+  "inspect": {
+    "schema": "orbit-policy-dagger-blockwise2000-6000s-step50-mixed-v4",
+    "split_counts": {
+      "train": 200000,
+      "validation": 100,
+      "test": 100
+    },
+    "total_cases": 200200,
+    "duration_sec": 6000,
+    "control_interval_sec": 50,
+    "feature_interval_sec": 50,
+    "history_shape": [
+      60,
+      19
+    ],
+    "history_oldest_offset_sec": 2950,
+    "decisions": 120,
+    "first_decision_sec": 0,
+    "last_decision_sec": 5950,
+    "position_sample_interval_sec": 1,
+    "teacher_scope": "current train block collection only",
+    "loss_mode": "mixed_position_teacher_surrogate_v1",
+    "training_loss_choice_confirmed": true,
+    "loss_parameter_status": "provisional_user_confirmed_2026_12_08",
+    "storage_schema": "orbit-artifacts-shared-nrl-v2",
+    "train_storage_blocks": 100,
+    "block_cases": 2000,
+    "archive_roots": {},
+    "blockwise": {
+      "enabled": true,
+      "block_cases": 2000,
+      "carry_optimizer": true,
+      "normalization": "first_block_initial_train_frozen",
+      "replay_previous_blocks": false,
+      "final_cumulative_training": false,
+      "handoff": "previous_block_post_dagger_best",
+      "dagger_scope": "current_block_only",
+      "evaluation_policy": "last_block_post_dagger_best"
+    },
+    "training_data_scope": "current block gen0 for initial; current block gen0+1 for post_dagger; no past block replay",
+    "normalization_scope": "first block initial train frozen",
+    "final_cumulative_training": false,
+    "teacher_algorithm": "brent_unbounded_v1",
+    "propagation_protocol": "constant-S-sampled-reset-v2",
+    "primary_storage_root": "/mnt/raid5data/ai_kidou_yosoku",
+    "alpha_formula": "e2_over_e2_plus_e0sq_detached",
+    "alpha_e0_m": 1000.0,
+    "loss_normalization": {
+      "s_scale": 1.0,
+      "position_scale_m": 1000.0
+    },
+    "output_dir": "/mnt/raid5data/ai_kidou_yosoku/mamba2_DAgger_1/blockwise_dagger_v4/runs/production_200000_100_100_blockwise",
+    "note": "read-only inspection; no case draw or job started"
+  },
+  "unit": {
+    "tests": 87,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "console_elapsed_sec": 0.63,
+    "by_file": {
+      "test_parent_v4": 13,
+      "test_block_data_v4": 24,
+      "test_block_training_v4": 22,
+      "test_blockwise_v4": 15,
+      "test_independent_v4": 13
+    }
+  },
+  "v3_source_unchanged_files": 387,
+  "original_project_unchanged_files": 373,
+  "reference_mamba2_2_unchanged_files": 63,
+  "physics_feature_loss_rng_and_native_unchanged_files": 318,
+  "new_run_or_build_created": false,
+  "real_computation_executed": false,
+  "real_data_copy_move_or_deletion": false,
+  "raid_probe_repeated": false,
+  "fortran_compiled": false,
+  "gpu_training_verified": false,
+  "performance_measured": false,
+  "training_scope": "current block gen0 then same block gen0+gen1; no previous blocks; no final cumulative fit",
+  "normalization": "first block initial train only, fixed",
+  "warmstart": "matched previous best weights+optimizer, strict block/phase chain",
+  "epochs_max": 100,
+  "early_stopping_patience": 10
+}

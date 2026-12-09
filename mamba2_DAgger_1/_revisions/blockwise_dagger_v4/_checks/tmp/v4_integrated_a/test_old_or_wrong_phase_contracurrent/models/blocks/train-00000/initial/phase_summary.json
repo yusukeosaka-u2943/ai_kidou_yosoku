@@ -1,0 +1,42 @@
+{
+  "schema": "orbit-policy-dagger-blockwise2000-6000s-step50-mixed-v4",
+  "status": "complete",
+  "block_id": "train-00000",
+  "phase": "initial",
+  "training_scope": {
+    "mode": "current_block_only",
+    "block_id": "train-00001",
+    "phase": "initial",
+    "normalization_source_block": "train-00000",
+    "previous_block": null,
+    "previous_phase": null
+  },
+  "policy_result": {
+    "mamba2": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/v4_integrated_a/test_old_or_wrong_phase_contra0/models/blocks/train-00000/initial/mamba2/best.pt",
+    "scaler_path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/v4_integrated_a/test_old_or_wrong_phase_contra0/models/blocks/train-00000/initial/scaler.json",
+    "models": {
+      "mamba2": {
+        "last_checkpoint_path": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/v4_integrated_a/test_old_or_wrong_phase_contra0/models/blocks/train-00000/initial/mamba2/last.pt"
+      }
+    },
+    "training_scope": {
+      "mode": "current_block_only",
+      "block_id": "train-00001",
+      "phase": "initial",
+      "normalization_source_block": "train-00000",
+      "previous_block": null,
+      "previous_phase": null
+    }
+  },
+  "contract_fingerprint": "cd3bab023104bad665e70cc0ae7e2c88769d0a2bb93a03fc136ebbef532fd742",
+  "source_sha256": {
+    "fixture": "source"
+  },
+  "checkpoint_sha256": {
+    "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/v4_integrated_a/test_old_or_wrong_phase_contra0/models/blocks/train-00000/initial/mamba2/best.pt": "669e824f13618a4dcb8c5f7b6b13ccf8f6e000512ac09e78b3ed7316052e4029",
+    "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/v4_integrated_a/test_old_or_wrong_phase_contra0/models/blocks/train-00000/initial/scaler.json": "0ea641e8d087e98083edbfbda12d166cd3654bb3e2baab991a88768f92446f3b",
+    "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/tmp/v4_integrated_a/test_old_or_wrong_phase_contra0/models/blocks/train-00000/initial/mamba2/last.pt": "bb1d153ad5ae115bdda66ce2bc93870d24e32c7669943c86fa64e08045e05227"
+  },
+  "previous": null,
+  "summary_fingerprint": "a67ac31f13ce13f0130d1cc5143ef62867b1c7a770b2999abb8c9771e0810253"
+}

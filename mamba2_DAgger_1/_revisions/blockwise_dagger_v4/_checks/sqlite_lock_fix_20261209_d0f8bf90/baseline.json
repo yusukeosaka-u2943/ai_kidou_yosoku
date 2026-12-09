@@ -1,0 +1,31 @@
+{
+  "revision": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4",
+  "backup": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/sqlite_lock_fix_20261209_d0f8bf90",
+  "source_before": {
+    "orbit_policy/storage.py": "3a2fa3de2ef1ecbd98c925a584a79baacc239055105478da95f312a1c03c9ccd",
+    "orbit_policy/artifacts.py": "8d4a70a95dac0dab2b28099756622e6eec67ccc09a86648f97dcad37307c6865",
+    "orbit_policy/collection.py": "991df69e0a7deb1bc0f50527ecd5005dbe3977598fcd9134f739a0dc98ba3d97",
+    "orbit_policy/search.py": "28d209c551c964ad4381b9123c3fade787e0b81c54498bdfbcabd11a272efd18",
+    "orbit_policy/teacher.py": "237e45ae6a53e0f571a74dde1d8e3b3652dfbb21c46505f82642ade8c743c41b",
+    "orbit_policy/native.py": "2ae66ad24223827d87ae07bd786275ac5d29ff1d3ef707920e37e947dfa13a73",
+    "orbit_policy/losses.py": "44a12512fc1c8313099d2b5e94fefdc3bde9aceace25a56d731350f028d1071a",
+    "orbit_policy/ml.py": "22542b927a3a354ab762bb6eeb6168d5d6124c027ce40e8c16c3e634b68a82f1",
+    "orbit_policy/features.py": "12d66451f4b5ca514f8e6de47e5ac873e6fbd9ad1efbff577d01437fedb4c4fe",
+    "orbit_policy/blockwise.py": "fc5203a9b36d4e395cc952edb6c55d67dee0f086b36d64534b75d8e683193ecf",
+    "configs/production_50s.json": "ff3b1bafc4443af080755dcda4a72a64a59160dc467d2a2a2a1048066d2d854f",
+    "history_mlp/native/history_mlp_server.f90": "1517ffb125bfa7f4f27a44498aa43fc31e8609ee1ea7ff4eab0883863a79f260",
+    "history_mlp/native/history_mlp_control.f90": "2bdd7eec041963764d433f4f822a7ecef6f6f94579892d51d236e8ec5bc39c85"
+  },
+  "database_before": {
+    "episode_catalog.sqlite3": {
+      "file_sha256": "e7944462504323a80845ad95ac34ed4fbc4fe87d1f7d43be66b1f18fe6d7261e",
+      "backup": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/sqlite_lock_fix_20261209_d0f8bf90/episode_catalog.sqlite3"
+    },
+    "artifacts.sqlite3": {
+      "file_sha256": "22424ee76cefa205e519613f67fc2264384cb92d41bb39cd77c9bbf3c4262ceb",
+      "backup": "/home/yusuke/ai_kidou_yosoku/mamba2_DAgger_1/_revisions/blockwise_dagger_v4/_checks/sqlite_lock_fix_20261209_d0f8bf90/artifacts.sqlite3"
+    }
+  },
+  "run": "/mnt/raid5data/ai_kidou_yosoku/mamba2_DAgger_1/blockwise_dagger_v4/runs/production_200000_100_100_blockwise",
+  "case_store_sha256": "a9166cf87118db842f2b3cb7b083e1d92b8676840ecf965828c71a6bdde5664a"
+}
