@@ -1,0 +1,26 @@
+{
+  "schema": "orbit-policy-120s-no-search-v5",
+  "experiment_profile": "central_gravity_drag_120s_no_search_v5",
+  "backend": "mock",
+  "smoke_test": true,
+  "duration_sec": 2,
+  "output_dir": "../_checks/mock_unit_fixture",
+  "random": {
+    "split_counts": {
+      "train": 2,
+      "validation": 1,
+      "test": 1
+    },
+    "case_id_prefix": "fixture_"
+  },
+  "model": {
+    "backend": "reference",
+    "device": "cpu"
+  },
+  "execution": {
+    "case_workers": 1
+  },
+  "case_store": {
+    "batch_size": 2
+  }
+}

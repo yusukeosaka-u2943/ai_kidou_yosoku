@@ -1,0 +1,13 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/naif_spice.dir/home/yusuke/venvs/seimitdu_kidou_keisan_ai/.venv/share/naif/toolkit/src/spicelib/ekacec.f.o",
+			"provides" : [],
+			"requires" : []
+		}
+	],
+	"version" : 0
+}

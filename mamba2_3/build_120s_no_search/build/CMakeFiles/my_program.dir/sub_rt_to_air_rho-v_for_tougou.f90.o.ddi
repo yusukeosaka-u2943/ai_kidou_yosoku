@@ -1,0 +1,46 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/sub_rt_to_air_rho-v_for_tougou.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/mod_rt_to_air_rho_v.mod",
+					"is-interface" : true,
+					"logical-name" : "mod_rt_to_air_rho_v.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "coord_transform_itrf_to_geo.mod"
+				},
+				{
+					"logical-name" : "history_mlp_control.mod"
+				},
+				{
+					"logical-name" : "hwm14_manual.mod"
+				},
+				{
+					"logical-name" : "m_dtm.mod"
+				},
+				{
+					"logical-name" : "mod_sub_convert_ut1_to_yeardaysec.mod"
+				},
+				{
+					"logical-name" : "msis_calc.mod"
+				},
+				{
+					"logical-name" : "msis_constants.mod"
+				},
+				{
+					"logical-name" : "teisuu_eg.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

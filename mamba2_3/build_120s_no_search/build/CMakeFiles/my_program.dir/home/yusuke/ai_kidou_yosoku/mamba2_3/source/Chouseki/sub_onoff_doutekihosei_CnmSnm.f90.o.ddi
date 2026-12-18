@@ -1,0 +1,34 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/Chouseki/sub_onoff_doutekihosei_CnmSnm.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/keisan_doutekihosei_cnmsnm.mod",
+					"is-interface" : true,
+					"logical-name" : "keisan_doutekihosei_cnmsnm.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "calc_chouseki_kotai_kyoku.mod"
+				},
+				{
+					"logical-name" : "mod_ocean_tide_class.mod"
+				},
+				{
+					"logical-name" : "sub_chouseki_kaiyou.mod"
+				},
+				{
+					"logical-name" : "teisuu_eg.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

@@ -1,0 +1,20 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/sofa/module_sofa.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/mod_sofa.mod",
+					"is-interface" : true,
+					"logical-name" : "mod_sofa.mod"
+				}
+			],
+			"requires" : []
+		}
+	],
+	"version" : 0
+}

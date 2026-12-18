@@ -1,0 +1,4 @@
+{"case_id": "fixture_000000", "split": "train", "missing": {}, "executable_with_local_data": true}
+{"case_id": "fixture_000001", "split": "test", "missing": {}, "executable_with_local_data": true}
+{"case_id": "fixture_000002", "split": "train", "missing": {}, "executable_with_local_data": true}
+{"case_id": "fixture_000003", "split": "validation", "missing": {}, "executable_with_local_data": true}

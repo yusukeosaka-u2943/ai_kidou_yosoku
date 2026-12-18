@@ -1,0 +1,9 @@
+{
+  "schema": "orbit-policy-120s-no-search-v5",
+  "config_fingerprint": "dac682eb50604c7644e7a271cc24888cbd28bc8db054d073c2ee400390187232",
+  "checkpoint_sha256": {
+    "/home/yusuke/ai_kidou_yosoku/orbit_policy_120s_no_search/_checks/tmp/last_summary_unit/test_completed_summary_verifie0/best.mock": "72bd6936c19b5636dcb1bd61c6b9e7d1894e344f18a745607c37581ecb75c489",
+    "/home/yusuke/ai_kidou_yosoku/orbit_policy_120s_no_search/_checks/tmp/last_summary_unit/test_completed_summary_verifie0/last.mock": "72bd6936c19b5636dcb1bd61c6b9e7d1894e344f18a745607c37581ecb75c489",
+    "/home/yusuke/ai_kidou_yosoku/orbit_policy_120s_no_search/_checks/tmp/last_summary_unit/test_completed_summary_verifie0/scaler.mock": "72bd6936c19b5636dcb1bd61c6b9e7d1894e344f18a745607c37581ecb75c489"
+  }
+}

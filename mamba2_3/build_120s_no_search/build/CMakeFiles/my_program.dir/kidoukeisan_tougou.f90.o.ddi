@@ -1,0 +1,84 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/kidoukeisan_tougou.f90.o",
+			"provides" : [],
+			"requires" : 
+			[
+				{
+					"logical-name" : "class_eop_manager.mod"
+				},
+				{
+					"logical-name" : "global_data_dopri853.mod"
+				},
+				{
+					"logical-name" : "henkan_kp6_to_rv.mod"
+				},
+				{
+					"logical-name" : "history_mlp_control.mod"
+				},
+				{
+					"logical-name" : "history_mlp_server.mod"
+				},
+				{
+					"logical-name" : "hosei_ippansoutairon.mod"
+				},
+				{
+					"logical-name" : "keisan_doutekihosei_cnmsnm.mod"
+				},
+				{
+					"logical-name" : "m_dtm.mod"
+				},
+				{
+					"logical-name" : "mod_albedo_force.mod"
+				},
+				{
+					"logical-name" : "mod_force_eg.mod"
+				},
+				{
+					"logical-name" : "mod_ocean_tide_class.mod"
+				},
+				{
+					"logical-name" : "mod_read_swallcsv.mod"
+				},
+				{
+					"logical-name" : "mod_rt_to_air_rho_v.mod"
+				},
+				{
+					"logical-name" : "mod_sofa.mod"
+				},
+				{
+					"logical-name" : "mod_solve_dopri853.mod"
+				},
+				{
+					"logical-name" : "mod_sub_air_initial.mod"
+				},
+				{
+					"logical-name" : "mod_sub_force_earthgravity_wind_gcrf_tcg.mod"
+				},
+				{
+					"logical-name" : "mod_sub_utc_to_tcg.mod"
+				},
+				{
+					"logical-name" : "spice_interfaces.mod"
+				},
+				{
+					"logical-name" : "starsgravity_calc.mod"
+				},
+				{
+					"logical-name" : "taiyou_fukusya_atsuryoku.mod"
+				},
+				{
+					"logical-name" : "teisuu_eg.mod"
+				},
+				{
+					"logical-name" : "teisuu_stars.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

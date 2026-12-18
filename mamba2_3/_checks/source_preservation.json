@@ -1,0 +1,11 @@
+{
+  "reference": "\\\\172.18.110.109\\yusuke\\ai_kidou_yosoku\\mamba2_2",
+  "tracked_files": 360,
+  "changed": [],
+  "missing": [],
+  "prior_run_directories": 2,
+  "missing_prior_run_directories": [],
+  "new_production_runs_present": false,
+  "new_build_present": false,
+  "note": "Tracked code/config/input/source byte hashes compared. Existing running jobs may legitimately append logs; their contents are not frozen or modified by this task."
+}

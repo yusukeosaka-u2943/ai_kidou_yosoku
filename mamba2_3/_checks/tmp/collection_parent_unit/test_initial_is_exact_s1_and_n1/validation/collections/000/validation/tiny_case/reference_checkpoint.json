@@ -1,0 +1,46 @@
+{
+  "schema": "orbit-policy-120s-no-search-v5",
+  "identity": "fa3af873bf57d89fb05b4e74d611821971266dfefe2548abb408b7f22ce9048d",
+  "native_identity": "47aaef6794268d0df17dd02c47d3638b16f653ffa382f130afcd5e5504abaeb5",
+  "states": [
+    [
+      6878137.0,
+      0.0,
+      0.0,
+      0.0,
+      7500.0,
+      0.0
+    ],
+    [
+      6878137.1,
+      7500.0,
+      0.0,
+      0.0,
+      7500.0,
+      0.0
+    ],
+    [
+      6878137.199999999,
+      15000.0,
+      0.0,
+      0.0,
+      7500.0,
+      0.0
+    ]
+  ],
+  "checksum": "845c33fe19ae8595217de66c4f1b8b7b8e150cd371020d527bae762269311722",
+  "times": [
+    0,
+    1,
+    2
+  ],
+  "complete": true,
+  "native_manifests": [
+    {
+      "backend": "analytic_mock_TEST_ONLY",
+      "model": "nrlmsis2.1",
+      "fixture": "two-interval-collector",
+      "epoch_utc": "2018-01-01 00:00:00"
+    }
+  ]
+}

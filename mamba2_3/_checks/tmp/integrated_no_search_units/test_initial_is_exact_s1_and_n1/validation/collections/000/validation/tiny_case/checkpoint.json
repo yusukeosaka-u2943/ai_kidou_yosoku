@@ -1,0 +1,191 @@
+{
+  "schema": "orbit-policy-120s-no-search-v5",
+  "identity": "187e6b40810c0fa991e91e5dc755520a617c3c0c237a26c805d43600f369c023",
+  "checksum": "3598c6170c820623f717e9bd577ae6b69d49e66b4f86a2cc835fbcf5611b437f",
+  "episode": {
+    "schema": "orbit-policy-120s-no-search-v5",
+    "case": {
+      "id": "tiny_case",
+      "split": "validation",
+      "patch": {
+        "utc_start": "2018-01-01 00:00:00",
+        "utc_end": "2018-01-01 00:00:03",
+        "a_km": 6878.137,
+        "rishin_e": 0.0,
+        "i_rad": 0.0,
+        "LargeOmega_rad": 0.0,
+        "small_omega_rad": 0.0,
+        "heikin_M0_rad": 0.0
+      },
+      "draw_index": 0
+    },
+    "id": "tiny_case",
+    "case_id": "tiny_case",
+    "split": "validation",
+    "generation": 0,
+    "complete": true,
+    "duration_sec": 2,
+    "collection_kind": "initial_S1",
+    "model_identity": null,
+    "collection_identity": "187e6b40810c0fa991e91e5dc755520a617c3c0c237a26c805d43600f369c023",
+    "collection_resource_identity": "fixture-resources-v1",
+    "history_startup": "repeat_initial_v1",
+    "history_points": 60,
+    "native_identity": "b4107372722363ba039ee26d3019242a35ec2a6dcc3dc57bb3938a8920f4d140",
+    "native_manifests": [
+      {
+        "backend": "analytic_mock_TEST_ONLY",
+        "model": "DTM2020",
+        "fixture": "two-interval-collector",
+        "epoch_utc": "2018-01-01 00:00:00"
+      }
+    ],
+    "reference_native": {
+      "identity": "47aaef6794268d0df17dd02c47d3638b16f653ffa382f130afcd5e5504abaeb5",
+      "manifests": [
+        {
+          "backend": "analytic_mock_TEST_ONLY",
+          "model": "nrlmsis2.1",
+          "fixture": "two-interval-collector",
+          "epoch_utc": "2018-01-01 00:00:00"
+        }
+      ]
+    },
+    "times": [
+      0,
+      1,
+      2
+    ],
+    "reference_times": [
+      0,
+      1,
+      2
+    ],
+    "states": [
+      [
+        6878137.0,
+        0.0,
+        0.0,
+        0.0,
+        7500.0,
+        0.0
+      ],
+      [
+        6878138.0,
+        7500.0,
+        0.0,
+        0.0,
+        7500.0,
+        0.0
+      ],
+      [
+        6878139.0,
+        15000.0,
+        0.0,
+        0.0,
+        7500.0,
+        0.0
+      ]
+    ],
+    "reference": [
+      [
+        6878137.0,
+        0.0,
+        0.0,
+        0.0,
+        7500.0,
+        0.0
+      ],
+      [
+        6878137.1,
+        7500.0,
+        0.0,
+        0.0,
+        7500.0,
+        0.0
+      ],
+      [
+        6878137.199999999,
+        15000.0,
+        0.0,
+        0.0,
+        7500.0,
+        0.0
+      ]
+    ],
+    "features": [
+      [
+        6878137.0,
+        0.0,
+        0.0,
+        0.0,
+        7500.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -0.002617990887418076,
+        0.9999965730559848,
+        100.0,
+        2.0,
+        3.0
+      ],
+      [
+        6878142.089041488,
+        -0.0009813697943172883,
+        0.0,
+        8.178081614494223,
+        7499.995541264082,
+        0.0,
+        0.8999994653242187,
+        -0.0009813697941455167,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.002617990887417994,
+        0.9999965730559848,
+        100.0,
+        2.0,
+        3.0
+      ],
+      [
+        6878155.356148987,
+        -0.003925472117771278,
+        0.0,
+        16.356133820152408,
+        7499.982165104559,
+        0.0,
+        1.7999957203701504,
+        -0.003925472118461414,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.002617990887417994,
+        0.9999965730559848,
+        100.0,
+        2.0,
+        3.0
+      ]
+    ],
+    "applied_S": [
+      1.0,
+      1.0
+    ],
+    "decision_times": [
+      0,
+      1
+    ],
+    "collection_seconds_this_attempt": 0.01027474389411509
+  }
+}

@@ -1,0 +1,25 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/DOPRI853import/mod_global_data_DOPRI853.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/global_data_dopri853.mod",
+					"is-interface" : true,
+					"logical-name" : "global_data_dopri853.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "dop853_module.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

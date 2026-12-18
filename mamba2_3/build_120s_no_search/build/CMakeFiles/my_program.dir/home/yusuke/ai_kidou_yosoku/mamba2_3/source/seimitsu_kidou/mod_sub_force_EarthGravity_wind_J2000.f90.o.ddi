@@ -1,0 +1,37 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/seimitsu_kidou/mod_sub_force_EarthGravity_wind_J2000.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/mod_sub_force_earthgravity_wind_gcrf_tcg.mod",
+					"is-interface" : true,
+					"logical-name" : "mod_sub_force_earthgravity_wind_gcrf_tcg.mod"
+				}
+			],
+			"requires" : 
+			[
+				{
+					"logical-name" : "mod_force_eg.mod"
+				},
+				{
+					"logical-name" : "mod_kantan_func.mod"
+				},
+				{
+					"logical-name" : "mod_rt_to_air_rho_v.mod"
+				},
+				{
+					"logical-name" : "spice_interfaces.mod"
+				},
+				{
+					"logical-name" : "teisuu_eg.mod"
+				}
+			]
+		}
+	],
+	"version" : 0
+}

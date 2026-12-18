@@ -1,0 +1,8 @@
+{
+  "backend": "analytic_mock_TEST_ONLY",
+  "wall_seconds": 0.9366745529696345,
+  "batches": 2,
+  "native_calls": 8,
+  "process_starts": 1,
+  "scope": "fixed collected states; local one-second gradient only"
+}

@@ -1,0 +1,20 @@
+{
+	"revision" : 0,
+	"rules" : 
+	[
+		{
+			"outputs" : [],
+			"primary-output" : "CMakeFiles/my_program.dir/home/yusuke/ai_kidou_yosoku/mamba2_3/source/seimitsu_kidou/mod_interface_spicelib.f90.o",
+			"provides" : 
+			[
+				{
+					"compiled-module-path" : "mod/spice_interfaces.mod",
+					"is-interface" : true,
+					"logical-name" : "spice_interfaces.mod"
+				}
+			],
+			"requires" : []
+		}
+	],
+	"version" : 0
+}
